@@ -10,3 +10,8 @@
 - 《Unturned》之遊戲名稱、原作英文文本與所有相關商標均屬於 Smartly Dressed Games 所有。
 - 本專案與 Smartly Dressed Games 無官方關聯。
 - 本漢化補丁完全免費提供，禁止任何形式之商業販售或打包收費散布。
+
+## 3. 內嵌字型授權
+
+- `assets/fonts/LiberationSans-Regular.ttf` 與 `LiberationSans-Bold.ttf`（Unturned 原版 TextMesh Pro 介面字型）採用 [SIL Open Font License 1.1](https://github.com/liberationfonts/liberation-fonts) 授權。
+

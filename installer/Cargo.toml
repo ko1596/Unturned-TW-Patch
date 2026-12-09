@@ -2,6 +2,7 @@
 name = "unturned-tw-patch"
 version = "1.0.0"
 edition = "2024"
+authors = ["ko1596"]
 description = "Unturned 3.26.3.16 台灣繁體中文漢化安裝程式（GPUI 原生介面）"
 license = "MIT"
 repository = "https://github.com/ko1596/Unturned-TW-Patch"

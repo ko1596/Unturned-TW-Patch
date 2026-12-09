@@ -6,6 +6,7 @@ use gpui::{
     PathPromptOptions, ParentElement, Render, ScrollHandle, SharedString, Styled, WeakEntity,
     Window, div, img, prelude::*, px, relative, rgb, rgba,
 };
+use std::borrow::Cow;
 use std::path::PathBuf;
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::sync::{Arc, Mutex};
@@ -14,9 +15,12 @@ use std::time::Duration;
 const REPO_URL: &str = "https://github.com/ko1596/Unturned-TW-Patch";
 const STEAM_LAUNCH_URL: &str = "steam://rungameid/304930";
 const LAUNCH_OPT: &str = "-Language=Tchinese";
-const FONT_FAMILY: &str = "Microsoft JhengHei UI";
+const FONT_LATIN: &str = "Liberation Sans";
 
 static BG_UNTURNED_JPG: &[u8] = include_bytes!("../../assets/bg_unturned.jpg");
+static FONT_LIBERATION_REGULAR: &[u8] =
+    include_bytes!("../../assets/fonts/LiberationSans-Regular.ttf");
+static FONT_LIBERATION_BOLD: &[u8] = include_bytes!("../../assets/fonts/LiberationSans-Bold.ttf");
 
 // Unturned Glazier / Sleek Dark Theme Palette (aligned with SDG.Glazier SleekCustomization)
 const SLEEK_PANEL: u32 = 0x121414dc; // Classic Unturned translucent dark box
@@ -57,6 +61,7 @@ enum LogKind {
 
 pub struct InstallerView {
     bg_image: Arc<Image>,
+    ui_font: SharedString,
     game_path: Option<PathBuf>,
     game_valid: bool,
     steam_lang: Option<String>,
@@ -77,16 +82,23 @@ pub struct InstallerView {
 }
 
 impl InstallerView {
-    pub fn new(_cx: &mut Context<Self>) -> Self {
+    pub fn new(cx: &mut Context<Self>) -> Self {
         let detected = game::find_game();
         let steam_lang = game::detect_steam_language();
         let bg_image = Arc::new(Image::from_bytes(
             ImageFormat::Jpeg,
             BG_UNTURNED_JPG.to_vec(),
         ));
+        let fonts = cx.text_system().all_font_names();
+        let ui_font: SharedString = if fonts.iter().any(|f| f == "Noto Sans TC") {
+            "Noto Sans TC".into()
+        } else {
+            "Microsoft JhengHei UI".into()
+        };
 
         let mut view = Self {
             bg_image,
+            ui_font,
             game_path: detected,
             game_valid: false,
             steam_lang,
@@ -492,8 +504,9 @@ impl InstallerView {
                                             .gap_2()
                                             .child(
                                                 div()
-                                                    .text_xl()
-                                                    .font_weight(FontWeight::EXTRA_BOLD)
+                                                    .font_family(FONT_LATIN)
+                                                    .text_2xl()
+                                                    .font_weight(FontWeight::BOLD)
                                                     .text_color(rgb(TEXT_WHITE))
                                                     .child("UNTURNED"),
                                             )
@@ -526,6 +539,7 @@ impl InstallerView {
                             .gap(px(2.0))
                             .child(
                                 div()
+                                    .font_family(FONT_LATIN)
                                     .px_2()
                                     .py(px(1.0))
                                     .rounded(px(2.0))
@@ -539,6 +553,7 @@ impl InstallerView {
                             )
                             .child(
                                 div()
+                                    .font_family(FONT_LATIN)
                                     .text_xs()
                                     .text_color(rgb(TEXT_MUTED))
                                     .child(format!("Patch v{}", env!("CARGO_PKG_VERSION"))),
@@ -1384,7 +1399,7 @@ impl Render for InstallerView {
             .relative()
             .size_full()
             .bg(rgb(0x121818))
-            .font_family(FONT_FAMILY)
+            .font_family(self.ui_font.clone())
             .text_color(rgb(TEXT_WHITE))
             .overflow_hidden()
             // 全版 Unturned 低多邊形方塊島嶼主選單背景
@@ -1421,6 +1436,10 @@ impl Render for InstallerView {
 
 pub fn run() {
     gpui::Application::new().run(|cx: &mut App| {
+        let _ = cx.text_system().add_fonts(vec![
+            Cow::Borrowed(FONT_LIBERATION_REGULAR),
+            Cow::Borrowed(FONT_LIBERATION_BOLD),
+        ]);
         let bounds = gpui::Bounds::centered(None, gpui::size(px(820.0), px(720.0)), cx);
         let options = gpui::WindowOptions {
             window_bounds: Some(gpui::WindowBounds::Windowed(bounds)),

@@ -21,6 +21,10 @@ fn main() {
         "cargo:rerun-if-changed={}",
         repo_root.join("assets").join("bg_unturned.jpg").display()
     );
+    println!(
+        "cargo:rerun-if-changed={}",
+        repo_root.join("assets").join("fonts").display()
+    );
     println!("cargo:rustc-env=PACK_GAME_VERSION={GAME_VERSION}");
 
     let mut files: Vec<(String, PathBuf)> = Vec::new();
@@ -97,12 +101,16 @@ fn embed_windows_resources(repo_root: &Path) {
     if icon_path.exists() {
         res.set_icon(icon_path.to_str().unwrap());
     }
-    res.set(
-        "FileDescription",
-        "Unturned 台灣繁體中文漢化安裝程式",
-    );
-    res.set("ProductName", "Unturned-TW-Patch");
+    res.set("FileDescription", "Unturned 台灣繁體中文漢化安裝程式");
+    res.set("ProductName", "Unturned 台灣繁體中文漢化安裝程式");
+    res.set("CompanyName", "ko1596");
+    res.set("OriginalFilename", "Unturned-TW-Patch.exe");
+    res.set("InternalName", "Unturned-TW-Patch");
     res.set("LegalCopyright", "Copyright (c) 2026 ko1596 (MIT License)");
+    res.set(
+        "Comments",
+        "Unturned 3.26.3.16 台灣繁體中文漢化安裝程式 · https://github.com/ko1596/Unturned-TW-Patch",
+    );
     if let Err(err) = res.compile() {
         println!("cargo:warning=winresource compile skipped: {err}");
     }
