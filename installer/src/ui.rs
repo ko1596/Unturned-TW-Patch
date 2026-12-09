@@ -451,7 +451,7 @@ impl InstallerView {
                                     .text_xs()
                                     .text_color(rgb(TEXT_SECONDARY))
                                     .child(format!(
-                                        "對應遊戲 v{}  ·  共 {} 個語系檔  ·  60 把槍械英中雙語  ·  安全相容 BattlEye",
+                                        "對應遊戲 v{}  ·  共 {} 個語系檔  ·  全武器繁體中文  ·  安全相容 BattlEye",
                                         pack::GAME_VERSION,
                                         pack::PACK_TOTAL_COUNT
                                     )),

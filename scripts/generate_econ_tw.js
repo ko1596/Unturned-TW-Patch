@@ -278,20 +278,48 @@ const COMMON_FLAVOR = {
   'Equipped by members of the Aprix bandit clan.': 'Aprix 盜匪幫派成員標準裝備。',
 };
 
-function translateName(name) {
-  if (name.startsWith('Mythical ')) {
-    const rest = name.slice('Mythical '.length);
-    // Match longest mythical effect prefix
+function translateName(name, displayType) {
+  let out = name;
+  let mythicPrefix = '';
+  if (out.startsWith('Mythical ')) {
+    const rest = out.slice('Mythical '.length);
     const sortedEffects = [...enToTwMythic.keys()].sort((a, b) => b.length - a.length);
+    let matched = false;
     for (const eff of sortedEffects) {
       if (rest.startsWith(eff + ' ')) {
-        const base = rest.slice(eff.length + 1);
-        return `神話「${enToTwMythic.get(eff)}」${base}`;
+        mythicPrefix = `神話「${enToTwMythic.get(eff)}」`;
+        out = rest.slice(eff.length + 1);
+        matched = true;
+        break;
       }
     }
-    return `神話 ${rest}`;
+    if (!matched) {
+      mythicPrefix = '神話 ';
+      out = rest;
+    }
   }
-  return name;
+
+  // If this is a weapon/item skin ("... <WeaponEn> Skin"), localize the trailing weapon name in item name too
+  if (displayType && displayType.endsWith(' Skin')) {
+    let dtRest = displayType.slice(0, -5).trim();
+    for (const en of Object.keys(RARITY_MAP)) {
+      if (dtRest.startsWith(en + ' ')) {
+        dtRest = dtRest.slice(en.length + 1);
+        break;
+      }
+    }
+    if (dtRest.startsWith('Workshop ')) {
+      dtRest = dtRest.slice('Workshop '.length);
+    }
+    const weaponTw = enToTwItem.get(dtRest);
+    if (weaponTw && out.endsWith(' ' + dtRest)) {
+      out = out.slice(0, -dtRest.length) + weaponTw;
+    } else if (weaponTw && out === dtRest) {
+      out = weaponTw;
+    }
+  }
+
+  return mythicPrefix + out;
 }
 
 function translateParagraph(p) {
@@ -382,7 +410,7 @@ let translatedDescs = 0;
 const untranslatedDisplayTypes = new Set();
 
 for (const it of rawItems) {
-  const newName = translateName(it.name);
+  const newName = translateName(it.name, it.display_type);
   const newType = translateDisplayType(it.display_type);
   const newDesc = it.description
     .split('\n\n')

@@ -9,7 +9,7 @@ Unturned 原生支援以資料夾／檔名方式載入多國語言，當 Steam �
 | 模組 | 專案路徑 | 數量 | 涵蓋內容 |
 |---|---|---:|---|
 | 遊戲核心介面 | `translation/Localization/Tchinese/` | 145 檔 | 主選單、HUD、設定介面、地圖編輯器、伺服器訊息 |
-| 物品、槍械、載具與 NPC | `translation/Bundles/**/Tchinese.dat` | 2,822 檔 | 物品、60 把槍械雙語對照、建築、載具、NPC 對話與任務、神話特效、樹木與物件 |
+| 物品、槍械、載具與 NPC | `translation/Bundles/**/Tchinese.dat` | 2,822 檔 | 物品、全武器與配件純繁體中文、建築、載具、NPC 對話與任務、神話特效、樹木與物件 |
 | 官方地圖翻譯 | `translation/Maps/*/Tchinese.dat` | 10 檔 | 10 張官方地圖標題（`Name`）與說明（`Description`） |
 | Steam 物品庫與造型 | `translation/Localization/Tchinese/EconInfo.json` | 16,182 項 | Steam 造型、武器塗裝、84 種神話特效、寶箱與道具說明（可由 `scripts/generate_econ_tw.js` 重新從遊戲 `EconInfo.bin` 產生） |
 

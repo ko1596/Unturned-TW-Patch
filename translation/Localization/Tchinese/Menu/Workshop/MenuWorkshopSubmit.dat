@@ -60,51 +60,51 @@ Vehicle_Type_Boat 船隻
 Vehicle_Type_Train 火車
 
 Skin_Type_Generic_Pattern 通用花紋
-Skin_Type_Ace Ace 王牌
-Skin_Type_Augewehr Augewehr 奧格步槍
-Skin_Type_Avenger Avenger 復仇者
-Skin_Type_Bluntforce Bluntforce 鈍力
-Skin_Type_Bulldog Bulldog 鬥牛犬
+Skin_Type_Ace 王牌
+Skin_Type_Augewehr 奧格步槍
+Skin_Type_Avenger 復仇者
+Skin_Type_Bluntforce 鈍力
+Skin_Type_Bulldog 鬥牛犬
 Skin_Type_Butterfly_Knife 蝴蝶刀
-Skin_Type_Calling_Card Calling Card 殺手名片
-Skin_Type_Cobra Cobra 眼鏡蛇
+Skin_Type_Calling_Card 殺手名片
+Skin_Type_Cobra 眼鏡蛇
 Skin_Type_Colt Colt 柯爾特
 Skin_Type_Compound_Bow 複合弓
 Skin_Type_Crossbow 十字弓
-Skin_Type_Desert_Falcon Desert Falcon 沙漠獵鷹
-Skin_Type_Dragonfang Dragonfang 龍牙
-Skin_Type_Eaglefire Eaglefire 鷹火
-Skin_Type_Ekho Ekho 迴聲
-Skin_Type_Fusilaut Fusilaut 法式步槍
-Skin_Type_Grizzly Grizzly 灰熊
-Skin_Type_Hawkhound Hawkhound 鷹犬
-Skin_Type_Heartbreaker Heartbreaker 碎心者
-Skin_Type_Hell_Fury Hell's Fury 地獄之怒
+Skin_Type_Desert_Falcon 沙漠獵鷹
+Skin_Type_Dragonfang 龍牙
+Skin_Type_Eaglefire 鷹火
+Skin_Type_Ekho 迴聲
+Skin_Type_Fusilaut 法式步槍
+Skin_Type_Grizzly 灰熊
+Skin_Type_Hawkhound 鷹犬
+Skin_Type_Heartbreaker 碎心者
+Skin_Type_Hell_Fury 地獄之怒
 Skin_Type_Honeybadger Honeybadger 蜜獾
 Skin_Type_Katana 武士刀
-Skin_Type_Kryzkarek Kryzkarek 克里茲卡雷克
+Skin_Type_Kryzkarek 克里茲卡雷克
 Skin_Type_Machete 開山刀
-Skin_Type_Maplestrike Maplestrike 楓擊
-Skin_Type_Maschinengewehr Maschinengewehr 德製衝鋒槍
-Skin_Type_Masterkey Masterkey 萬能鑰匙
-Skin_Type_Matamorez Matamorez 馬塔莫雷茲
+Skin_Type_Maplestrike 楓擊
+Skin_Type_Maschinengewehr 德製衝鋒槍
+Skin_Type_Masterkey 萬能鑰匙
+Skin_Type_Matamorez 馬塔莫雷茲
 Skin_Type_Military_Knife 軍用匕首
-Skin_Type_Nightraider Nightraider 夜襲者
-Skin_Type_Nykorev Nykorev 尼科列夫
-Skin_Type_Peacemaker Peacemaker 和平締造者
+Skin_Type_Nightraider 夜襲者
+Skin_Type_Nykorev 尼科列夫
+Skin_Type_Peacemaker 和平締造者
 Skin_Type_Rocket_Launcher 火箭筒
-Skin_Type_Sabertooth Sabertooth 劍齒虎
-Skin_Type_Scalar Scalar 標量
-Skin_Type_Schofield Schofield 斯科菲爾德
-Skin_Type_Shadowstalker Shadowstalker 暗影獵手
-Skin_Type_Snayperskya Snayperskya 狙擊步槍
-Skin_Type_Sportshot Sportshot 運動步槍
-Skin_Type_Timberwolf Timberwolf 森林狼
-Skin_Type_Teklowvka Teklowvka 泰克洛夫卡
-Skin_Type_Viper Viper 毒蛇
-Skin_Type_Vonya Vonya 沃尼亞
-Skin_Type_Yuri Yuri 尤里
-Skin_Type_Zubeknakov Zubeknakov 祖貝克納科夫
+Skin_Type_Sabertooth 劍齒虎
+Skin_Type_Scalar 標量
+Skin_Type_Schofield 斯科菲爾德
+Skin_Type_Shadowstalker 暗影獵手
+Skin_Type_Snayperskya 狙擊步槍
+Skin_Type_Sportshot 運動步槍
+Skin_Type_Timberwolf 森林狼
+Skin_Type_Teklowvka 泰克洛夫卡
+Skin_Type_Viper 毒蛇
+Skin_Type_Vonya 沃尼亞
+Skin_Type_Yuri 尤里
+Skin_Type_Zubeknakov 祖貝克納科夫
 
 Object_Type_Model 模型
 Object_Type_Resource 資源
