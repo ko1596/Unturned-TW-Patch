@@ -36,7 +36,7 @@ impl Module {
     pub fn description(self) -> &'static str {
         match self {
             Module::Ui => "主選單、遊戲內 HUD、設定選單、地圖編輯器與伺服器訊息",
-            Module::Bundles => "裝備、建築、全武器與配件純繁體中文、載具、NPC 對話與任務",
+            Module::Bundles => "裝備、建築、中文優先雙語武器（如 毒蛇 (Viper)）、載具、NPC 對話與任務",
             Module::Maps => "10 張官方地圖標題與介紹（PEI、Washington、Russia、Germany 等）",
             Module::Economy => "16,182 項 Steam 造型、武器塗裝、神話特效、寶箱與道具說明（EconInfo.json）",
         }
