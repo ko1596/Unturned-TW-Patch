@@ -94,7 +94,7 @@ impl InstallerView {
         view.refresh_state();
         view.push_log(
             format!(
-                "準備就緒（內建 Unturned {} 全部 {} 個語系檔）。勾選項目後按「套用變更」。",
+                "準備就緒（內建 v{} 全部 {} 檔），勾選項目後按「套用變更」。",
                 pack::GAME_VERSION,
                 pack::PACK_TOTAL_COUNT
             ),
@@ -577,10 +577,12 @@ impl InstallerView {
                 .bg(rgba(0xfbbf2418))
                 .border_1()
                 .border_color(rgba(0xfbbf2444))
-                .child(div().text_xs().text_color(rgb(ACCENT_AMBER)).child(lang_note))
+                .child(div().flex_1().min_w_0().text_xs().text_color(rgb(ACCENT_AMBER)).child(lang_note))
                 .child(
                     div()
                         .id("copy-launch-opt")
+                        .flex_shrink_0()
+                        .whitespace_nowrap()
                         .px_2()
                         .py(px(2.0))
                         .rounded(px(5.0))
@@ -650,6 +652,7 @@ impl InstallerView {
                     .child(
                         div()
                             .flex_1()
+                            .min_w_0()
                             .px_3()
                             .py(px(7.0))
                             .rounded(px(7.0))
@@ -667,11 +670,14 @@ impl InstallerView {
                                 rgb(TEXT_MUTED)
                             })
                             .overflow_hidden()
+                            .whitespace_nowrap()
                             .child(path_display),
                     )
                     .child(
                         div()
                             .id("browse-btn")
+                            .flex_shrink_0()
+                            .whitespace_nowrap()
                             .px_3()
                             .py(px(7.0))
                             .rounded(px(7.0))
@@ -732,6 +738,7 @@ impl InstallerView {
             })
             .child(
                 div()
+                    .flex_shrink_0()
                     .w(px(20.0))
                     .h(px(20.0))
                     .rounded(px(5.0))
@@ -757,6 +764,7 @@ impl InstallerView {
             .child(
                 div()
                     .flex_1()
+                    .min_w_0()
                     .flex()
                     .flex_col()
                     .gap(px(1.0))
@@ -977,6 +985,7 @@ impl InstallerView {
             .bg(bg_tint)
             .border_1()
             .border_color(border_tint)
+            .overflow_hidden()
             .child(
                 div()
                     .flex()
@@ -986,11 +995,13 @@ impl InstallerView {
                     .child(
                         div()
                             .flex_1()
+                            .min_w_0()
                             .flex()
                             .items_center()
                             .gap_2()
                             .child(
                                 div()
+                                    .flex_shrink_0()
                                     .w(px(22.0))
                                     .h(px(22.0))
                                     .rounded(px(11.0))
@@ -1008,6 +1019,7 @@ impl InstallerView {
                             .child(
                                 div()
                                     .flex_1()
+                                    .min_w_0()
                                     .text_xs()
                                     .font_weight(if latest_kind == LogKind::Info && !self.busy {
                                         FontWeight::NORMAL
@@ -1024,6 +1036,7 @@ impl InstallerView {
                     )
                     .child(
                         div()
+                            .flex_shrink_0()
                             .flex()
                             .items_center()
                             .gap_2()
@@ -1031,6 +1044,7 @@ impl InstallerView {
                                 el.child(
                                     div()
                                         .id("launch-game-btn")
+                                        .whitespace_nowrap()
                                         .px_3()
                                         .py(px(5.0))
                                         .rounded(px(6.0))
@@ -1054,6 +1068,7 @@ impl InstallerView {
                             .child(
                                 div()
                                     .id("toggle-logs-btn")
+                                    .whitespace_nowrap()
                                     .px_2()
                                     .py(px(5.0))
                                     .rounded(px(6.0))
@@ -1238,14 +1253,16 @@ impl InstallerView {
                                     .bg(rgba(0x151d1988))
                                     .child(
                                         div()
+                                            .flex_shrink_0()
                                             .text_xs()
                                             .text_color(rgb(TEXT_MUTED))
                                             .child(format!("#{:02}", line.seq)),
                                     )
-                                    .child(div().text_xs().text_color(color).child(dot))
+                                    .child(div().flex_shrink_0().text_xs().text_color(color).child(dot))
                                     .child(
                                         div()
                                             .flex_1()
+                                            .min_w_0()
                                             .text_xs()
                                             .text_color(color)
                                             .child(line.text.clone()),
@@ -1287,7 +1304,7 @@ impl Render for InstallerView {
 
 pub fn run() {
     gpui::Application::new().run(|cx: &mut App| {
-        let bounds = gpui::Bounds::centered(None, gpui::size(px(780.0), px(700.0)), cx);
+        let bounds = gpui::Bounds::centered(None, gpui::size(px(800.0), px(720.0)), cx);
         let options = gpui::WindowOptions {
             window_bounds: Some(gpui::WindowBounds::Windowed(bounds)),
             titlebar: Some(gpui::TitlebarOptions {
