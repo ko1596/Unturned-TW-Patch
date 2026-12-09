@@ -53,6 +53,7 @@ pub struct InstallerView {
     sel_ui: bool,
     sel_bundles: bool,
     sel_maps: bool,
+    sel_econ: bool,
     busy: bool,
     copied_hint: bool,
     progress_done: usize,
@@ -74,6 +75,7 @@ impl InstallerView {
             sel_ui: true,
             sel_bundles: true,
             sel_maps: true,
+            sel_econ: true,
             busy: false,
             copied_hint: false,
             progress_done: 0,
@@ -114,10 +116,12 @@ impl InstallerView {
                     self.sel_ui = self.status.ui_installed;
                     self.sel_bundles = self.status.bundles_installed;
                     self.sel_maps = self.status.maps_installed;
+                    self.sel_econ = self.status.econ_installed;
                 } else {
                     self.sel_ui = true;
                     self.sel_bundles = true;
                     self.sel_maps = true;
+                    self.sel_econ = true;
                 }
             } else {
                 self.status = InstallStatus::default();
@@ -133,6 +137,7 @@ impl InstallerView {
             Module::Ui => self.sel_ui,
             Module::Bundles => self.sel_bundles,
             Module::Maps => self.sel_maps,
+            Module::Economy => self.sel_econ,
         }
     }
 
@@ -144,6 +149,7 @@ impl InstallerView {
             Module::Ui => self.sel_ui = !self.sel_ui,
             Module::Bundles => self.sel_bundles = !self.sel_bundles,
             Module::Maps => self.sel_maps = !self.sel_maps,
+            Module::Economy => self.sel_econ = !self.sel_econ,
         }
         cx.notify();
     }
@@ -252,6 +258,7 @@ impl InstallerView {
         let want_ui = self.sel_ui;
         let want_bundles = self.sel_bundles;
         let want_maps = self.sel_maps;
+        let want_econ = self.sel_econ;
 
         self.busy = true;
         self.progress_done = 0;
@@ -282,6 +289,7 @@ impl InstallerView {
                 want_ui,
                 want_bundles,
                 want_maps,
+                want_econ,
                 restore_all,
                 |done, total, msg| {
                     d_bg.store(done, Ordering::Relaxed);
@@ -729,7 +737,7 @@ impl InstallerView {
                                     .bg(rgb(0x1e2a24))
                                     .text_xs()
                                     .text_color(rgb(TEXT_SECONDARY))
-                                    .child(format!("{} 檔", module.count_label())),
+                                    .child(module.badge_label()),
                             )
                             .when(applied, |el| {
                                 el.child(
@@ -787,6 +795,7 @@ impl InstallerView {
             .child(self.render_module_row(Module::Ui, 0, cx))
             .child(self.render_module_row(Module::Bundles, 1, cx))
             .child(self.render_module_row(Module::Maps, 2, cx))
+            .child(self.render_module_row(Module::Economy, 3, cx))
     }
 
     fn render_actions(&self, cx: &mut Context<Self>) -> impl IntoElement {
@@ -978,7 +987,7 @@ impl Render for InstallerView {
 
 pub fn run() {
     gpui::Application::new().run(|cx: &mut App| {
-        let bounds = gpui::Bounds::centered(None, gpui::size(px(780.0), px(700.0)), cx);
+        let bounds = gpui::Bounds::centered(None, gpui::size(px(780.0), px(760.0)), cx);
         let options = gpui::WindowOptions {
             window_bounds: Some(gpui::WindowBounds::Windowed(bounds)),
             titlebar: Some(gpui::TitlebarOptions {
@@ -993,7 +1002,7 @@ pub fn run() {
             }),
             is_resizable: true,
             is_minimizable: true,
-            window_min_size: Some(gpui::size(px(680.0), px(620.0))),
+            window_min_size: Some(gpui::size(px(680.0), px(680.0))),
             ..Default::default()
         };
 

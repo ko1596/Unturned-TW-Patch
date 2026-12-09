@@ -28,6 +28,7 @@ pub struct InstallStatus {
     pub ui_installed: bool,
     pub bundles_installed: bool,
     pub maps_installed: bool,
+    pub econ_installed: bool,
     pub legacy_detected: bool,
     pub installed_version: Option<String>,
     pub tracked_files: usize,
@@ -39,11 +40,16 @@ impl InstallStatus {
             Module::Ui => self.ui_installed,
             Module::Bundles => self.bundles_installed,
             Module::Maps => self.maps_installed,
+            Module::Economy => self.econ_installed,
         }
     }
 
     pub fn any_installed(&self) -> bool {
-        self.ui_installed || self.bundles_installed || self.maps_installed || self.legacy_detected
+        self.ui_installed
+            || self.bundles_installed
+            || self.maps_installed
+            || self.econ_installed
+            || self.legacy_detected
     }
 
     pub fn summary_labels(&self) -> Vec<&'static str> {
@@ -56,6 +62,9 @@ impl InstallStatus {
         }
         if self.maps_installed {
             labels.push("官方地圖");
+        }
+        if self.econ_installed {
+            labels.push("Steam 造型");
         }
         labels
     }
@@ -138,6 +147,7 @@ pub fn inspect_state(game: &Path) -> InstallStatus {
                     Module::Ui => status.ui_installed = true,
                     Module::Bundles => status.bundles_installed = true,
                     Module::Maps => status.maps_installed = true,
+                    Module::Economy => status.econ_installed = true,
                 }
             }
         }
@@ -158,6 +168,7 @@ pub fn sync_modules<F>(
     want_ui: bool,
     want_bundles: bool,
     want_maps: bool,
+    want_econ: bool,
     restore_all: bool,
     mut on_progress: F,
 ) -> Result<SyncSummary, String>
@@ -174,6 +185,7 @@ where
         (Module::Ui, want_ui && !restore_all),
         (Module::Bundles, want_bundles && !restore_all),
         (Module::Maps, want_maps && !restore_all),
+        (Module::Economy, want_econ && !restore_all),
     ] {
         if want {
             to_apply.push(module);
@@ -245,8 +257,8 @@ where
         }
     }
 
-    // 3. 若核心介面被取消勾選且 Localization/Tchinese 已空，刪除空資料夾
-    if to_remove_modules.contains(&Module::Ui) {
+    // 3. 若核心介面與造型皆未啟用且 Localization/Tchinese 已空，刪除空資料夾
+    if to_remove_modules.contains(&Module::Ui) && to_remove_modules.contains(&Module::Economy) {
         let loc_dir = game.join("Localization").join("Tchinese");
         remove_empty_dirs(&loc_dir);
     }
@@ -422,8 +434,8 @@ mod tests {
         fs::create_dir_all(existing.parent().unwrap()).unwrap();
         fs::write(&existing, b"ORIGINAL_USER_FILE").unwrap();
 
-        // 1. 套用核心介面 + 官方地圖（不裝 Bundles）
-        let sum = sync_modules(&game, true, false, true, false, |_, _, _| {}).unwrap();
+        // 1. 套用核心介面 + 官方地圖 + Steam 造型（不裝 Bundles）
+        let sum = sync_modules(&game, true, false, true, true, false, |_, _, _| {}).unwrap();
         assert!(sum.written > 150);
         assert_eq!(sum.backed_up, 1);
 
@@ -431,16 +443,22 @@ mod tests {
         assert!(st.ui_installed);
         assert!(!st.bundles_installed);
         assert!(st.maps_installed);
+        assert!(st.econ_installed);
+        assert!(game.join("Localization/Tchinese/EconInfo.json").is_file());
 
-        // 2. 取消勾選官方地圖並套用 -> 應只移除地圖，保留核心介面
-        let sum2 = sync_modules(&game, true, false, false, false, |_, _, _| {}).unwrap();
-        assert_eq!(sum2.removed, pack::PACK_MAPS_COUNT.parse::<usize>().unwrap());
+        // 2. 取消勾選官方地圖與 Steam 造型並套用 -> 應只保留核心介面
+        let sum2 = sync_modules(&game, true, false, false, false, false, |_, _, _| {}).unwrap();
+        assert_eq!(
+            sum2.removed,
+            pack::PACK_MAPS_COUNT.parse::<usize>().unwrap() + 1
+        );
         let st2 = inspect_state(&game);
         assert!(st2.ui_installed);
         assert!(!st2.maps_installed);
+        assert!(!st2.econ_installed);
 
         // 3. 全部還原 -> 原先已存在的檔案應完整還原，新增檔案全部移除，狀態資料夾也清除
-        let sum3 = sync_modules(&game, false, false, false, true, |_, _, _| {}).unwrap();
+        let sum3 = sync_modules(&game, false, false, false, false, true, |_, _, _| {}).unwrap();
         assert_eq!(sum3.restored, 1);
         assert_eq!(fs::read(&existing).unwrap(), b"ORIGINAL_USER_FILE");
         assert!(!game.join(STATE_DIR).exists());

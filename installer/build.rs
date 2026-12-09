@@ -23,6 +23,7 @@ fn main() {
     let mut ui_count = 0usize;
     let mut bundles_count = 0usize;
     let mut maps_count = 0usize;
+    let mut has_econ = false;
 
     for top in ["Localization", "Bundles", "Maps"] {
         let dir = translation_dir.join(top);
@@ -38,7 +39,13 @@ fn main() {
                     .to_string_lossy()
                     .replace('\\', "/");
                 match top {
-                    "Localization" => ui_count += 1,
+                    "Localization" => {
+                        if rel == "Localization/Tchinese/EconInfo.json" {
+                            has_econ = true;
+                        } else {
+                            ui_count += 1;
+                        }
+                    }
                     "Bundles" => bundles_count += 1,
                     "Maps" => maps_count += 1,
                     _ => {}
@@ -70,6 +77,7 @@ fn main() {
     println!("cargo:rustc-env=PACK_UI_COUNT={ui_count}");
     println!("cargo:rustc-env=PACK_BUNDLES_COUNT={bundles_count}");
     println!("cargo:rustc-env=PACK_MAPS_COUNT={maps_count}");
+    println!("cargo:rustc-env=PACK_ECON_INCLUDED={has_econ}");
     println!("cargo:rustc-env=PACK_TOTAL_COUNT={}", files.len());
 
     #[cfg(target_os = "windows")]

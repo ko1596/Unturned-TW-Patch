@@ -17,17 +17,19 @@ pub enum Module {
     Ui,
     Bundles,
     Maps,
+    Economy,
 }
 
 impl Module {
     #[cfg(test)]
-    pub const ALL: [Module; 3] = [Module::Ui, Module::Bundles, Module::Maps];
+    pub const ALL: [Module; 4] = [Module::Ui, Module::Bundles, Module::Maps, Module::Economy];
 
     pub fn title(self) -> &'static str {
         match self {
             Module::Ui => "遊戲核心介面",
             Module::Bundles => "物品、槍械、載具與 NPC",
             Module::Maps => "10 張官方地圖翻譯",
+            Module::Economy => "Steam 物品庫與造型翻譯",
         }
     }
 
@@ -35,20 +37,24 @@ impl Module {
         match self {
             Module::Ui => "主選單、遊戲內 HUD、設定選單、地圖編輯器與伺服器訊息",
             Module::Bundles => "裝備、建築、60 把專有槍械英中雙語對照、載具、NPC 對話與任務",
-            Module::Maps => "PEI、Washington、Russia、Germany、Yukon 等官方地圖名稱與說明",
+            Module::Maps => "10 張官方地圖標題與介紹（PEI、Washington、Russia、Germany 等）",
+            Module::Economy => "16,182 項 Steam 造型、武器塗裝、神話特效、寶箱與道具說明（EconInfo.json）",
         }
     }
 
-    pub fn count_label(self) -> &'static str {
+    pub fn badge_label(self) -> String {
         match self {
-            Module::Ui => PACK_UI_COUNT,
-            Module::Bundles => PACK_BUNDLES_COUNT,
-            Module::Maps => PACK_MAPS_COUNT,
+            Module::Ui => format!("{PACK_UI_COUNT} 檔"),
+            Module::Bundles => format!("{PACK_BUNDLES_COUNT} 檔"),
+            Module::Maps => format!("{PACK_MAPS_COUNT} 檔"),
+            Module::Economy => "16,182 項".to_string(),
         }
     }
 
     pub fn from_rel_path(rel: &str) -> Option<Module> {
-        if rel.starts_with("Localization/") {
+        if rel == "Localization/Tchinese/EconInfo.json" {
+            Some(Module::Economy)
+        } else if rel.starts_with("Localization/") {
             Some(Module::Ui)
         } else if rel.starts_with("Bundles/") {
             Some(Module::Bundles)
