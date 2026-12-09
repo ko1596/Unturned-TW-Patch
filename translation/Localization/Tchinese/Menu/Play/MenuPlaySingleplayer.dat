@@ -1,0 +1,68 @@
+Play_Button 離線遊玩
+Play_Button_Tooltip 前往此地圖。
+Browse_Servers_Label 瀏覽伺服器
+Browse_Servers_Tooltip 搜尋使用此地圖的網際網路伺服器。
+
+Any_Button 不限模式
+Easy_Button 簡單
+Normal_Button 普通
+Hard_Button 困難
+
+Config_Button 進階
+Config_Button_Tooltip 修改遊戲玩法設定。
+
+Reset_Button 重設世界
+Reset_Button_Tooltip 重設此地圖的單人遊戲存檔資料。
+Reset_Button_Confirm 重設
+Reset_Button_Confirm_Tooltip 此操作無法復原！
+Reset_Button_Deny 取消
+Reset_Button_Deny_Tooltip 保留此地圖的單人遊戲存檔資料。
+
+Maps_Official 官方
+Maps_Official_Tooltip 由 Nelson 製作
+Maps_Curated 精選
+Maps_Curated_Tooltip 嚴選的社群創作更新
+Maps_Workshop 工作坊
+Maps_Workshop_Tooltip 從工作坊下載
+Maps_Misc 雜項
+Maps_Misc_Tooltip 來自活動與測試
+
+Retired_View_Label 在工作坊檢視
+Retired_View_Tooltip 前往 Steam 工作坊檢視此地圖。
+Retired_Manage_Sub 訂閱
+Retired_Manage_Unsub 取消訂閱
+Retired_Manage_Tooltip 自動安裝或解除安裝此地圖。
+
+Manage_Workshop_Label 管理訂閱
+Manage_Workshop_Tooltip 管理已訂閱的工作坊項目
+
+Tiny 微型地圖
+Small 小型地圖
+Medium 中型地圖
+Large 大型地圖
+Insane 巨型地圖
+
+Curated_Map_Timed 期間限定
+Curated_Map_Timestamp {0}
+Curated_Map_Timestamp_Format yyyy/MM/dd
+
+Cheats_Label 允許作弊指令
+
+Survival 生存模式
+Horde 屍潮模式 [Alpha]
+Arena 競技場模式
+
+Info_WithVersion {0} - {1} - v{2}
+Info_MissingDependencies 缺少相依模組
+
+Creators 創作者：
+Collaborators 合作創作者：
+Thanks 特別感謝：
+Credits_Text 如果你喜歡 {0} 這張地圖，歡迎前往查看 {1} 來支持創作者！更多詳細資訊請參閱物資商店頁面。
+Credits_Tooltip 點擊此處檢視物資商店頁面。
+Timed_Text 此地圖為官方自工作坊精選推薦，展示期間至：<color=#00FF00>{0}</color>。期滿後仍可在 Steam 工作坊中下載遊玩。
+
+Feedback_Button 意見回饋與錯誤回報
+Feedback_Button_Tooltip 點擊此處查看討論區。
+
+Overlay 需要開啟 Steam 內嵌介面。

@@ -1,0 +1,32 @@
+Hint_Remove 移除已選：[{0}]
+
+RepairEdges_Label 修復邊緣接縫
+RepairEdges_Tooltip 若錯誤導致地形區塊間的高度圖邊緣不同步，可使用此功能修復。如遇到此情況，請回報為程式錯誤！
+
+ApplyToAllTiles_Label 將圖層複製到所有區塊
+ApplyToAllTiles_Tooltip 將這些材質複製到每一個地形區塊。
+ApplyToAllTiles_Confirm_Label 套用
+ApplyToAllTiles_Confirm_Tooltip 確認執行複製。
+ApplyToAllTiles_Deny_Label 取消
+ApplyToAllTiles_Deny_Tooltip 不要複製。
+
+ResetSplatmap_Label 重設材質
+ResetSplatmap_Tooltip 以第一層材質填滿整個地形區塊。
+ResetSplatmap_Confirm_Label 重設
+ResetSplatmap_Confirm_Tooltip 確認重設材質。
+ResetSplatmap_Deny_Label 取消
+ResetSplatmap_Deny_Tooltip 不要重設材質。
+
+ResetHeightmap_Label 重設高度
+ResetHeightmap_Tooltip 將地形區塊整平回零高度。
+ResetHeightmap_Confirm_Label 重設
+ResetHeightmap_Confirm_Tooltip 確認重設高度。
+ResetHeightmap_Deny_Label 取消
+ResetHeightmap_Deny_Tooltip 不要重設高度。
+
+SelectedLayer 已選圖層
+LayerGuid 資源 GUID
+ResetAsset 重設資源
+
+LayerNull 空白
+LayerMissing 無效

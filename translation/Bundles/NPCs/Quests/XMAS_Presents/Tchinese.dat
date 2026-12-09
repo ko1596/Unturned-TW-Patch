@@ -1,0 +1,8 @@
+Name 平安夜
+Description 聽說莫斯科各處散落了不少禮物，快去瞧瞧吧！
+
+Condition_0 開啟 {0}/{1} 個藍色禮物
+Condition_1 開啟 {0}/{1} 個橘色禮物
+Condition_2 開啟 {0}/{1} 個綠色禮物
+Condition_3 開啟 {0}/{1} 個紫色禮物
+Condition_4 開啟 {0}/{1} 個紅色禮物

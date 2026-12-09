@@ -1,0 +1,113 @@
+Sensitivity_Field_Label 滑鼠瞄準靈敏度（度／像素）
+Invert_Toggle_Label 反轉視角
+Invert_Flight_Toggle_Label 反轉飛行控制
+Aiming_Label 瞄準
+Crouching_Label 蹲下
+Proning_Label 俯臥
+Sprinting_Label 衝刺
+Leaning_Label 傾身
+Voice_Mode_Label 語音聊天模式
+
+SensitivityScalingMode_Label 靈敏度縮放模式
+SensitivityScalingMode_ProjectionRatio 焦距
+SensitivityScalingMode_ProjectionRatio_Tooltip 依目前視野與設定視野投影至螢幕的比例縮放靈敏度。
+SensitivityScalingMode_ZoomFactor 縮放倍率
+SensitivityScalingMode_ZoomFactor_Tooltip 依瞄準鏡放大倍率調整靈敏度。例如 8 倍鏡的靈敏度會降為 1/8。
+SensitivityScalingMode_Legacy 舊版
+SensitivityScalingMode_Legacy_Tooltip 保留 3.22.8.0 更新前的靈敏度手感。
+SensitivityScalingMode_None 停用
+SensitivityScalingMode_None_Tooltip 瞄準時不調整靈敏度。不建議使用。
+
+ProjectionRatioCoefficient_Label 投影比例係數
+ProjectionRatioCoefficient_Tooltip 「焦距」靈敏度縮放的倍率係數。
+
+Hold 長按
+Toggle 切換
+
+Layout_0 移動
+Layout_1 姿勢
+Layout_2 使用
+Layout_3 物品
+Layout_4 通訊
+Layout_5 介面
+Layout_6 載具
+Layout_7 編輯器
+Layout_8 模組／外掛
+Layout_9 快捷欄
+
+Key_0_Button 向左移動 [{0}]
+Key_1_Button 向右移動 [{0}]
+Key_2_Button 向前移動 [{0}]
+Key_3_Button 向後移動 [{0}]
+Key_4_Button 跳躍 [{0}]
+Key_5_Button 向左傾身 [{0}]
+Key_6_Button 向右傾身 [{0}]
+Key_7_Button 主要操作 [{0}]
+Key_8_Button 次要操作 [{0}]
+Key_9_Button 互動 [{0}]
+Key_10_Button 蹲下 [{0}]
+Key_11_Button 俯臥 [{0}]
+Key_12_Button 衝刺 [{0}]
+Key_13_Button 重新裝彈 [{0}]
+Key_14_Button 槍枝配件 [{0}]
+Key_15_Button 射擊模式 [{0}]
+Key_16_Button 儀表板 [{0}]
+Key_17_Button 背包 [{0}]
+Key_18_Button 合成 [{0}]
+Key_19_Button 技能 [{0}]
+Key_20_Button 地圖 [{0}]
+Key_21_Button 玩家清單 [{0}]
+Key_22_Button 語音聊天 [{0}]
+Key_23_Button 快速動作 [{0}]
+Key_24_Button 對齊測量 [{0}]
+Key_25_Button 聚焦視角 [{0}]
+Key_26_Button 工具 #1 [{0}]
+Key_27_Button 工具 #2 [{0}]
+Key_28_Button 工具 #3 [{0}]
+Key_29_Button 切換 HUD 顯示 [{0}]
+Key_30_Button 快速動作 [{0}]
+Key_31_Button 世界聊天 [{0}]
+Key_32_Button 區域聊天 [{0}]
+Key_33_Button 隊伍聊天 [{0}]
+Key_34_Button 手勢 [{0}]
+Key_35_Button 切換視覺模式 [{0}]
+Key_36_Button 切換戰術配件 [{0}]
+Key_37_Button 切換人稱視角 [{0}]
+Key_38_Button 卸下物品 [{0}]
+Key_39_Button 快速切換姿勢 [{0}]
+Key_40_Button 向左翻滾 [{0}]
+Key_41_Button 向右翻滾 [{0}]
+Key_42_Button 機頭上仰 [{0}]
+Key_43_Button 機頭下俯 [{0}]
+Key_44_Button 向左偏航 [{0}]
+Key_45_Button 向右偏航 [{0}]
+Key_46_Button 增加推力 [{0}]
+Key_47_Button 減少推力 [{0}]
+Key_48_Button 檢視武器 [{0}]
+Key_49_Button 旋轉物品 [{0}]
+Key_50_Button 工具 #4 [{0}]
+Key_51_Button 上升 [{0}]
+Key_52_Button 下降 [{0}]
+Key_53_Button 鎖定 [{0}]
+Key_54_Button 任務清單 [{0}]
+Key_55_Button 保留供未來除錯選單使用 [{0}]
+Key_56_Button 螢幕截圖 [{0}]
+Key_57_Button 重新整理資源 [{0}]
+Key_58_Button 剪貼簿除錯 [{0}]
+Key_59_Button 程式碼快捷鍵 #1 [{0}]
+Key_60_Button 程式碼快捷鍵 #2 [{0}]
+Key_61_Button 程式碼快捷鍵 #3 [{0}]
+Key_62_Button 程式碼快捷鍵 #4 [{0}]
+Key_63_Button 程式碼快捷鍵 #5 [{0}]
+Key_64_Button 物品 #1 [{0}]
+Key_65_Button 物品 #2 [{0}]
+Key_66_Button 物品 #3 [{0}]
+Key_67_Button 物品 #4 [{0}]
+Key_68_Button 物品 #5 [{0}]
+Key_69_Button 物品 #6 [{0}]
+Key_70_Button 物品 #7 [{0}]
+Key_71_Button 物品 #8 [{0}]
+Key_72_Button 物品 #9 [{0}]
+Key_73_Button 物品 #10 [{0}]
+Key_74_Button 釋放滑鼠游標 [{0}]
+Key_75_Button 略過合成選單 [{0}]

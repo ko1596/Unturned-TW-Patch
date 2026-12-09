@@ -1,0 +1,96 @@
+InsecureWarningText 警告：VALVE 反作弊系統（VAC）已停用
+ServerCode 伺服器代碼：{0}
+ServerCodeDetails 你的好友可以在「直接連線」選單中輸入此代碼加入伺服器，無須設定連接埠轉發。
+ServerCodeCopy 提示：使用「{0}」指令可將代碼複製到剪貼簿；或者在大多數終端機中，也能選取代碼後按 Ctrl+Insert 進行複製。
+
+FakeIPHeader Steam 指派的「FakeIP」位址：{0}
+FakeIPDetails 你的好友可以在「直接連線」選單中輸入此位址加入伺服器，無須設定連接埠轉發。
+FakeIPCopy 提示：使用「{0}」指令可將位址複製到剪貼簿；或者在大多數終端機中，也能選取位址後按 Ctrl+Insert 進行複製。
+
+PlayerConnectedText 正在連線：玩家 ID：{0} 名稱：{1} 角色：{2}
+PlayerDisconnectedText 正在中斷連線：玩家 ID：{0} 名稱：{1} 角色：{2}
+
+Dismiss_RPC_Credits 因大量發送封包而踢出：玩家 ID：{0} 名稱：{1} 角色：{2}
+Dismiss_Timeout 因長時間未動作而踢出：玩家 ID：{0} 名稱：{1} 角色：{2}
+Dismiss_Ping 因延遲（{0}）超過上限（{1}）而踢出：玩家 ID：{2} 名稱：{3} 角色：{4}
+
+Global [世界] {0} [{1}]：「{2}」
+Local [區域] {0} [{1}]：「{2}」
+Group [隊伍] {0} [{1}]：「{2}」
+
+Leg 腿部
+Arm 手臂
+Spine 軀幹
+Skull 頭部
+
+Bleeding {0} [{1}] 失血過多而死！
+Bones {0} [{1}] 因骨折致死！
+Freezing {0} [{1}] 凍死了！
+Burning {0} [{1}] 燒死了！
+Food {0} [{1}] 餓死了！
+Water {0} [{1}] 脫水而死！
+Gun {0} [{1}] 被 {3} [{4}] 射中{2}而死！
+Melee {0} [{1}] 被 {3} [{4}] 砍中{2}而死！
+Zombie {0} [{1}] 被殭屍咬死了！
+Animal {0} [{1}] 被野獸咬死了！
+Suicide {0} [{1}] 自我了斷了。
+Infection {0} [{1}] 因感染發作而死！
+Punch {0} [{1}] 被 {3} [{4}] 重擊{2}而死！
+Breath {0} [{1}] 窒息而死！
+Roadkill {0} [{1}] 被 {2} [{3}] 開車撞死了！
+Vehicle {0} [{1}] 被載具炸死了！
+Grenade {0} [{1}] 被 {2} [{3}] 用手榴彈炸死了！
+Shred {0} [{1}] 被撕成碎片了！
+Landmine {0} [{1}] 踩到地雷被炸死了！
+Arena {0} [{1}] 遭競技場淘汰！
+Missile {0} [{1}] 被 {2} [{3}] 用飛彈炸死了！
+Charge {0} [{1}] 被 {2} [{3}] 用遙控炸藥炸死了！
+Splash {0} [{1}] 被 {2} [{3}] 用爆裂彈炸死了！
+Sentry {0} [{1}] 被自動機槍塔射殺了！
+Acid {0} [{1}] 被殭屍炸死了！
+Boulder {0} [{1}] 被殭屍砸死了！
+Burner {0} [{1}] 被殭屍燒死了！
+Spit {0} [{1}] 被殭屍腐蝕致死！
+Spark {0} [{1}] 被殭屍電死了！
+
+Vote_Kick {0} [{1}] 發起了踢出 {2} [{3}] 的投票
+Vote_Pass 投票通過！
+Vote_Fail 投票未通過！
+
+Player_Group_Queue_Leave {0} 將於 {1} 秒後離開你的隊伍！
+Player_Group_Left {0} 已離開你的隊伍！
+
+New 全新
+Updated 已更新
+Rich_Presence_Editing 編輯地圖中：{0}
+Rich_Presence_Playing 遊玩中：{0}
+Rich_Presence_Menu 在主選單中
+Rich_Presence_Lobby 在大廳中
+
+Say 伺服器
+Console 主控台
+
+Map_Missing 找不到地圖 {0}，改用預設地圖 {1}！
+
+Overlay 需要啟用 Steam 內嵌介面。
+
+Shutdown 伺服器將於 {0} 後關閉
+
+ScheduledMaintenance_KickExplanation 排程維護
+ScheduledMaintenance_Timer 伺服器將於 {0} 後關閉以進行排程維護
+
+UpdateShutdown_KickExplanation 正在將遊戲更新至新版本 {0}
+RollbackShutdown_KickExplanation 正在將遊戲復原至舊版本 {0}
+UpdateShutdown_Timer 伺服器將於 {1} 後關閉並更新至新版本 {0}
+RollbackShutdown_Timer 伺服器將於 {1} 後關閉並復原至舊版本 {0}
+
+HUD_FPS {0} FPS
+HUD_Ping {0}ms
+HUD_DC 伺服器已 {0} 秒未回應，將於 {1} 秒後自動斷線
+HUD_Freecam_Orbiting 環繞模式
+HUD_Freecam_Tracking 追蹤模式
+HUD_Freecam_Locking 鎖定模式
+HUD_Freecam_Focusing 對焦模式
+HUD_Freecam_Smoothing 平滑移動
+HUD_Freecam_Building 建造視角
+HUD_Freecam_Spectating 觀戰模式

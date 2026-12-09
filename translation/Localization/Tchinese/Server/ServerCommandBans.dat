@@ -1,0 +1,10 @@
+NoBansErrorText 找不到任何封鎖紀錄。
+
+BansCommandText Bans
+BansInfoText Bans
+BansHelpText 顯示目前的封鎖名單。
+
+BansText 封鎖名單：
+BanNameText 玩家 ID：{0}
+BanJudgeText 執行者 ID：{0}
+BanStatusText 原因：{0} 持續時間：{1} 剩餘時間：{2}

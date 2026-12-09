@@ -1,0 +1,8 @@
+ObjectsButtonText 物件
+ObjectsButtonTooltip 地圖物件
+VisibilityButtonText 可見度
+VisibilityButtonTooltip 顯示控制
+PlayersButtonText 玩家
+PlayersButtonTooltip 玩家生成點
+VolumesButtonText 區域體積
+VolumesButtonTooltip 定義 3D 區域與範圍。

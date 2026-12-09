@@ -1,0 +1,9 @@
+InvalidSteamIDErrorText 無法將 {0} 轉換為 Steam ID。
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法將玩家移出白名單。
+
+UnpermitCommandText Unpermit
+UnpermitInfoText Unpermit [SteamID]
+UnpermitHelpText 將指定玩家從允許加入伺服器的白名單中移除。
+
+UnpermitText 已成功將 {0} 移出白名單！

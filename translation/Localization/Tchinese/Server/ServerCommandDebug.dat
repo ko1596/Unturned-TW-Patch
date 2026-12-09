@@ -1,0 +1,11 @@
+NotRunningErrorText 伺服器未運行時無法查看除錯資訊。
+
+DebugCommandText Debug
+DebugInfoText Debug
+DebugHelpText 提供目前伺服器的運行狀態資訊。
+
+DebugText 伺服器狀態
+DebugUPSText 每秒更新率（UPS）：{0}%
+DebugTPSText 每秒運算率（TPS）：{0}%
+DebugZombiesText 活躍殭屍數：{0}
+DebugAnimalsText 活躍動物數：{0}

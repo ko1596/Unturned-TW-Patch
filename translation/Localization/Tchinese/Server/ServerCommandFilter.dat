@@ -1,0 +1,7 @@
+RunningErrorText 伺服器運行中無法啟用名稱篩選。
+
+FilterCommandText Filter
+FilterInfoText Filter
+FilterHelpText 過濾並阻擋名稱包含非英數字元的玩家。
+
+FilterText 已成功啟用名稱篩選。

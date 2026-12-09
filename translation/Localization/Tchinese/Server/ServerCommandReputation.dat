@@ -1,0 +1,12 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[聲望值] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法給予玩家聲望值。
+CheatsErrorText 停用作弊模式時無法給予聲望值。
+
+ReputationCommandText Reputation
+ReputationInfoText Reputation [SteamID | 玩家]/[聲望值]
+ReputationHelpText 給予指定玩家一定數量的聲望值。
+
+ReputationText 已成功給予 {0} {1} 點聲望值！

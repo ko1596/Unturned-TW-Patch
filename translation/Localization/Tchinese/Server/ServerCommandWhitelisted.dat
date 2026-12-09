@@ -1,0 +1,7 @@
+RunningErrorText 伺服器執行中無法啟用白名單模式。
+
+WhitelistedCommandText Whitelisted
+WhitelistedInfoText Whitelisted
+WhitelistedHelpText 設定僅允許白名單內的玩家加入伺服器。
+
+WhitelistedText 已成功啟用白名單模式。

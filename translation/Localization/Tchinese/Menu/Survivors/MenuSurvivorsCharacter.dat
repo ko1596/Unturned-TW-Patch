@@ -1,0 +1,20 @@
+Name_Label {0}
+Nick_Label [{0}]
+
+Name_Field_Label 公開名稱
+Nick_Field_Label 私人名稱
+
+Skillset_0 平民
+Skillset_1 消防員
+Skillset_2 警察
+Skillset_3 特戰隊員
+Skillset_4 農夫
+Skillset_5 漁夫
+Skillset_6 伐木工
+Skillset_7 工人
+Skillset_8 廚師
+Skillset_9 竊賊
+Skillset_10 醫師
+Skillset_Box_Label 職業技能：
+
+Overlay 需要啟用 Steam 內嵌介面。

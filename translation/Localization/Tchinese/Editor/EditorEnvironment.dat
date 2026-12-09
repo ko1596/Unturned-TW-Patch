@@ -1,0 +1,11 @@
+LightingButtonText 光照
+LightingButtonTooltip 日夜循環
+
+RoadsButtonText 道路
+RoadsButtonTooltip 鋪路工具
+
+NavigationButtonText 導航
+NavigationButtonTooltip 尋路網格
+
+NodesButtonText 節點
+NodesButtonTooltip 環境節點

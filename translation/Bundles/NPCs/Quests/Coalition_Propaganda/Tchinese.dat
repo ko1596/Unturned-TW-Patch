@@ -1,0 +1,8 @@
+Name 傳遞消息
+Description 為了讓沒有無線電的倖存者也能找到路，<color=legendary>Laurence 指揮官</color>打算張貼指引前往解放者號的海報。他建議把海報貼在各城鎮與城市的警察局裡。
+
+Condition_0 Jhavesk 警察局 {0}/1
+Condition_1 Yekaterinburg 警察局 {0}/1
+Condition_2 聖彼得堡警察局 {0}/1
+Condition_3 莫斯科西區警察局 {0}/1
+Condition_4 莫斯科南區警察局 {0}/1

@@ -1,0 +1,17 @@
+Cosmetics_Button 套用外觀
+Cosmetics_Button_Tooltip 顯示外觀飾品
+Add_Button 放上裝備 [{0}]
+Add_Button_Tooltip 放上手持物品
+Remove_Button 取下衣物 [{0}]
+Remove_Button_Tooltip 從人偶身上取下
+Swap_Button 交換衣物
+Swap_Button_Tooltip 與人偶交換衣物
+Pose_Button_Tooltip 調整姿勢
+Mirror_Button 左右翻轉
+Mirror_Button_Tooltip 翻轉姿勢
+Cancel_Button 取消
+Cancel_Button_Tooltip 不進行變更
+
+T T 字姿勢
+Classic 經典姿勢
+Lie 放鬆姿勢

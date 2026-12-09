@@ -1,0 +1,12 @@
+NoModeErrorText 找不到名為 {0} 的難度模式。
+RunningErrorText 伺服器運行中無法變更難度模式。
+
+ModeCommandText Mode
+ModeInfoText Mode [Easy | Normal | Hard]
+ModeHelpText 設定伺服器的遊戲難度（Easy 簡單／Normal 普通／Hard 困難）。
+
+ModeText 已成功將難度模式設為 {0}！
+
+ModeEasy 簡單
+ModeNormal 普通
+ModeHard 困難

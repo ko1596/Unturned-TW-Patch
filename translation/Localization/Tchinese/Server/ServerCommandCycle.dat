@@ -1,0 +1,8 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+HordeErrorText 無法在屍潮地圖設定日夜循環。
+ArenaErrorText 無法在競技場地圖設定日夜循環。
+
+CycleCommandText Cycle
+CycleInfoText Cycle [數值]
+CycleText 已成功將日夜循環長度設為 {0} 秒！
+CycleHelpText 設定日夜循環的總長度（單位：秒）。

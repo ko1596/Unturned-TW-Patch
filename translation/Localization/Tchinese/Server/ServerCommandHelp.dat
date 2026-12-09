@@ -1,0 +1,7 @@
+NoCommandErrorText 找不到名為 {0} 的指令。
+
+HelpCommandText Help
+HelpInfoText Help [指令]
+HelpHelpText 提供各項指令的說明資訊。
+
+HelpText 可用指令：

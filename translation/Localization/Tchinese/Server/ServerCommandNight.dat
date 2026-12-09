@@ -1,0 +1,8 @@
+NightCommandText Night
+NightInfoText Night
+NightHelpText 將目前時間設為夜晚。
+NotRunningErrorText 伺服器未運行時無法將時間設為夜晚。
+HordeErrorText 無法在屍潮地圖設定時間。
+ArenaErrorText 無法在競技場地圖設定時間。
+
+NightText 已成功將時間設為夜晚！

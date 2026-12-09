@@ -1,0 +1,285 @@
+Rarity_0 普通
+Rarity_1 罕見
+Rarity_2 稀有
+Rarity_3 史詩
+Rarity_4 傳奇
+Rarity_5 神話
+
+Type_0 帽子
+Type_1 褲子
+Type_2 上衣
+Type_3 面具
+Type_4 背包
+Type_5 背心
+Type_6 眼鏡
+Type_7 遠程武器
+Type_8 瞄準鏡配件
+Type_9 戰術配件
+Type_10 握把配件
+Type_11 槍管配件
+Type_12 彈匣配件
+Type_13 食物
+Type_14 飲料
+Type_15 醫療用品
+Type_16 近戰武器
+Type_17 燃料桶
+Type_18 工具
+Type_19 路障
+Type_20 儲物設施
+Type_21 信標
+Type_22 植物
+Type_23 陷阱
+Type_24 建築結構
+Type_25 合成材料
+Type_26 投射物
+Type_27 生長促進劑
+Type_28 光學儀器
+Type_29 儲水容器
+Type_30 釣魚竿
+Type_31 降落傘
+Type_32 地圖
+Type_33 鑰匙
+Type_34 箱子
+Type_35 拘束器具
+Type_36 解鎖器具
+Type_37 液體儲存槽
+Type_38 發電機
+Type_39 遙控引爆器
+Type_40 遙控炸藥
+Type_41 經驗值儲存器
+Type_42 輻射過濾器
+Type_43 自動砲塔
+Type_44 工具
+Type_45 工具
+Type_46 指北針
+Type_47 抽油機
+Type_48 油漆
+Type_49 載具撬鎖工具
+
+Hotkey_Set 快捷鍵：{0}
+Hotkey_Unset 快捷鍵：[3-9]
+
+Rarity_Type_Label {0} {1}
+Quality 品質：{0}%
+Amount 數量：{0}
+
+Refill 水量：{0}
+Empty 空的
+Full 已滿
+Clean 乾淨
+Salty 鹹水
+Dirty 髒污
+
+Ammo 彈藥：{0} {1}/{2}
+None 空的
+
+ItemDescription_AmountWithCapacity 數量：{0}/{1}
+ItemDescription_SightAttachment 瞄準鏡：{0}
+ItemDescription_TacticalAttachment 戰術配件：{0}
+ItemDescription_GripAttachment 握把：{0}
+ItemDescription_BarrelAttachment 槍管：{0}
+ItemDescription_Clothing_Armor 護甲：{0}
+ItemDescription_Clothing_Earpiece 可收聽無線電通訊。
+ItemDescription_Clothing_ExplosionArmor 防爆護甲：{0}
+ItemDescription_Clothing_FireProof 提供火焰防護。
+ItemDescription_Clothing_RadiationProof 提供輻射防護。
+ItemDescription_Clothing_FallingBoneBreakingProof 防止從高處墜落時造成骨折。
+ItemDescription_ClothingMovementSpeedModifier 穿戴時移動速度：{0}
+ItemDescription_FallingDamageModifier 墜落傷害：{0}
+ItemDescription_FilterDegradationRateMultiplier 濾罐損耗速度：{0}
+ItemDescription_EquipableMovementSpeedModifier 手持時移動速度：{0}
+ItemDescription_PelletCount 彈丸數量：{0}
+ItemDescription_BulletDamageModifier 子彈傷害：{0}
+ItemDescription_RecoilModifier_X 水平後座力控制：{0}
+ItemDescription_RecoilModifier_Y 垂直後座力控制：{0}
+ItemDescription_RecoilModifier_Aiming 瞄準後座力控制：{0}
+ItemDescription_AimDurationModifier 瞄準速度：{0}
+ItemDescription_AimingMovementSpeedModifier 瞄準時移動速度：{0}
+ItemDescription_SpreadModifier 準確度：{0}
+ItemDescription_SwayModifier 瞄準鏡晃動：{0}
+ItemDescription_AimingSpreadModifier 瞄準準確度：{0}
+ItemDescription_ZoomFactor 放大倍率：{0}x
+ItemDescription_ThirdPersonZoomFactor 放大倍率（第三人稱）：{0}x
+ItemDescription_BulletGravityModifier 子彈下墜：{0}
+ItemDescription_InvulnerableModifier 將槍枝升級為重型武器：可對堅固目標造成傷害。
+ItemDescription_Consumeable_Explosive 食用時會引發爆炸。
+ItemDescription_Consumeable_HealthPositive 恢復生命值：{0}
+ItemDescription_Consumeable_HealthNegative 扣除生命值：{0}
+ItemDescription_Consumeable_FoodPositive 恢復飽食度：{0}
+ItemDescription_Consumeable_FoodNegative 消耗飽食度：{0}
+ItemDescription_Consumeable_WaterPositive 恢復水分：{0}
+ItemDescription_Consumeable_WaterNegative 消耗水分：{0}
+ItemDescription_Consumeable_VirusPositive 恢復免疫力：{0}
+ItemDescription_Consumeable_VirusNegative 感染傷害：{0}
+ItemDescription_Consumeable_StaminaPositive 恢復體力：{0}
+ItemDescription_Consumeable_StaminaNegative 消耗體力：{0}
+ItemDescription_Consumeable_OxygenPositive 恢復氧氣：{0}
+ItemDescription_Consumeable_OxygenNegative 消耗氧氣：{0}
+ItemDescription_Consumeable_WarmthPositive 提供保暖：{0}
+ItemDescription_ConsumeableBleeding_Heal 可止血。
+ItemDescription_ConsumeableBleeding_Cut 會導致流血。
+ItemDescription_ConsumeableBones_Heal 可治療骨折。
+ItemDescription_ConsumeableBones_Break 會導致骨折。
+ItemDescription_ConsumeableMoldy 品質過低表示已腐壞／發霉，食用會降低免疫力。
+ItemDescription_Firerate 射速：{0} 發／分
+ItemDescription_Spread 彈道散布（腰射）：{0}°
+ItemDescription_Spread_Aim 彈道散布（瞄準）：{0}°
+ItemDescription_DamageFalloff 傷害衰減從 {0} 開始，於 {1} 處降至 {2}。
+ItemDescription_WeaponRange 射程：{0}
+ItemDescription_WeaponDamage_Player_Head 玩家頭部傷害：{0}
+ItemDescription_WeaponDamage_Player_Body 玩家身體傷害：{0}
+ItemDescription_WeaponDamage_Player_Arm 玩家手臂傷害：{0}
+ItemDescription_WeaponDamage_Player_Leg 玩家腿部傷害：{0}
+ItemDescription_WeaponDamage_Player_FoodPositive 命中恢復飽食度：{0}
+ItemDescription_WeaponDamage_Player_FoodNegative 飢餓傷害：{0}
+ItemDescription_WeaponDamage_Player_WaterPositive 命中恢復水分：{0}
+ItemDescription_WeaponDamage_Player_WaterNegative 口渴傷害：{0}
+ItemDescription_WeaponDamage_Player_VirusPositive 命中恢復免疫力：{0}
+ItemDescription_WeaponDamage_Player_VirusNegative 感染傷害：{0}
+ItemDescription_WeaponDamage_Player_HallucinationPositive 命中引發幻覺：{0}
+ItemDescription_WeaponDamage_Player_HallucinationNegative 命中消除幻覺：{0}
+ItemDescription_WeaponBleeding_Always 命中必定導致流血。
+ItemDescription_WeaponBleeding_Heal 命中可止血。
+ItemDescription_WeaponBones_Always 命中會導致骨折。
+ItemDescription_WeaponBones_Heal 命中可治療骨折。
+ItemDescription_WeaponDamage_Zombie_Head 殭屍頭部傷害：{0}
+ItemDescription_WeaponDamage_Zombie_Body 殭屍身體傷害：{0}
+ItemDescription_WeaponDamage_Zombie_Arm 殭屍手臂傷害：{0}
+ItemDescription_WeaponDamage_Zombie_Leg 殭屍腿部傷害：{0}
+ItemDescription_WeaponDamage_Animal_Head 動物頭部傷害：{0}
+ItemDescription_WeaponDamage_Animal_Body 動物身體傷害：{0}
+ItemDescription_WeaponDamage_Animal_Limb 動物四肢傷害：{0}
+ItemDescription_WeaponDamage_Barricade 路障傷害：{0}
+ItemDescription_WeaponDamage_Structure 建築結構傷害：{0}
+ItemDescription_WeaponDamage_Vehicle 載具傷害：{0}
+ItemDescription_WeaponDamage_Resource 資源採集傷害：{0}
+ItemDescription_WeaponDamage_Object 物件傷害：{0}
+ItemDescription_WeaponDamage_Invulnerable 重型武器：可對堅固目標造成傷害。
+ItemDescription_ExplosiveBullet 命中時會爆炸。
+ItemDescription_ExplosionBlastRadius 爆炸半徑：{0}
+ItemDescription_ExplosionPlayerDamage 玩家傷害（爆炸）：{0}
+ItemDescription_ExplosionZombieDamage 殭屍傷害（爆炸）：{0}
+ItemDescription_ExplosionAnimalDamage 動物傷害（爆炸）：{0}
+ItemDescription_ExplosionBarricadeDamage 路障傷害（爆炸）：{0}
+ItemDescription_ExplosionStructureDamage 建築結構傷害（爆炸）：{0}
+ItemDescription_ExplosionVehicleDamage 載具傷害（爆炸）：{0}
+ItemDescription_ExplosionResourceDamage 資源採集傷害（爆炸）：{0}
+ItemDescription_ExplosionObjectDamage 物件傷害（爆炸）：{0}
+ItemDescription_Buildable_ArmorTier_Low 裝甲等級：低
+ItemDescription_Buildable_ArmorTier_High 裝甲等級：高
+ItemDescription_Buildable_CannotPickup 放置後無法收回。
+ItemDescription_Buildable_CannotSalvage 受損時無法拆解。
+ItemDescription_Buildable_CannotRepair 受損時無法修理。
+ItemDescription_Buildable_Health 生命值：{0}
+ItemDescription_Buildable_ExplosionProof 不受爆炸傷害影響。
+ItemDescription_Buildable_Lockable 對隊伍以外的玩家上鎖。
+ItemDescription_Buildable_Invulnerable 堅固：只能被重型武器破壞。
+ItemDescription_Farmable_GrowSpecificItem 產出：{0}
+ItemDescription_Farmable_RequiresSoil 必須種植在可耕作的土地上。
+ItemDescription_Farmable_CanFertilize 可使用肥料加速生長。
+ItemDescription_Farmable_AffectedByAgricultureSkill 產量受農耕技能等級影響。
+ItemDescription_Farmable_AffectedByRain 下雨天可加速生長。
+ItemDescription_Trap_BreaksBones 觸發陷阱會導致骨折。
+ItemDescription_Trap_DamagesTires 陷阱可刺破輪胎。
+ItemDescription_Trap_RequiresPower 陷阱需要電力才能運作。
+ItemDescription_Trap_PlayerDamage 玩家傷害：{0}
+ItemDescription_Trap_ZombieDamage 殭屍傷害：{0}
+ItemDescription_Trap_AnimalDamage 動物傷害：{0}
+ItemDescription_StorageDimensions 儲物空間：{0} x {1}
+ItemDescription_Throwable_Flash 會使附近直視爆炸處的玩家暫時致盲。
+ItemDescription_Throwable_Sticky 命中後會黏附在表面上。
+ItemDescription_Throwable_ExplodeOnImpact 碰撞後立即引爆。
+ItemDescription_Throwable_FuseLength 引信時間：{0}
+ItemDescription_Melee_StrongAttackModifier 重擊傷害：{0}
+ItemDescription_Melee_StrongAttackStamina 重擊體力消耗：{0}
+ItemDescription_ArrestEnd_UnlocksItem 可解開：{0}
+ItemDescription_FuelAmountWithCapacity 燃料：{0}/{1} ({2})
+ItemDescription_FuelCapacity 燃料容量：{0}
+ItemDescription_WaterCapacity 蓄水容量：{0}
+ItemDescription_FuelBurnRate 耗油量：{0}／小時
+ItemDescription_FuelMaxRuntime 最長運轉時間：{0} 小時
+ItemDescription_AmmoConsumptionProbability 彈藥消耗機率：{0}
+ItemDescription_QualityConsumptionProbability 品質損耗機率：{0}
+ItemDescription_ProvidesCraftingTags 提供合成功能：
+ItemDescription_ListItem • {0}
+ItemDescription_LockpickFailureProbability 失敗機率：{0}
+ItemDescription_FishingRod_BiteIntervalMultiplier 誘魚速度：{0}
+ItemDescription_FishingRod_CaptureSpeedMultiplier 捕獲速度：{0}
+ItemDescription_FishingRod_EscapeSpeedMultiplier 魚隻掙脫速度：{0}
+
+Equip_Button 裝備
+Equip_Button_Tooltip 裝備到手中。
+Dequip_Button 卸下
+Dequip_Button_Tooltip 從手中卸下。
+Drop_Button 丟棄
+Drop_Button_Tooltip 丟棄到地面上。
+Pickup_Button 撿起
+Pickup_Button_Tooltip 從地面撿起。
+
+Take_Button 取出
+Take_Button_Tooltip 從儲物空間取出。
+Store_Button 存入
+Store_Button_Tooltip 存入儲物空間。
+
+Repair_Button 修理
+Repair_Button_Tooltip 修理至 100% 品質。
+Salvage_Button 拆解
+Salvage_Button_Tooltip 拆解為組成材料。
+Refill_Button 裝彈
+Refill_Button_Tooltip 重新填裝子彈。
+Stack_Button 堆疊
+Stack_Button_Tooltip 將物品合併為一組。
+Unstack_Button 拆分
+Unstack_Button_Tooltip 將物品拆分為單個。
+
+ActionBlueprint_SkipCraftingTooltip 略過合成選單 [{0}]
+ActionBlueprint_CraftAllTooltip 全部合成 [{0}]
+
+Attachments_Button 卸除配件
+Attachments_Button_Tooltip 拆下所有配件。
+
+Craft_Rag_Button 合成碎布
+Craft_Rag_Button_Tooltip 升級為碎布。
+Craft_Bandage_Button 合成繃帶
+Craft_Bandage_Button_Tooltip 升級為繃帶。
+Craft_Dressing_Button 合成敷料
+Craft_Dressing_Button_Tooltip 升級為敷料。
+Craft_Seed_Button 製作種子
+Craft_Seed_Button_Tooltip 拆解出種子。
+
+Swap_Cosmetics_Tooltip 切換造型飾品
+Swap_Skins_Tooltip 切換外觀塗裝
+Swap_Mythics_Tooltip 切換神話特效
+
+Vehicle_Lock_On 上鎖 [{0}]
+Vehicle_Lock_Off 解鎖 [{0}]
+Vehicle_Lock_Tooltip 防止載具被他人偷走。
+Vehicle_Horn 按喇叭 [{0}]
+Vehicle_Horn_Tooltip 發出警示音效。
+Vehicle_Headlights_On 開啟頭燈 [{0}]
+Vehicle_Headlights_Off 關閉頭燈 [{0}]
+Vehicle_Headlights_Tooltip 照亮夜間行車視線。
+Vehicle_Sirens_On 開啟警笛 [{0}]
+Vehicle_Sirens_Off 關閉警笛 [{0}]
+Vehicle_Sirens_Tooltip 發出緊急警報音效。
+Vehicle_Blimp_On 上升 [{0}]
+Vehicle_Blimp_Off 下降 [{0}]
+Vehicle_Blimp_Tooltip 調整飛船壓艙配重。
+Vehicle_Hook 拖曳纜繩 [{0}]
+Vehicle_Hook_Tooltip 拖吊附近的載具。
+Vehicle_Seat_Empty 空位
+Vehicle_Seat_Slot {0} [{1}]
+Vehicle_Steal_Battery 偷取電池
+Vehicle_Steal_Battery_Tooltip 從引擎拆下電池。
+Vehicle_Skin_On 套用塗裝
+Vehicle_Skin_Off 清除塗裝
+Vehicle_Skin_Tooltip 套用你目前的載具塗裝。
+
+Hands 手持物品
+Storage 儲物空間
+Storage_Trunk {0} 後車廂儲物空間
+Area 附近物品
+
+Rot_X X++
+Rot_Y Y++
+Rot_Z Z++

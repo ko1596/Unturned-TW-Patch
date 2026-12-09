@@ -1,0 +1,30 @@
+MaxPreviewSamples 預覽取樣上限
+
+DensityTarget 目標密度
+BrushStrength 筆刷強度 [{0}]
+BrushFalloff 筆刷衰減 [{0}]
+BrushRadius 筆刷半徑 [{0}]
+
+Mode_Paint 繪製 [{0}]
+Mode_Exact 精確放置 [{0}]
+Mode_Bake 烘焙 [{0}]
+Mode_Label 模式
+
+Bake_Cancel 取消烘焙
+Bake_Local 烘焙附近區域
+Bake_Global 全域烘焙
+Bake_Clear 清除烘焙結果
+Bake_ApplyScale 烘焙套用縮放
+Bake_Objects 烘焙物件
+Bake_Resources 烘焙資源
+Bake_InstancedMeshes 烘焙實例化網格
+
+SelectedAsset 已選資源 [{0}]
+
+SearchType_Assets 資源
+SearchType_Collections 集合
+SearchType_Label 搜尋類型
+
+SearchHint 名稱篩選
+
+Hint_Paint 移除：[{0}] 移除已選：[{1}] 移除已烘焙：[{2}]

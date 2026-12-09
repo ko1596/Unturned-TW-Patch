@@ -1,0 +1,31 @@
+Return_Button 返回
+Return_Button_Tooltip 返回
+
+Exit_Button 離開遊戲
+Exit_Button_Tooltip 離開遊戲並返回桌面。
+
+Support_Label 技術支援
+Support_Tooltip 疑難排解、常見問題、回報問題等。
+
+Trello_Button Trello 開發路線圖
+Trello_Button_Tooltip 搶先一覽未來更新計畫！
+
+Bsky_Button Bluesky 消息
+Bsky_Button_Tooltip 開發資訊與更新通知。
+
+Steam_Button Steam 最新消息
+Steam_Button_Tooltip 查看完整公告文章與社群留言。
+
+Credits_Button 製作團隊
+Credits_Button_Tooltip 所有參與 Unturned 開發與製作的人員。
+
+Forum_Button 論壇
+Forum_Button_Tooltip 官方社群討論區。
+
+Blog_Button 新聞公告
+Blog_Button_Tooltip 開發日誌與官方公告。
+
+Wiki_Button Wiki 百科
+Wiki_Button_Tooltip 由社群共同維護的遊戲資料庫。
+
+Overlay 需要啟用 Steam 內嵌介面。

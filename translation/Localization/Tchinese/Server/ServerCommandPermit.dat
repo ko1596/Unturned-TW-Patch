@@ -1,0 +1,10 @@
+InvalidParameterErrorText 找不到符合 [SteamID]/[標籤] 格式的參數。
+InvalidSteamIDErrorText 無法將 {0} 轉換為 Steam ID。
+
+NotRunningErrorText 伺服器未執行時無法將玩家加入白名單。
+
+PermitCommandText Permit
+PermitInfoText Permit [SteamID]/[標籤]
+PermitHelpText 將指定玩家加入允許進入伺服器的白名單。
+
+PermitText 已成功將 {0}（{1}）加入白名單！

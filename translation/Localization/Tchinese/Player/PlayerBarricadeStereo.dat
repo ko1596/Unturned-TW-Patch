@@ -1,0 +1,6 @@
+Stop_Button 停止
+Stop_Button_Tooltip 暫停播放
+Close_Button 關閉
+Close_Button_Tooltip 隱藏
+
+Volume_Slider_Label 音量：{0}%

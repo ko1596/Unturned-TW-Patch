@@ -1,0 +1,2 @@
+Name 角色模型替換測試
+Description 以 Character_Mesh_Override_# 替換網格模型，並以 Character_Material_Override 替換材質。

@@ -1,0 +1,8 @@
+Floors 地板
+Roofs 屋頂
+Walls 牆壁
+Pillars 支柱
+NoItems 無可用項目
+
+AvailableAmount 現有數量：{0}
+CraftableAmount 可合成數量：{0}

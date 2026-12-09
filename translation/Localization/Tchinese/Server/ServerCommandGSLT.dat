@@ -1,0 +1,7 @@
+RunningErrorText 伺服器運行中無法變更登入權杖。
+
+GSLTCommandText GSLT
+GSLTInfoText GSLT [登入權杖]
+GSLTHelpText 設定遊戲伺服器登入權杖（GSLT）。
+
+SetText 已成功設定遊戲伺服器登入權杖。

@@ -1,0 +1,3 @@
+EffectCommandText EffectUI
+EffectInfoText EffectUI [特效ID]
+EffectHelpText 為執行此指令的玩家生成介面特效。

@@ -1,0 +1,16 @@
+ConnectButtonText 直接連線
+ConnectButtonTooltip 透過伺服器代碼，或輸入已知的位址與連接埠進行連線。
+ServersButtonText 多人遊戲
+ServersButtonTooltip 瀏覽伺服器，透過網路與其他玩家一同遊玩。
+ServerBookmarksButtonText 書籤
+ServerBookmarksButtonTooltip 瀏覽已加入書籤的多人伺服器。
+SingleplayerButtonText 單人遊戲
+SingleplayerButtonTooltip 離線獨自進行遊戲，無其他玩家。
+LobbiesButtonText 遊戲大廳
+LobbiesButtonTooltip 與好友組隊，一同加入相同的伺服器。
+TutorialButtonText 新手教學
+TutorialButtonTooltip 學習基本遊戲操作。
+Tutorial_Confirm_Label 開始遊戲
+Tutorial_Confirm_Tooltip 繼續並進入新手教學。
+Tutorial_Deny_Label 取消
+Tutorial_Deny_Tooltip 取消進入新手教學。

@@ -1,0 +1,4 @@
+Name 溜走的大魚
+Description 如果你碰巧釣到 Wallace 的宿敵——<color=legendary>巨型魷魚</color>，他一定很想親眼瞧瞧！不過要有心理準備，牠極為罕見，釣到的機率微乎其微。
+
+Condition_0 釣到 {0}/{1} {2}

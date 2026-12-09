@@ -1,0 +1,91 @@
+Zoom_In_Button 放大
+Zoom_In_Button_Tooltip 放大地圖
+
+Zoom_Out_Button 縮小
+Zoom_Out_Button_Tooltip 縮小地圖
+
+Center_Button 定位
+Center_Button_Tooltip 將地圖置中於角色位置
+
+ShowMarkersToggle_Label 顯示標記
+ShowMarkersToggle_Tooltip 切換是否顯示地圖上的標記。
+ShowPlayerNamesToggle_Label 顯示玩家名稱
+ShowPlayerNamesToggle_Tooltip 切換是否顯示其他玩家的名稱。
+ShowPlayerAvatarsToggle_Label 顯示玩家頭像
+ShowPlayerAvatarsToggle_Tooltip 切換是否顯示其他玩家的頭像。
+
+Chart 路線地圖
+Satellite 衛星地圖
+
+Quests 任務：{0}
+Quests_Tooltip 查看任務清單
+Groups 群組
+Groups_Tooltip 查看群組清單
+Players 玩家：{0}/{1}
+Players_Tooltip 查看玩家清單
+
+Group_Members 成員：{0}/{1}
+Group_Rename 重新命名
+Group_Rename_Tooltip 確認新名稱
+Group_Leave 離開
+Group_Leave_Tooltip 離開群組
+Group_Delete 刪除群組
+Group_Delete_Tooltip 解散群組並踢除所有成員
+Group_Delete_Confirm 解散
+Group_Delete_Confirm_Tooltip 放棄群組並踢除所有成員
+Group_Delete_Deny 取消
+Group_Delete_Deny_Tooltip 保留群組
+Group_Join 加入
+Group_Join_Tooltip 接受邀請
+Group_Ignore 忽略
+Group_Ignore_Tooltip 取消邀請
+Group_Create 建立新群組
+Group_Create_Tooltip 成為群組擁有者
+Group_Promote 晉升
+Group_Promote_Tooltip 提升階級
+Group_Demote 降級
+Group_Demote_Tooltip 降低階級
+
+Radio_Frequency_Label 無線電頻率：
+Radio_Frequency_Tune 調頻
+Radio_Frequency_Tune_Tooltip 調整無線電頻率
+Radio_Frequency_Reset 重設
+Radio_Frequency_Reset_Tooltip 恢復預設頻率
+
+Group_Rank_Member 成員
+Group_Rank_Admin 管理員
+Group_Rank_Owner 擁有者
+
+Streamer 實況模式
+MuteVoiceChat_Label 靜音語音
+UnmuteVoiceChat_Label 解除語音靜音
+MuteTextChat_Label 靜音聊天
+UnmuteTextChat_Label 解除聊天靜音
+Mute_Tooltip 靜音／解除靜音
+Vote_Kick 踢出
+Vote_Kick_Tooltip 發起踢出玩家投票
+Group_Kick 踢出
+Group_Kick_Tooltip 移除成員
+Group_Invite 邀請
+Group_Invite_Tooltip 傳送群組邀請
+Spy 監看
+Spy_Tooltip 螢幕截圖
+
+SortPlayers_Name 依名稱排序 (A-Z)
+SortPlayers_Group 依群組排序
+
+No_Chart 找不到路線地圖
+No_GPS 找不到 GPS
+
+Rep {0} [{1}]
+Rep_Neutral 中立
+Rep_Vigilante 義警
+Rep_Constable 警員
+Rep_Deputy 副警長
+Rep_Sheriff 警長
+Rep_Paragon 正義典範
+Rep_Thug 暴徒
+Rep_Outlaw 亡命之徒
+Rep_Gangster 黑幫份子
+Rep_Bandit 強盜
+Rep_Villain 極惡之徒

@@ -1,0 +1,28 @@
+Name_Field_Label 地圖名稱
+
+Add_Button 建立
+Add_Button_Tooltip 建立新地圖
+
+Remove_Button 刪除
+Remove_Button_Tooltip 永久刪除地圖
+Remove_Button_Confirm 是
+Remove_Button_Confirm_Tooltip 確定嗎？地圖檔案將會被刪除
+Remove_Button_Deny 否
+Remove_Button_Deny_Tooltip 保留地圖檔案
+
+Edit_Button 編輯
+Edit_Button_Tooltip 編輯地圖
+Edit2_Button 編輯（開發套件）
+Edit2_Button_Tooltip 使用開發中的 Devkit
+
+BrowseFiles_Label 瀏覽檔案
+
+Tiny 微型地圖
+Small 小型地圖
+Medium 中型地圖
+Large 大型地圖
+Insane 巨型地圖
+
+VR_Label 空間定位 VR
+VR_Hint_0 使用 -VR 參數啟動以開啟 VR 選單
+VR_Hint_1 請停用桌面劇院模式！

@@ -1,0 +1,36 @@
+Type_Tooltip 目標資源類型
+Type_Item 物品
+Type_Vehicle 載具
+Type_Animal 動物
+
+View_Button 檢視
+View_Button_Tooltip 搜尋生成 ID
+Raw_Button 原始資料
+Raw_Button_Tooltip 匯出至剪貼簿
+New_Button 新增
+New_Button_Tooltip 建立生成表資源
+Write_Button 寫入
+Write_Button_Tooltip 將變更寫入資源檔案
+Add_Root_Spawn_Button 新增生成表
+Add_Root_Spawn_Button_Tooltip 新增根節點
+Remove_Root_Button 移除
+Remove_Root_Button_Tooltip 移除根節點
+Add_Table_Asset_Button 新增資源
+Add_Table_Asset_Button_Tooltip 新增表格項目
+Add_Table_Spawn_Button 新增生成表
+Add_Table_Spawn_Button_Tooltip 新增表格項目
+Remove_Table_Button 移除
+Remove_Table_Button_Tooltip 移除表格項目
+Apply_Weights_Button 套用權重
+Apply_Weights_Button_Tooltip 計算機率百分比
+
+ID_Field_Hint ID 或 GUID
+
+Roots_Box {0} - 根節點
+Roots_Box_Tooltip 父生成表
+
+Tables_Box {0} - 生成表
+Tables_Box_Tooltip 子生成表
+
+Weight_Tooltip 權重
+Chance_Tooltip 機率

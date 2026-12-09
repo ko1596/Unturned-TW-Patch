@@ -1,0 +1,19 @@
+Message_0_Page_0 啊，你好！我聽說艦上來了位新面孔。我是 <name_npc>，負責指揮這艘船艦，並協助我們遇到的所有倖存者。你是我們最早接觸到的幾位倖存者之一，請問你叫什麼名字？
+Message_1_Page_0 從各方面來看，你都完全符合我們對一名<color=uncommon>少尉</color>的期待。只要你願意，這個軍階就是你的了！
+Message_2_Page_0 你一直是一位模範<color=uncommon>少尉</color>，是時候為你晉升了！如果你準備好了，我打算提拔你為<color=rare>中尉</color>！
+Message_3_Page_0 我真為你感到驕傲，<name_char>……<pause>你的表現無比耀眼，我覺得你已經準備好以<color=epic>少校</color>的身分帶領屬於自己的小隊了。你覺得如何？
+Message_4_Page_0 有什麼事要報告嗎？
+
+Response_0 我叫 <name_char>
+Response_1 我準備好為聯盟效力了
+Response_2 謝謝，我絕不會讓你失望的
+Response_3 我深感榮幸，我會與你並肩作戰，<color=legendary>艦長</color>
+Response_4 我需要一點時間考慮一下
+Response_5 我可以加入聯盟嗎？
+Response_6 這裡有哪些軍階？
+Response_7 我可以補領一套制服嗎？
+Response_8 <color=epic>Len 少校</color>是叛徒！
+Response_9 <color=uncommon>Darren 少尉</color>才是真正的叛徒！
+Response_10 這裡有張紙條要交給你
+Response_11 請問你可以批准我申請調用飛行器嗎？
+Response_12 沒有什麼要報告的

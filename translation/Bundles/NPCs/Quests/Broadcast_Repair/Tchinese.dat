@@ -1,0 +1,7 @@
+Name 播出中
+Description <color=legendary>Laurence 指揮官</color>想讓俄羅斯的無線電廣播塔重新運作，好向外面仍在苦撐的倖存者發送廣播。你需要一組修理工具包，他說下方工程艙的 Natalie 可以提供。
+
+Condition_0 取得廣播修理工具包 {0}/1
+Condition_1 修復南方廣播塔 {0}/1
+Condition_2 修復西北方廣播塔 {0}/1
+Condition_3 修復東北方廣播塔 {0}/1

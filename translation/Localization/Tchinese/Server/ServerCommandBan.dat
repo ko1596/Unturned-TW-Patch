@@ -1,0 +1,13 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[原因]/[持續時間] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未運行時無法封鎖玩家。
+
+BanCommandText Ban
+BanInfoText Ban [SteamID | 玩家]/[原因]/[持續時間]
+BanHelpText 將指定玩家加入封鎖名單，禁止其加入此伺服器。
+
+BanText 已成功封鎖 {0}，持續 {1} 秒！
+BanTextPermanent 已成功永久封鎖 {0}！
+BanTextReason 未指定

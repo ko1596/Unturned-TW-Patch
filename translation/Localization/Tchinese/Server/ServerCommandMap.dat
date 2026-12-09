@@ -1,0 +1,8 @@
+NoMapErrorText 找不到名為 {0} 的地圖。
+RunningErrorText 伺服器運行中無法變更地圖。
+
+MapCommandText Map
+MapInfoText Map [地圖名稱]
+MapHelpText 設定伺服器啟動時載入的地圖。
+
+MapText 已成功將地圖設為 {0}！

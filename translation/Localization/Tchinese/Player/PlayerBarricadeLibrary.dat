@@ -1,0 +1,17 @@
+Capacity_Text {0}/{1}
+Capacity_Label 容量
+Wallet_Label 目前持有
+Amount_Label 轉移數量
+Transaction_Label 存取方式
+Tax_Label 稅額
+Net_Label 實際數量
+
+Deposit 存入
+Deposit_Label 存入至此
+Withdraw 取出
+Withdraw_Label 從此取出
+
+Yes_Button 轉移
+Yes_Button_Tooltip 儲存變更
+No_Button 取消
+No_Button_Tooltip 放棄變更

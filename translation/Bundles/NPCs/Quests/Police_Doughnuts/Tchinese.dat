@@ -1,0 +1,4 @@
+Name 秘密點心
+Description <color=epic>Brian 警長</color>突然嘴饞想吃幾個甜甜圈，但又不想被人覺得符合警察愛吃甜甜圈的刻板印象。他希望這件事低調進行，你懂的，千萬別張揚。
+
+Condition_0 烘焙 {0}/{1} {2}

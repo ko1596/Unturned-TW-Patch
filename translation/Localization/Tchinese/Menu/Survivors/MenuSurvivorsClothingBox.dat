@@ -1,0 +1,25 @@
+Key_Text 鑰匙
+Key_Tooltip 點擊此處瀏覽商店頁面。
+
+Unbox_Text 開箱
+Unbox_Tooltip 看看裡面藏著什麼隨機物品！
+
+Unwrap_Text 拆開
+Unwrap_Tooltip 看看裡面藏著什麼隨機禮物！
+
+Origin_Unbox 你開箱獲得了一項物品！
+Origin_Unwrap 你拆開獲得了一項物品！
+
+Region_Disabled {0} 地區已停用開箱功能。
+
+Overlay 需要啟用 Steam 內嵌介面。
+Exchange_Timed_Out Steam 物品伺服器目前無回應。重新整理後，你的物品將會出現在物品欄中。
+Exchange_Missing_Assets 未知的遊戲資源。更新遊戲後，你的物品將會出現在物品欄中。很抱歉發生此異常狀況！
+Exchange_Not_In_Drops 此物品不在箱子物品清單中，但重新整理後將會出現在你的物品欄中。很抱歉發生此異常狀況！
+
+Rarity_Rare 稀有機率：{0}%
+Rarity_Epic 史詩機率：{0}%
+Rarity_Legendary 傳奇機率：{0}%
+Rarity_Mythical 神話機率：{0}%
+Rarity_Equalized 物品機率：均等
+Rarity_Bonus_Items 獎勵物品機率：{0}%

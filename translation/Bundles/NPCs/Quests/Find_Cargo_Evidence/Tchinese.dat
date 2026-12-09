@@ -1,0 +1,4 @@
+Name 走私者海灣
+Description 如果你覺得值得追查，<color=epic>Brian 警長</color>已經授權讓你調查走私事件。他認為如果真有其事，海岸線一帶應該會留有貨物裝卸的痕跡。
+
+Condition_0 尋找證據 {0}/1

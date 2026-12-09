@@ -1,0 +1,18 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[SteamID | 玩家 | 地點] 格式的參數。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NoLocationErrorText 找不到名為 {0} 的玩家或地點。
+NotRunningErrorText 伺服器未執行時無法傳送玩家。
+NoVehicleErrorText 無法傳送正在載具內的玩家。
+
+TeleportCommandText Teleport
+TeleportInfoText Teleport [SteamID | 玩家]/[SteamID | 玩家 | 地點]
+TeleportHelpText 將指定玩家傳送至另一名玩家身旁或指定地點。
+
+TeleportText 已成功將 {0} 傳送至 {1}！
+TeleportObstructed 無法傳送 {0}，因為 {1} 處被阻擋。
+
+WaypointCommand WP
+WaypointText 標記點
+BedCommand Bed
+BedText 床鋪

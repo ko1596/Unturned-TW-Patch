@@ -1,0 +1,12 @@
+Buffer_Toggle_Label 垂直同步
+User_Interface_Scale_Field_Label 介面縮放
+UseTargetFrameRate_Toggle_Label 限制幀率
+TargetFrameRate_Field_Label 最大幀率
+UseUnfocusedTargetFrameRate_Toggle_Label 切換視窗時限制幀率
+UnfocusedTargetFrameRate_Field_Label 切換視窗時最大幀率
+
+Fullscreen_Mode_Label 全螢幕模式
+Fullscreen_Mode_Tooltip 遊戲使用螢幕的顯示方式
+Fullscreen_Mode_Exclusive 獨佔全螢幕
+Fullscreen_Mode_Borderless 無邊框全螢幕
+Fullscreen_Mode_Windowed 視窗模式

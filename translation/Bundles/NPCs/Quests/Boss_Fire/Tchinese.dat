@@ -1,0 +1,4 @@
+Name <color=mythical>焦土</color>
+Description 最近 Norbert 參與前往 Novosibirsk 的物資搜刮任務時，撞見了一隻體型龐大、會「噴火」的殭屍。不幸的是，在解決這隻殭屍之前，他們根本無法清理該處來搜刮物資。
+
+Condition_0 擊敗 {0}/{1} <color=mythical>噴火頭目</color>

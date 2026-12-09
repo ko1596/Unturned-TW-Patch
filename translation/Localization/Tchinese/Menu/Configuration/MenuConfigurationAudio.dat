@@ -1,0 +1,12 @@
+Volume_Slider_Label 主音量 [{0}]
+Game_Volume_Slider_Label 遊戲音量 [{0}]
+Unfocused_Volume_Slider_Label 切換視窗時音量 [{0}]
+Music_Master_Volume_Slider_Label 音樂主音量 [{0}]
+Loading_Screen_Music_Volume_Slider_Label 載入畫面音樂音量 [{0}]
+Death_Music_Volume_Slider_Label 死亡音樂音量 [{0}]
+Main_Menu_Music_Volume_Slider_Label 主選單音樂音量 [{0}]
+Ambient_Music_Volume_Slider_Label 環境／遊戲內音樂音量 [{0}]
+Voice_Slider_Label 語音聊天音量 [{0}]
+Atmosphere_Volume_Slider_Label 環境氛圍音量 [{0}]
+Zombie_Footsteps_Volume_Slider_Label 殭屍腳步聲音量 [{0}]
+Music_Header 音樂

@@ -1,0 +1,74 @@
+Page 第 {0} / {1} 頁
+
+Search_Field_Hint 輸入物品名稱以篩選
+Search 搜尋
+Search_Tooltip 搜尋
+Advanced_Options_Tooltip 進階選項
+Search_Descriptions_Label 搜尋物品說明
+Filter_Item_Target 選擇套用目標：{0}
+Cancel_Filter 取消
+Cancel_Filter_Tooltip 取消目前的物品操作。
+Left_Tooltip 左
+Right_Tooltip 右
+Swap_Tooltip 切換顯示
+Refresh_Tooltip 重新整理
+
+Sort_Mode_Date 日期
+Sort_Mode_Rarity 稀有度
+Sort_Mode_Name 名稱 (A-Z)
+Sort_Mode_Type 類型 (A-Z)
+Sort_Mode_Label 排序方式
+Sort_Mode_Tooltip 物品欄的排序方式。
+Reverse_Sort_Order_Label 反向排序
+Filter_Equipped_Label 僅顯示已裝備
+
+Origin_Drop 你獲得了一項物品！
+
+Mystery_-1_Text 超稀有神話物品
+Mystery_-2_Text 極稀有鬧鬼物品
+Mystery_-3_Text 極稀有節慶之魂物品
+Mystery_-4_Text 超稀有彩帶物品
+Mystery_-5_Text 超稀有嗜血者物品
+Mystery_Tooltip ???
+
+Itemstore 物資商店
+Itemstore_Tooltip 點擊此處查看物資商店。
+Itemstore_Sale 特賣
+Itemstore_Region_Box_Disabled 注意：箱子與鑰匙無法在 {0} 地區使用。
+Crafting 合成
+Crafting_Tooltip 點擊此處查看可用的藍圖。
+Backpack 背包
+Backpack_Tooltip 點擊此處返回背包。
+Featured_Tooltip 點擊此處查看此物品。
+
+Craft_Available 可用的<color=gold>合成材料</color>：{0}
+Alert_Crafting 合成中...
+Craft_Entry 合成 {0} - <color=gold>合成材料</color> x{1}
+Craft_Common_Cosmetic <color=common>低階掉落飾品</color>
+Craft_Common_Skin <color=common>低階掉落塗裝</color>
+Craft_Uncommon_Cosmetic <color=uncommon>高階掉落飾品</color>
+Craft_Uncommon_Skin <color=uncommon>高階掉落塗裝</color>
+Craft_Stat_Tracker_Total_Kills <color=gold>總擊殺計數器</color>
+Craft_Stat_Tracker_Player_Kills <color=gold>玩家擊殺計數器</color>
+Craft_Ragdoll_Effect_Zero_Kelvin <color=gold>絕對零度武器套件</color>
+Craft_Ragdoll_Effect_Jaded <color=gold>翡翠武器套件</color>
+Craft_Mythical_Skin <color=mythical>隨機神話塗裝</color>
+Craft_Stat_Tracker_Removal_Tool <color=gold>擊殺計數器移除工具</color>
+Craft_Ragdoll_Effect_Removal_Tool <color=gold>布娃娃特效移除工具</color>
+Craft_ProgressPridePin <color=rare>進步驕傲徽章</color>（驕傲月）
+Craft_ProgressPrideJersey <color=rare>進步驕傲球衣</color>（驕傲月）
+Craft_AnniversaryTophat <color=gold>十週年神秘高帽</color>
+Craft_21077 <color=gold>工匠土製神秘箱</color>
+Craft_1447 <color=gold>工匠土製神秘箱完整套組</color>
+Craft_1954 <color=uncommon>里約熱內盧重製版隨機遊玩掉落物</color>
+Craft_NoLiveConfig 正在檢查更多合成選項...
+
+Origin_Craft 你合成了一項物品！
+Origin_Purchase 購買成功！
+
+PreviewOnCharacterLabel 在角色上預覽
+PreviewSoloLabel 單獨預覽
+
+No_Items 正在等待 Steam 物品欄回應...
+
+Overlay 需要啟用 Steam 內嵌介面。

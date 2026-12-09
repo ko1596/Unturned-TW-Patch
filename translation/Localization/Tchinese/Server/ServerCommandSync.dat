@@ -1,0 +1,7 @@
+RunningErrorText 伺服器執行中無法啟用存檔同步。
+
+SyncCommandText Sync
+SyncInfoText Sync
+SyncHelpText 允許玩家在你的多個伺服器之間共享存檔資料。
+
+SyncText 已成功啟用存檔同步。

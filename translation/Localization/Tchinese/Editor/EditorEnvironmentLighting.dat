@@ -1,0 +1,38 @@
+AzimuthSliderLabelText 方位角
+BiasSliderLabelText 偏移量
+FadeSliderLabelText 過渡漸變
+Sea_Level_Slider_Label 海平面高度
+Snow_Level_Slider_Label 雪線高度
+Rain_Freq_Label 降雨頻率倍率
+Rain_Dur_Label 降雨持續時間倍率
+Snow_Freq_Label 降雪頻率倍率
+Snow_Dur_Label 降雪持續時間倍率
+WeatherPreview_Label 預覽天氣
+Rain_Toggle_Label 允許降雨
+Snow_Toggle_Label 允許降雪
+MoonSliderLabelText 月相
+TimeSliderLabelText 時間
+
+Time_0 黎明
+Time_1 正午
+Time_2 黃昏
+Time_3 午夜
+
+Color_0 太陽
+Color_1 海洋
+Color_2 霧氣
+Color_3 上層天空
+Color_4 中層天空
+Color_5 下層天空
+Color_6 上層環境光
+Color_7 中層環境光
+Color_8 下層環境光
+Color_9 雲層
+Color_10 光束
+Color_11 粒子光照
+
+Single_0 光照強度
+Single_1 霧氣濃度
+Single_2 雲層密度
+Single_3 陰影強度
+Single_4 光束強度

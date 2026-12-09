@@ -1,0 +1,30 @@
+TableNameFieldLabelText 生成表
+AddTableButtonText 新增
+AddTableButtonTooltip 建立生成表
+RemoveTableButtonText 移除
+RemoveTableButtonTooltip 移除生成表
+
+SelectionBoxLabelText 已選項目
+
+TableIDFieldLabelText 生成 ID
+
+TierNameFieldLabelText 層級
+AddTierButtonText 新增
+AddTierButtonTooltip 建立層級
+RemoveTierButtonText 移除
+RemoveTierButtonTooltip 移除層級
+
+VehicleIDFieldLabelText ID
+AddVehicleButtonText 新增
+AddVehicleButtonTooltip 新增載具
+RemoveVehicleButtonText 移除
+RemoveVehicleButtonTooltip 移除載具
+
+RadiusSliderLabelText 半徑
+RotationSliderLabelText 角度
+
+AddButtonText 新增 [{0}]
+AddButtonTooltip 建立生成點
+
+RemoveButtonText 移除 [{0}]
+RemoveButtonTooltip 移除生成點

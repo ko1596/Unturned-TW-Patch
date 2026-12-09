@@ -1,0 +1,12 @@
+NoWeatherErrorText 找不到名為 {0} 的天氣。
+
+WeatherCommandText Weather
+WeatherInfoText Weather [None | Disable | Storm | Blizzard | GUID]
+WeatherHelpText 開始或停止目前的天氣循環。
+
+WeatherText 已成功將天氣設定為 {0}！
+
+WeatherNone None
+WeatherDisable Disable
+WeatherStorm Storm
+WeatherBlizzard Blizzard

@@ -1,0 +1,8 @@
+InvalidParameterErrorText 找不到符合 [路障腐朽時間]/[建築結構腐朽時間] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+DecayCommandText Decay
+DecayInfoText Decay [路障腐朽時間]/[建築結構腐朽時間]
+DecayHelpText 設定路障與建築結構的腐朽時間（單位：秒）。設為 0 則停用腐朽。
+
+DecayText 已成功設定腐朽時間！

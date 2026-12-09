@@ -1,0 +1,7 @@
+RunningErrorText 伺服器執行中無法啟用 PvE 模式。
+
+PvECommandText PvE
+PvEInfoText PvE
+PvEHelpText 停用玩家對戰（PvP），改為玩家對抗環境（PvE）模式。
+
+PvEText 已成功啟用 PvE 模式。

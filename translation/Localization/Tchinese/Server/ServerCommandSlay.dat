@@ -1,0 +1,11 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[原因] 格式的參數。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法處決玩家。
+
+SlayCommandText Slay
+SlayInfoText Slay [SteamID | 玩家]/[原因]
+SlayHelpText 在遊戲中立即擊殺指定玩家並將其永久封禁。
+
+SlayText 已成功處決 {0}！
+SlayTextReason 未說明原因

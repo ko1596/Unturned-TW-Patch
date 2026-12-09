@@ -1,0 +1,5 @@
+Name 雙手劍（可歸還）
+
+Interact 放回雙手劍 [{0}]
+
+Interactability_Condition_1 缺少雙手劍

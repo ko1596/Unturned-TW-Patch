@@ -1,0 +1,27 @@
+Equip_Text 裝備
+Equip_Tooltip 裝備到角色身上。
+
+Dequip_Text 卸下
+Dequip_Tooltip 從角色身上卸下。
+
+Target_Item_Text 使用
+Target_Item_Tooltip 選擇要套用的物品。
+
+Contents_Text 內容物
+Contents_Tooltip 點擊此處查看可能包含的物品。
+
+Inspect_Text 檢視
+Inspect_Tooltip 點擊此處預覽物品外觀。
+
+Market_Text 市集
+Market_Tooltip 點擊此處瀏覽社群市集頁面。
+
+Delete_Text 刪除
+Delete_Tooltip 從物品欄中永久刪除。
+
+Scrap_Text 拆解 x{0}
+Scrap_Tooltip 拆解以獲得 {0} 個基礎合成材料。
+
+Overlay 需要啟用 Steam 內嵌介面。
+
+Unknown 此物品可能來自較新版本的遊戲。如果你的遊戲已經是最新版本，請聯繫客服尋求協助。

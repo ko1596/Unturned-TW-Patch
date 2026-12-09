@@ -1,0 +1,224 @@
+Items 物品
+Vehicles 載具
+Zombies 殭屍
+Animals 動物
+Barricades 路障
+Structures 建築結構
+Players 玩家
+Objects 場景物件
+Events 事件
+Gameplay 遊戲玩法
+
+Override_Tooltip 覆寫
+
+Spawn_Chance 生成機率 [0-1]
+Respawn_Time 重生時間
+Unlocked_After_Seconds_In_Safezone 安全區內自動解鎖秒數
+Decay_Time 腐朽時間
+Damage_Multiplier 傷害倍率
+Armor_Multiplier 護甲倍率
+NonHeadshot_Armor_Multiplier 非爆頭護甲倍率
+Child_Explosion_Armor_Multiplier 次級爆炸護甲倍率
+Backstab_Multiplier 背刺倍率
+Armor_Lowtier_Multiplier 低階護甲倍率
+Armor_Hightier_Multiplier 高階護甲倍率
+Gun_Lowcal_Damage_Multiplier 低口徑槍械傷害倍率
+Gun_Highcal_Damage_Multiplier 高口徑槍械傷害倍率
+Melee_Damage_Multiplier 近戰傷害倍率
+
+Max_Instances_Tiny 極小地圖最大數量
+Max_Instances_Small 小型地圖最大數量
+Max_Instances_Medium 中型地圖最大數量
+Max_Instances_Large 大型地圖最大數量
+Max_Instances_Insane 特大地圖最大數量
+
+Despawn_Dropped_Time 丟棄物品消失時間
+Despawn_Natural_Time 自然生成物品消失時間
+Has_Durability 啟用耐久度
+
+Quality_Full_Chance 滿耐久度機率 [0-1]
+Quality_Multiplier 耐久度倍率
+
+Gun_Bullets_Full_Chance 槍械滿彈機率 [0-1]
+Gun_Bullets_Multiplier 槍械彈藥量倍率
+Magazine_Bullets_Full_Chance 彈匣滿彈機率 [0-1]
+Magazine_Bullets_Multiplier 彈匣彈藥量倍率
+Crate_Bullets_Full_Chance 彈藥箱滿彈機率 [0-1]
+Crate_Bullets_Multiplier 彈藥箱彈藥量倍率
+
+Loot_Chance 掉落物機率 [0-1]
+Crawler_Chance 爬行殭屍機率 [0-0.5]
+Sprinter_Chance 衝刺殭屍機率 [0-0.5]
+Flanker_Chance 突襲殭屍機率 [0-0.5]
+Burner_Chance 火焰殭屍機率 [0-0.5]
+Acid_Chance 酸液殭屍機率 [0-0.5]
+Boss_Electric_Chance 雷電頭目機率 [0-0.5]
+Boss_Wind_Chance 颶風頭目機率 [0-0.5]
+Boss_Fire_Chance 烈焰頭目機率 [0-0.5]
+Spirit_Chance 幽靈殭屍機率 [0-0.5]
+DL_Red_Volatile_Chance 《垂死之光》紅色夜魔機率
+DL_Blue_Volatile_Chance 《垂死之光》藍色夜魔機率
+Boss_Elver_Stomper_Chance 艾爾弗踐踏者頭目機率
+Respawn_Day_Time 白天重生時間
+Respawn_Night_Time 夜晚重生時間
+Respawn_Beacon_Time 屍潮信標重生時間
+Quest_Boss_Respawn_Interval 任務頭目重生間隔
+Beacon_Experience_Multiplier 屍潮信標經驗值倍率
+Full_Moon_Experience_Multiplier 滿月經驗值倍率
+Min_Drops 最少掉落數量
+Max_Drops 最多掉落數量
+Min_Mega_Drops 巨型殭屍最少掉落數量
+Max_Mega_Drops 巨型殭屍最多掉落數量
+Min_Boss_Drops 頭目最少掉落數量
+Max_Boss_Drops 頭目最多掉落數量
+Slow_Movement 緩慢移動
+Can_Stun 可被擊暈
+Weapons_Use_Player_Damage 武器套用對玩家傷害值
+Only_Critical_Stuns 僅暴擊可擊暈
+
+Can_Target_Barricades 可攻擊路障
+Can_Target_Structures 可攻擊建築結構
+Can_Target_Vehicles 可攻擊載具
+
+Beacon_Max_Rewards 屍潮信標最大獎勵掉落數
+Beacon_Max_Participants 屍潮信標最大獎勵參與人數
+Beacon_Rewards_Multiplier 屍潮信標獎勵倍率
+
+Has_Battery_Chance 附帶電池機率
+Min_Battery_Charge 最低電量
+Max_Battery_Charge 最高電量
+Has_Tire_Chance 附帶輪胎機率
+
+Experience_Multiplier 經驗值倍率
+Detect_Radius_Multiplier NPC 偵測半徑倍率
+Ray_Aggressor_Distance 子彈／傷害射線仇恨距離
+
+Health_Regen_Min_Food 生命回復最低飽食度
+Health_Regen_Min_Water 生命回復最低水分
+Health_Regen_Ticks 生命回復間隔
+
+Food_Use_Ticks 飽食度消耗間隔
+Food_Damage_Ticks 飢餓扣血間隔
+
+Water_Use_Ticks 水分消耗間隔
+Water_Damage_Ticks 口渴扣血間隔
+
+Virus_Infect 病毒感染門檻
+Virus_Use_Ticks 病毒擴散間隔
+Virus_Damage_Ticks 病毒扣血間隔
+
+Leg_Regen_Ticks 骨折痊癒間隔
+Bleed_Damage_Ticks 流血扣血間隔
+Bleed_Regen_Ticks 自然止血間隔
+
+Lose_Skills_PvP 戰鬥死亡失去技能等級
+Lose_Skills_PvE 環境死亡失去技能等級
+Lose_Skills_PvP 戰鬥死亡失去技能等級
+Lose_Skills_PvE 環境死亡失去技能等級
+Lose_Experience_PvP 戰鬥死亡失去經驗值
+Lose_Experience_PvE 環境死亡失去經驗值
+Lose_Items_PvP 戰鬥死亡失去物品
+Lose_Items_PvE 環境死亡失去物品
+Lose_Clothes_PvP 戰鬥死亡失去衣物
+Lose_Clothes_PvE 環境死亡失去衣物
+Lose_Weapons_PvP 戰鬥死亡失去武器
+Lose_Weapons_PvE 環境死亡失去武器
+
+Can_Hurt_Legs 可摔傷腿部
+Can_Break_Legs 可造成骨折
+Can_Fix_Legs 骨折可自然癒合
+Can_Start_Bleeding 可觸發流血
+Can_Stop_Bleeding 可自然止血
+
+Spawn_With_Max_Skills 出生即滿級技能
+Spawn_With_Stamina_Skills 出生附帶耐力技能
+Allow_Instakill_Headshots 允許爆頭一擊必殺
+Allow_Per_Character_Saves 允許依角色分開存檔
+
+Rain_Frequency_Min 最低降雨頻率
+Rain_Frequency_Max 最高降雨頻率
+Rain_Duration_Min 最短降雨時間
+Rain_Duration_Max 最長降雨時間
+
+Snow_Frequency_Min 最低降雪頻率
+Snow_Frequency_Max 最高降雪頻率
+Snow_Duration_Min 最短降雪時間
+Snow_Duration_Max 最長降雪時間
+
+Weather_Frequency_Multiplier 天氣頻率倍率
+Weather_Duration_Multiplier 天氣持續時間倍率
+
+Binary_State_Reset_Multiplier 開關物件重設時間倍率
+Fuel_Reset_Multiplier 燃料補充時間倍率
+Water_Reset_Multiplier 水源補充時間倍率
+Resource_Reset_Multiplier 資源重生時間倍率
+Resource_Drops_Multiplier 資源掉落倍率
+Rubble_Reset_Multiplier 可破壞物件重生時間倍率
+Allow_Holiday_Drops 允許節慶掉落
+
+Airdrop_Frequency_Min 最低空投頻率
+Airdrop_Frequency_Max 最高空投頻率
+Airdrop_Speed 空投速度
+Airdrop_Force 空投推力
+
+Arena_Min_Players 競技場最少玩家人數
+Arena_Compactor_Damage 競技場縮圈傷害
+
+Arena_Clear_Timer 競技場清場計時
+Arena_Finale_Timer 競技場決戰計時
+Arena_Restart_Timer 競技場重啟計時
+
+Use_Airdrops 啟用空投
+Arena_Use_Compactor_Pause 啟用競技場縮圈暫停
+
+Arena_Compactor_Delay_Timer 競技場縮圈延遲計時
+Arena_Compactor_Pause_Timer 競技場縮圈暫停計時
+
+Arena_Compactor_Speed_Tiny 極小地圖縮圈速度
+Arena_Compactor_Speed_Small 小型地圖縮圈速度
+Arena_Compactor_Speed_Medium 中型地圖縮圈速度
+Arena_Compactor_Speed_Large 大型地圖縮圈速度
+Arena_Compactor_Speed_Insane 特大地圖縮圈速度
+Arena_Compactor_Shrink_Factor 競技場縮圈比例係數
+
+Repair_Level_Max 最高修理等級
+Hitmarkers 命中標記
+Crosshair 準星
+Ballistics 彈道
+Chart 可使用紙本地圖
+Satellite 可使用衛星地圖
+Compass 可使用指北針
+Group_Map 在地圖上顯示群組
+Group_HUD 在介面中顯示群組
+Group_Player_List 在玩家清單中顯示群組
+Allow_Static_Groups 允許靜態群組
+Allow_Dynamic_Groups 允許動態群組
+Allow_Shoulder_Camera 允許越肩視角
+Can_Suicide 允許自殺
+Friendly_Fire 友軍傷害
+Bypass_Buildable_Mobility 允許在載具上放置機槍塔與床
+Allow_Freeform_Buildables 允許自由放置建築物件
+
+Timer_Exit 離開倒數計時
+Timer_Respawn 重生倒數計時
+Timer_Home 重生於床倒數計時
+Timer_Leave_Group 離開群組倒數計時
+Max_Group_Members 群組人數上限
+
+Default 重設為預設值
+Default_Tooltip 恢復為原廠預設設定。
+
+Allow_Item_Placement_On_Vehicle 允許在載具上放置物品
+Allow_Trap_Placement_On_Vehicle 允許在載具上放置陷阱
+Max_Item_Distance_From_Hull 物品距載具本體最大距離
+Max_Trap_Distance_From_Hull 陷阱距載具本體最大距離
+
+FirstPerson_RecoilMultiplier 第一人稱後座力倍率
+FirstPerson_AimingRecoilMultiplier 第一人稱瞄準後座力倍率
+FirstPerson_AimingZoomRecoilReduction 第一人稱開鏡縮放後座力減免
+
+ThirdPerson_RecoilMultiplier 第三人稱後座力倍率
+ThirdPerson_SpreadMultiplier 第三人稱彈道擴散倍率
+
+Viewmodel_AimingJumpLandMultiplier 第一人稱瞄準跳躍／落地晃動倍率
+Viewmodel_AimingMisalignmentMultiplier 第一人稱瞄準偏移倍率

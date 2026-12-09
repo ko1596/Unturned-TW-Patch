@@ -1,0 +1,14 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[載具 ID | 名稱] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+InvalidVehicleIDErrorText 無法將 {0} 轉換為載具 ID。
+
+NoVehicleIDErrorText 找不到名為 {0} 的載具。
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法給予玩家載具。
+CheatsErrorText 停用作弊模式時無法給予載具。
+
+VehicleCommandText Vehicle
+VehicleInfoText Vehicle [SteamID | 玩家]/[載具 ID | 名稱]
+VehicleHelpText 給予指定玩家一輛載具。
+
+VehicleText 已成功給予 {0} 一輛 {1}！

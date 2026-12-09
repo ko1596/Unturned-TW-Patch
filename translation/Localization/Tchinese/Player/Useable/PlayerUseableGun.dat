@@ -1,0 +1,16 @@
+Sight_Hook_Tooltip 瞄具
+Tactical_Hook_Tooltip 戰術配件
+Grip_Hook_Tooltip 握把
+Barrel_Hook_Tooltip 槍管
+Magazine_Hook_Tooltip 彈匣
+
+Ammo {0}/{1}
+Firemode {0} [{1}]
+Attach {0} [{1}]
+
+None 空
+
+Safety 保險
+Semi 半自動
+Auto 全自動
+Burst 點放

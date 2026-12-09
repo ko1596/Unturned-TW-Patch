@@ -1,0 +1,8 @@
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未運行時無法將玩家設為管理員。
+
+AdminCommandText Admin
+AdminInfoText Admin [SteamID | 玩家]
+AdminHelpText 將指定玩家加入管理員名單，允許其在聊天室使用管理員指令。
+
+AdminText 已成功將 {0} 設為管理員！

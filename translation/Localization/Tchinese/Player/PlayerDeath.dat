@@ -1,0 +1,42 @@
+Home_Button 在家重生
+Home_Button_Timer 在家重生 [{0}]
+Home_Button_Tooltip 在已綁定的床上重生。
+Respawn_Button 重生
+Respawn_Button_Timer 重生 [{0}]
+Respawn_Button_Tooltip 在重生點重生。
+
+Leg 腿部
+Arm 手臂
+Spine 軀幹
+Skull 頭部
+
+Bleeding 你失血過多而死！
+Bones 你因骨折重傷而死！
+Freezing 你凍死了！
+Burning 你被燒死了！
+Food 你餓死了！
+Water 你渴死了！
+Gun 你被 {1} [{2}] 射中{0}而死！
+Melee 你被 {1} [{2}] 砍中{0}而死！
+Zombie 你被殭屍咬死了！
+Animal 你被動物咬死了！
+Suicide 你結束了自己的生命。下次好運！
+Kill 你被伺服器管理員處決了。
+Infection 你因感染惡化而死！
+Punch 你被 {1} [{2}] 擊中{0}而死！
+Breath 你窒息而死！
+Roadkill 你被 {0} [{1}] 撞死了！
+Vehicle 你被載具炸死了！
+Grenade 你被 {0} [{1}] 用手榴彈炸死了！
+Shred 你被撕成了碎片！
+Landmine 你被地雷炸死了！
+Arena 你在競技場中遭到淘汰！
+Missile 你被 {0} [{1}] 用飛彈炸死了！
+Charge 你被 {0} [{1}] 用遙控炸彈炸死了！
+Splash 你被 {0} [{1}] 用爆裂彈炸死了！
+Sentry 你被自動砲塔射死了！
+Acid 你被殭屍炸死了！
+Boulder 你被殭屍壓扁了！
+Burner 你被殭屍燒死了！
+Spit 你被殭屍溶解而死！
+Spark 你被殭屍電死了！

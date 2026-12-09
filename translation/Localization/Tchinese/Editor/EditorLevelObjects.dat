@@ -1,0 +1,34 @@
+SelectionBoxLabelText 已選項目
+Search_Field_Hint 物件名稱篩選
+Search 搜尋
+Search_Tooltip 搜尋
+
+SnapTransformLabelText 平移對齊
+SnapRotationLabelText 旋轉對齊
+
+LargeLabel 大型
+MediumLabel 中型
+SmallLabel 小型
+BarricadesLabel 路障
+StructuresLabel 建築結構
+NPCsLabel NPC
+
+TransformButtonText 平移 [{0}]
+TransformButtonTooltip 移動
+
+RotateButtonText 旋轉 [{0}]
+RotateButtonTooltip 旋轉
+
+ScaleButtonText 縮放 [{0}]
+ScaleButtonTooltip 縮放
+
+CoordinateButtonTextGlobal 全域
+CoordinateButtonTextLocal 本地
+CoordinateButtonTooltip 座標系
+
+IsOwnedCullingVolumeAllowed_Label 啟用內建剔除區域
+IsOwnedCullingVolumeAllowed_Tooltip 若關閉，則移除物件內嵌的剔除區域。
+MaterialPaletteOverride_Label 材質調色盤 GUID
+MaterialPaletteOverride_Tooltip 覆蓋資源預設的材質調色盤。
+MaterialIndexOverride_Label 材質索引
+MaterialIndexOverride_Tooltip 覆蓋材質調色盤中的隨機索引。

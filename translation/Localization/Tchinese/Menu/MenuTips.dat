@@ -1,0 +1,43 @@
+Tip 提示：{0}
+Hotkey 在物品上點擊滑鼠右鍵後按下數字鍵 [3-9]，即可為該物品設定快捷鍵。
+Equip 按住 [{0}] 並以滑鼠右鍵點擊物品，即可快速裝備。
+Drop 按住 [{0}] 並以滑鼠左鍵點擊物品，即可快速丟棄。
+Sirens 駕駛特定載具時，按 [{0}] 即可開關警笛。
+Transform 在地圖編輯器中，按 Ctrl+B 可複製物件的座標與角度，按 Ctrl+N 即可貼上。
+Quality 遊俠級武器與配件的耐久度比同級軍用裝備更高。
+Umbrella 使用雨傘可以減緩墜落速度。
+Heal 手持醫療物品時，對其他玩家點擊滑鼠右鍵即可為其治療。
+Rotate 建造時，按住滑鼠右鍵並拖曳滑鼠即可旋轉物件。
+Base 建造材質會影響建築數值，強度由高到低依序為：<color=epic>磚塊</color> → <color=epic>金屬</color> → <color=rare>松木</color> → <color=uncommon>楓木</color> → <color=common>樺木</color>。
+Dequip 按 [{0}] 即可快速卸下目前裝備的物品。
+Nightvision 按 [{0}] 即可開關夜視鏡或頭燈。
+Transfer 按住 [{0}] 並以滑鼠右鍵點擊物品，即可快速將物品存入或取出儲物空間。
+Surface 游泳時按住 [{0}] 即可快速浮出水面。
+Arrest 被其他玩家上銬逮捕了嗎？連續交替按 [{0}] 和 [{1}] 即可掙脫束縛。
+Safezone 放置<color=legendary>安全區干擾器</color>可防止附近生成殭屍，但請注意，這同時也會阻止物資生成。
+Claim 放置<color=legendary>領地旗幟</color>可防止其他玩家在附近建造。
+Group 與好友加入同一群組，即可關閉隊友傷害、共享新建造的放置物、在地圖上看見彼此位置，並在競技場中組隊獲勝。
+Map 找到<color=uncommon>地圖</color>或 <color=epic>GPS</color> 後，按 [{0}] 即可檢視地圖。
+Beacon 放置<color=legendary>屍潮信標</color>即可召喚一波殭屍，將其全數擊敗還能獲得豐厚獎勵。
+Horn 駕駛載具時，按 [{0}] 即可鳴按喇叭。
+Lights 駕駛載具時，按 [{0}] 即可開關車頭燈。
+Snap 建造時按住 [{0}] 即可對齊物件的位置與旋轉角度。
+Upgrade 按住 [{0}] 並點擊，即可批量合成物品或一次將技能升至滿級。
+Grab 與槍架互動時按住 [{0}]，即可直接快速取下上面的物品。
+Skycrane 駕駛<color=epic>空中吊車</color>懸停在載具上方時，按 [{0}] 即可啟動電磁鐵吊起載具。
+Seat 在載具中按功能鍵 [F1-F12] 即可切換座位。
+Rarity 戰利品的稀有度由高到低依序為：<color=mythical>神話</color> → <color=legendary>傳奇</color> → <color=epic>史詩</color> → <color=rare>稀有</color> → <color=uncommon>罕見</color> → <color=common>普通</color>。
+Orientation 在背包中按 [{0}] 即可旋轉物品方向。
+Red 您的暴擊命中標記顏色設定，同時也會影響發光瞄準具的準心顏色。
+Steady 瞄準時按住 [{0}] 可屏息穩定瞄準鏡。別忘了計算子彈下墜與飛行時間！
+Streamer 您可以修改 StreamerNames.json 來自訂實況主模式中顯示的名稱，不妨放入觀眾或訂閱者的名字吧！
+SkipActionCraftingMenu 在物品的右鍵選單中執行動作時，按住 [{0}] 並點擊即可跳過合成選單直接執行。
+Workstation 大多數物品都需要工作台才能合成或修理，先製作一張<color=uncommon>簡易工作台</color>開始吧！
+WorkstationHeat 生食可在<color=uncommon>營火</color>或<color=rare>磚窯烤爐</color>等熱源處烹調。
+WorkstationFood 使用<color=rare>備餐台</color>或<color=epic>電爐</color>等封閉式熱源，可製作出更優質的食物。
+WorkstationMedicine 高品質醫療用品與爆裂物需要在<color=epic>化學實驗台</color>才能合成。
+WorkstationDye 可在<color=rare>染缸</color>為服裝與家具染色。
+WorkstationClothes 服裝可在<color=rare>縫紉台</color>進行修補。
+WorkstationPottery 黏土可在<color=rare>陶窯</color>燒製成磚塊。
+MiningClay 黏土常見於水下或洞穴附近，可使用<color=rare>十字鎬</color>或<color=uncommon>鏟子</color>開採。
+Fishing 如果沒有更好的釣竿，有些魚可能會較難釣起。別放棄，大多數魚的動向其實很有規律！

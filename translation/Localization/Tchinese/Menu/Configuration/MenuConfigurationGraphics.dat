@@ -1,0 +1,109 @@
+Ambient_Occlusion_Label 環境光遮蔽
+Ambient_Occlusion_Tooltip 在角落與物體接觸處產生柔和陰影。
+Bloom_Toggle_Label 光暈效果
+Bloom_Tooltip 在明亮光源周圍產生柔和光暈。
+Chromatic_Aberration_Toggle_Label 色差效果
+Chromatic_Aberration_Tooltip 模擬鏡頭色散效果，拍攝截圖時或許實用。
+Film_Grain_Toggle_Label 底片顆粒
+Film_Grain_Tooltip 加入細微雜訊以減少色彩斷層。
+Terrain_Toggle_Label 遠景地形
+Blend_Toggle_Label 地形材質過渡
+Blend_Tooltip 依各材質的高度圖混合地形貼圖，而非採用基本線性混合。
+Fog_Toggle_Label 高度霧
+Nice_Foliage_Toggle_Label 枝葉隨風擺動
+Grass_Displacement_Toggle_Label 草叢互動偏移
+Grass_Displacement_Tooltip 在玩家腳部周圍產生基本頂點位移效果。
+Wind_Toggle_Label 風力效果
+Wind_Tooltip 為受風力影響的物件啟用頂點動畫。
+Foliage_Focus_Toggle_Label 瞄準鏡聚焦植被
+Foliage_Focus_Tooltip 開鏡放大時，載入焦點周圍的植被細節。
+Ragdolls_Toggle_Label 布娃娃物理
+Ragdolls_Tooltip 模擬角色與生物屍體的物理效果。
+Debris_Toggle_Label 殘骸碎片
+Debris_Tooltip 模擬物件遭到破壞時的碎片物理效果。
+Blast_Toggle_Label 爆炸痕跡
+Blast_Toggle_Tooltip 爆炸處會產生 3D 貼花。效能會受螢幕上重疊像素數量影響。
+Puddle_Toggle_Label 積水效果
+Puddle_Tooltip 下雨時產生積水與雨滴漣漪效果。
+Glitter_Toggle_Label 雪地閃光
+Glitter_Tooltip 在雪地表面呈現細微閃爍光點。
+Triplanar_Toggle_Label 三平面貼圖
+Triplanar_Tooltip 每個像素取樣三張貼圖而非單張，使巨石貼圖與地形自然銜接。
+Skybox_Reflection_Label 天空盒反射
+Skybox_Reflection_Tooltip 將動態天空盒渲染為立方體貼圖，用於環境光照與反射。
+Item_Icon_Anti_Aliasing_Label 物品圖示反鋸齒
+Item_Icon_Anti_Aliasing_Tooltip 減少物品欄圖示邊緣的鋸齒現象。
+Clutter_Label 載入環境雜物
+Clutter_Tooltip 載入不影響遊玩的小型視覺細節。需重新載入地圖才會生效，且須地圖作者支援。
+
+Far_Clip_Slider_Label 最大繪製距離 [{0}%]
+Distance_Slider_Label 近處繪製距離 [{0}%]
+Landmark_Slider_Label 地標繪製距離 [{0}%]
+
+Anti_Aliasing_Button_Label 反鋸齒
+Anti_Aliasing_Button_Tooltip 減少畫面邊緣的鋸齒現象
+Anisotropic_Filtering_Button_Label 非等向性過濾
+Anisotropic_Filtering_Button_Tooltip 減少斜視角度下的貼圖模糊
+Effect_Button_Label 特效持續時間
+Effect_Button_Tooltip 特效消失前的保留時間
+Foliage_Button_Label 草叢密度
+Foliage_Button_Tooltip 可見草叢的數量
+Sun_Shafts_Button_Label 陽光光束品質
+Sun_Shafts_Button_Tooltip 陽光光束的解析度
+Lighting_Button_Label 光照品質
+Lighting_Button_Tooltip 陰影解析度與光源數量
+Reflection_Button_Label 螢幕空間反射品質
+Reflection_Button_Tooltip 積水反射細節
+Planar_Reflection_Button_Label 平面反射品質
+Planar_Reflection_Button_Tooltip 水面反射細節
+Water_Button_Label 水面品質
+Water_Button_Tooltip 水面的透明度、浪花、波浪與反射效果
+Scope_Button_Label 雙重渲染瞄準鏡品質
+Scope_Button_Tooltip 開鏡時啟用周圍視野，提高品質可增加解析度
+DarkScopePeripheral_Label 暗化瞄準鏡周圍視野
+DarkScopePeripheral_Tooltip 將瞄準鏡周圍視野淡化為黑色，而非模糊處理。
+Outline_Button_Label 輪廓品質
+Outline_Button_Tooltip 高亮輪廓的解析度與模糊程度
+Terrain_Button_Label 地形品質
+Terrain_Button_Tooltip 地貌幾何細節解析度
+Render_Mode_Button_Label 渲染模式
+Render_Mode_Button_Tooltip 前向渲染在舊款顯示卡上效能可能較佳，延遲渲染則支援貼花與螢幕空間反射
+Landmark_Button_Label 地標
+Landmark_Button_Tooltip 用於延伸遠方視距的極低細節模型
+
+Effect_Off {0}：僅血液效果
+Effect_Tier {0}：{1} 秒
+
+Planar_Reflection_Low {0}：僅地形
+Planar_Reflection_Medium {0}：天空、樹木、建築物、大型物件
+Planar_Reflection_High {0}：載具、路障、中型物件
+Planar_Reflection_Ultra {0}：玩家、AI、特效
+
+Landmark_Low {0}：僅大型物件
+Landmark_Medium {0}：樹木
+Landmark_High {0}：指定物件
+Landmark_Ultra {0}：道路
+
+FXAA FXAA
+TAA TAA
+MSAA2 2xMSAA
+MSAA4 4xMSAA
+MSAA8 8xMSAA
+AA_Hint 延遲渲染與 MSAA 無法相容
+
+AF_Disabled 停用
+AF_Per_Texture 依貼圖設定
+AF_Forced_On 強制開啟
+
+Forward 前向渲染 [舊版]
+Deferred 延遲渲染 [建議]
+
+Off 關閉
+Low 低
+Medium 中
+High 高
+Ultra 極致
+
+Perf_Foliage_Instancing_Not_Supported 您的顯示卡不支援植被實例化，這將會大幅影響效能。
+Perf_Water_Reflections 「極致」等級會啟用平面反射，需要將場景上下顛倒重新繪製一次，使效能減半。
+Perf_Dual_Render_Scope 雙重渲染瞄準鏡需要將放大後的場景重新繪製一次，使效能減半。

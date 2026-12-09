@@ -1,0 +1,40 @@
+Conditions 目標：
+Rewards 獎勵：
+
+Condition_Experience {0}/{1} 經驗值
+Condition_Reputation {0}/{1} 聲望
+Condition_Item {0}/{1} {2}
+Condition_Currency {0}/{1} 貨幣
+
+Condition_AnimalKills {0}/{1} 動物擊殺數
+Condition_HordeKills {0}/{1} 屍潮擊殺數
+Condition_ObjectKills {0}/{1} 物件摧毀數
+Condition_PlayerKills {0}/{1} 玩家擊殺數
+Condition_TreeKills {0}/{1} {2}
+Condition_ZombieKills {0}/{1} 殭屍擊殺數
+
+Reward_Experience {0} 經驗值
+Reward_Reputation {0} 聲望
+Reward_Item {1} x{0}
+Reward_Item_Random 隨機物品 x{0}
+Reward_Vehicle {0} x1
+Reward_Currency {0} 貨幣
+Reward_Health {0} 生命值
+Reward_Food {0} 飽食度
+Reward_Water {0} 水分
+Reward_Virus {0} 免疫力
+Reward_Stamina {0} 體力
+
+Accept 接受
+Accept_Tooltip 接取任務
+Decline 拒絕
+Decline_Tooltip 忽略任務
+Continue 繼續
+Continue_Tooltip 完成任務
+Track_On 追蹤
+Track_Off 取消追蹤
+Track_Tooltip 釘選／取消釘選任務詳情
+Abandon 放棄
+Abandon_Tooltip 放棄任務
+Return 返回
+Return_Tooltip 離開任務

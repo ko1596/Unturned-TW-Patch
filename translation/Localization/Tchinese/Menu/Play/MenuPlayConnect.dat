@@ -1,0 +1,29 @@
+Host_Field_Label 主機位址或伺服器代碼
+Host_Field_Tooltip 可輸入他人分享的伺服器代碼、網域名稱或 IP 位址。
+Port_Field_Label 連接埠
+Port_Field_Tooltip 若主機位址中包含「:####」，將自動填入連接埠。
+Password_Field_Label 密碼
+Password_Field_Replace #
+
+Connect_Button 連線
+Connect_Button_Tooltip 開始連線
+
+Cancel_Attempt_Label 取消
+Cancel_Attempt_Tooltip 停止嘗試連線。
+
+Connecting 正在嘗試連線……[第 {0} 次嘗試]
+Pro_Server 您需要黃金版資格才能加入此伺服器。
+Password 此伺服器需要密碼。
+Full 此伺服器目前已滿。
+Timed_Out 找不到伺服器。
+
+Address_Loopback_Label 本機
+Address_Loopback_Tooltip 此位址指向您本機電腦上的伺服器。
+Address_LocalPrivate_Label 區域網路
+Address_LocalPrivate_Tooltip 此位址指向您區域網路內的伺服器。
+
+ServerCode_Valid_Label 伺服器代碼
+ServerCode_Valid_Tooltip 此代碼指向一個遊戲伺服器。
+ServerCode_Invalid_Label 無效的伺服器代碼
+ServerCode_Invalid_Tooltip 這看起來像伺服器代碼，但並未指向任何遊戲伺服器。
+ServerCode_Friend_Tooltip 這是 Steam 好友代碼，而非伺服器代碼。

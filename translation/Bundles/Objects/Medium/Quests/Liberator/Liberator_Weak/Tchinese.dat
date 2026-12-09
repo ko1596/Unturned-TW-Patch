@@ -1,0 +1,5 @@
+Name 解放者號（油漆剝落）
+
+Interactability_Condition_0 {0}/1 白色油漆
+
+Interact 上漆 [{0}]

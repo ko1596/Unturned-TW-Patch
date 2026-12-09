@@ -1,0 +1,14 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[動物ID] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+InvalidAnimalIDErrorText 無法將 {0} 轉換為動物 ID。
+
+NoAnimalIDErrorText 找不到名為 {0} 的動物。
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未運行時無法給予玩家動物。
+CheatsErrorText 未啟用作弊模式，無法給予動物。
+
+AnimalCommandText Animal
+AnimalInfoText Animal [SteamID | 玩家]/[動物ID]
+AnimalHelpText 給予玩家一隻動物。
+
+AnimalText 已成功給予 {0} {1}！

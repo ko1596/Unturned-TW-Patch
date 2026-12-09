@@ -1,0 +1,8 @@
+InvalidParameterErrorText 找不到符合 [路障傷害倍率]/[建築結構傷害倍率] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+ArmorCommandText Armor
+ArmorInfoText Armor [路障傷害倍率]/[建築結構傷害倍率]
+ArmorHelpText 設定路障與建築結構的傷害倍率：0 為無傷害，0.5 為 50% 傷害，1 為 100% 傷害。
+
+ArmorText 已成功設定護甲倍率！

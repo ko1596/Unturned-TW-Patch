@@ -1,0 +1,25 @@
+Mode_Adjust 升高／降低 [{0}]
+Mode_Flatten 整平 [{0}]
+Mode_Smooth 平滑 [{0}]
+Mode_Ramp 斜坡 [{0}]
+Mode_Label 模式
+
+BrushRadius 筆刷半徑 [{0}]
+BrushFalloff 筆刷衰減 [{0}]
+BrushStrength 筆刷強度 [{0}]
+
+SmoothMethod_BrushAverage 筆刷平均
+SmoothMethod_PixelAverage 像素平均
+SmoothMethod_Label 平滑方式
+
+FlattenMethod_Regular 一般
+FlattenMethod_Min 最低值
+FlattenMethod_Max 最高值
+FlattenMethod_Label 整平方式
+
+FlattenTarget 整平目標高度 [{0}]
+MaxPreviewSamples 預覽取樣上限
+
+Hint_Adjust 降低：[{0}]
+Hint_Flatten 取樣游標處高度：[{0}]
+Hint_Ramp 取消：[{0}]

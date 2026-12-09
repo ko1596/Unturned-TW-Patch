@@ -1,0 +1,9 @@
+InvalidParameterErrorText 找不到符合 [允許投票 Y/N]/[通過冷卻]/[失敗冷卻]/[投票時長]/[通過比例]/[最低人數] 格式的參數。
+InvalidBooleanErrorText 無法將 {0} 轉換為布林值。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+VotifyCommandText Votify
+VotifyInfoText Votify [允許投票 Y/N]/[通過冷卻]/[失敗冷卻]/[投票時長]/[通過比例]/[最低人數]
+VotifyHelpText 設定伺服器的投票機制。
+
+VotifyText 已成功完成投票設定！

@@ -1,0 +1,292 @@
+Columns_Tooltip 調整顯示的欄位。
+
+Server_Button {0}（{1}）
+Server_Players {0}/{1}
+
+Presets_Label 預設集
+Presets_Tooltip 使用自訂名稱的預設集，快速儲存並載入偏好的篩選條件。
+
+DefaultPreset_Internet_Label 網際網路（預設篩選）
+DefaultPreset_LAN_Label 所有區域網路
+DefaultPreset_History_Label 所有歷史紀錄
+DefaultPreset_Favorites_Label 所有我的最愛
+DefaultPreset_Friends_Label 所有好友
+
+PresetName_Empty 自訂
+PresetName_Modified {0}（已修改）
+
+PresetNameField_Tooltip 建立新預設集時使用的名稱。
+PresetNameField_Hint 範例：我的預設集
+NewPreset_Label 建立新預設集
+NewPreset_Tooltip 以目前的篩選條件新增預設集。
+DeletePreset_Label 刪除預設集
+DeletePreset_Tooltip 永久刪除此預設集。
+DeletePreset_Confirm_Label 確定
+DeletePreset_Confirm_Tooltip 確定要刪除嗎？此操作無法復原。
+DeletePreset_Deny_Label 取消
+DeletePreset_Deny_Tooltip 保留此預設集。
+
+Name_Filter_Label 伺服器名稱篩選
+Name_Filter_Toggle_Tooltip 切換伺服器名稱篩選的顯示狀態。
+Name_Filter_Tooltip 僅顯示名稱包含此文字的伺服器。\n若開頭加上「regex:」，則會以正規表達式解析。
+Name_Filter_Hint 範例：我的伺服器名稱
+
+MapFilter_Button_EmptyLabel 所有地圖
+MapFilter_Button_Tooltip 選擇地圖篩選條件。
+MapFilter_Header_Label 伺服器地圖篩選
+MapFilter_Header_Tooltip 目前已選擇的地圖。
+MapFilter_ResetButton_Label 重設選擇
+MapFilter_ResetButton_Tooltip 將篩選重設為所有地圖。
+Map_Filter_Label 地圖篩選
+Map_Filter_Toggle_Tooltip 切換地圖篩選的顯示狀態。
+
+Refresh_Label 重新整理
+Refresh_Tooltip 搜尋符合篩選條件的伺服器。
+Refresh_Cancel_Label 取消
+Refresh_Cancel_Tooltip 取消進行中的搜尋。
+
+List_Label 清單來源
+List_Toggle_Tooltip 切換清單來源篩選的顯示狀態。
+List_Internet_Label 網際網路
+List_Internet_Tooltip 搜尋網際網路上的伺服器。
+List_LAN_Label 區域網路
+List_LAN_Tooltip 搜尋區域網路中的伺服器。
+List_History_Label 歷史紀錄
+List_History_Tooltip 搜尋曾經遊玩過的伺服器。
+List_Favorites_Label 我的最愛
+List_Favorites_Tooltip 搜尋已加入我的最愛的伺服器。
+List_Friends_Label 好友
+List_Friends_Tooltip 搜尋好友正在遊玩的伺服器。
+
+MaxPing_Filter_Label 最高延遲篩選
+MaxPing_Filter_Toggle_Tooltip 切換最高延遲篩選的顯示狀態。
+MaxPing_Filter_Tooltip 若數值不為 0，將隱藏網路延遲（ms）高於此數值的伺服器。
+
+HostingButtonText 架設伺服器
+HostingButtonTooltip 閱讀伺服器架設說明。
+CurationButtonText 精選清單
+CurationButtonTooltip 管理品質與審核清單。
+
+ViewPresetsButton_Open_Label 開啟預設集
+ViewPresetsButton_Close_Label 關閉預設集
+ViewPresetsButton_Tooltip 切換預設集面板的顯示狀態。
+QuickFiltersButton_Open_Label 開啟篩選
+QuickFiltersButton_Close_Label 關閉篩選
+QuickFiltersButton_Tooltip 直接在伺服器清單中編輯篩選條件。
+PresetsEditorButton_Label 編輯預設集：\n{0}
+PresetsEditorButton_Tooltip 編輯篩選條件，以及建立或刪除自訂預設集。
+QuickFiltersVisibilityButton_Open_Label 顯示可用篩選
+QuickFiltersVisibilityButton_Close_Label 隱藏可用篩選
+QuickFiltersVisibilityButton_Tooltip 調整此處顯示的篩選條件。
+
+Password_Filter_Label 密碼保護篩選
+Password_Filter_Toggle_Tooltip 切換密碼篩選的顯示狀態。
+Any_Password_Button 不限密碼
+Password_Filter_Any_Tooltip 忽略伺服器是否需要密碼才能加入。
+Yes_Password_Button 需要密碼
+Password_Filter_Yes_Tooltip 僅顯示需要密碼才能加入的伺服器。
+No_Password_Button 無需密碼
+Password_Filter_No_Tooltip 僅顯示不需要密碼的伺服器。
+
+Workshop_Filter_Label 模組使用篩選
+Workshop_Filter_Toggle_Tooltip 切換模組使用篩選的顯示狀態。
+Any_Workshop_Button 不限工作坊
+Workshop_Filter_Any_Tooltip 忽略伺服器是否使用工作坊模組。
+Yes_Workshop_Button 使用工作坊
+Workshop_Filter_Yes_Tooltip 僅顯示使用工作坊模組的伺服器。
+No_Workshop_Button 無工作坊
+Workshop_Filter_No_Tooltip 僅顯示不需要工作坊模組的伺服器。
+
+Plugins_Filter_Label 程式插件篩選
+Plugins_Filter_Toggle_Tooltip 切換程式插件篩選的顯示狀態。
+Any_Plugins_Button 不限插件
+Plugins_Filter_Any_Tooltip 忽略伺服器是否使用程式插件。
+Yes_Plugins_Button 使用插件
+Plugins_Filter_Yes_Tooltip 僅顯示使用程式插件的伺服器。
+No_Plugins_Button 無插件
+Plugins_Filter_No_Tooltip 僅顯示未使用任何程式插件的原版伺服器。
+
+Attendance_Filter_Label 在線人數篩選
+Attendance_Filter_Toggle_Tooltip 切換在線人數篩選的顯示狀態。
+Any_Attendance_Button 不限人數
+Attendance_Filter_Any_Tooltip 忽略伺服器是否有人在線。
+Empty_Button 無人
+Attendance_Filter_Empty_Tooltip 僅顯示目前無任何玩家在線的伺服器。
+HasPlayers_Button 有人在線
+Attendance_Filter_HasPlayers_Tooltip 僅顯示至少有一名玩家在線的伺服器。
+
+Space_Filter_Label 空位篩選
+Space_Filter_Toggle_Tooltip 切換空位篩選的顯示狀態。
+Any_Space_Button 包含已滿
+Space_Filter_Any_Tooltip 忽略伺服器是否還有剩餘玩家空位。
+Space_Button 尚有空位
+Space_Filter_HasSpace_Tooltip 僅顯示至少還有一個玩家空位的伺服器。
+
+VAC_Filter_Label VAC 防護篩選
+VAC_Filter_Toggle_Tooltip 切換 VAC 防護篩選的顯示狀態。
+VAC_Any_Button 不限 VAC
+VAC_Filter_Any_Tooltip 忽略伺服器是否受到 Valve 防作弊系統（VAC）保護。
+VAC_Secure_Button VAC 安全
+VAC_Filter_Secure_Tooltip 僅顯示受到 Valve 防作弊系統（VAC）保護的伺服器。
+VAC_Insecure_Button 無 VAC 防護
+VAC_Filter_Insecure_Tooltip 僅顯示未使用 Valve 防作弊系統（VAC）的伺服器。
+
+BattlEye_Filter_Label BattlEye 防護篩選
+BattlEye_Filter_Toggle_Tooltip 切換 BattlEye 防護篩選的顯示狀態。
+BattlEye_Any_Button 不限 BattlEye
+BattlEye_Filter_Any_Tooltip 忽略伺服器是否受到 BattlEye 防作弊系統保護。
+BattlEye_Secure_Button 需要 BattlEye
+BattlEye_Filter_Secure_Tooltip 僅顯示受到 BattlEye 防作弊系統保護的伺服器。
+BattlEye_Insecure_Button 關閉 BattlEye
+BattlEye_Filter_Insecure_Tooltip 僅顯示未使用 BattlEye 防作弊系統的伺服器。
+
+Combat_Filter_Label 戰鬥模式篩選
+Combat_Filter_Toggle_Tooltip 切換戰鬥模式篩選的顯示狀態。
+Any_Combat_Button 不限戰鬥
+Combat_Filter_Any_Tooltip 忽略伺服器為 PvP 或 PvE 模式。
+PvP_Button PvP
+Combat_Filter_PvP_Tooltip 僅顯示允許玩家對戰（PvP）的伺服器。
+PvE_Button PvE
+Combat_Filter_PvE_Tooltip 僅顯示僅限玩家對環境（PvE）的伺服器。
+
+Cheats_Filter_Label 管理員作弊指令篩選
+Cheats_Filter_Toggle_Tooltip 切換管理員作弊指令篩選的顯示狀態。
+Any_Cheats_Button 不限作弊
+Cheats_Filter_Any_Tooltip 忽略伺服器是否允許管理員使用作弊指令（如生成物品與載具）。
+Yes_Cheats_Button 允許作弊
+Cheats_Filter_Yes_Tooltip 僅顯示允許管理員使用作弊指令的伺服器。
+No_Cheats_Button 禁止作弊
+Cheats_Filter_No_Tooltip 僅顯示禁止管理員使用作弊指令的伺服器。
+
+Gold_Filter_Label 黃金會員篩選
+Gold_Filter_Toggle_Tooltip 切換黃金會員篩選的顯示狀態。
+Gold_Filter_Any_Label 不限黃金資格
+Gold_Filter_Any_Tooltip 忽略伺服器是否需要永久黃金升級 DLC。
+Gold_Filter_DoesNotRequireGold_Label 無需黃金資格
+Gold_Filter_DoesNotRequireGold_Tooltip 僅顯示不需要永久黃金升級 DLC 的伺服器。
+Gold_Filter_RequiresGold_Label 需要黃金資格
+Gold_Filter_RequiresGold_Tooltip 僅顯示需要永久黃金升級 DLC 的伺服器。
+
+Perspective_Filter_Label 視角模式篩選
+Perspective_Filter_Toggle_Tooltip 切換視角模式篩選的顯示狀態。
+Any_Camera_Button 不限視角
+Perspective_Filter_Any_Tooltip 忽略伺服器允許的視角模式。
+First_Button 第一人稱
+Perspective_Filter_FirstPerson_Tooltip 僅顯示僅限第一人稱視角的伺服器。
+Third_Button 第三人稱
+Perspective_Filter_ThirdPerson_Tooltip 僅顯示僅限第三人稱視角的伺服器。
+Both_Button 第一／第三人稱
+Perspective_Filter_Both_Tooltip 僅顯示同時允許第一與第三人稱視角的伺服器。
+Vehicle_Button 載具第三人稱
+Perspective_Filter_Vehicle_Tooltip 僅顯示除載具外皆限制為第一人稱視角的伺服器。
+
+Monetization_Filter_Label 營利模式篩選
+Monetization_Filter_Toggle_Tooltip 切換營利模式篩選的顯示狀態。
+Monetization_Any_Button 不限營利
+Monetization_Filter_Any_Tooltip 忽略伺服器是否設有營利機制。
+Monetization_None_Button 無營利
+Monetization_Filter_None_Tooltip 僅顯示未販售任何商品的伺服器。（完全免費遊玩！）
+Monetization_NonGameplay_Button 非遊戲性營利
+Monetization_Filter_NonGameplay_Tooltip 僅顯示販售不影響遊戲平衡內容或完全無營利的伺服器。
+
+No_Servers 在主伺服器上找不到版本 {0} 的伺服器。
+No_Servers_Hint 也許你的篩選條件設得太嚴格了？
+No_Servers_CuratorsHint 精選清單已封鎖 {0} 個伺服器。是否某份清單封鎖了過多伺服器？
+Reset_Filters 重設篩選
+Reset_Filters_Tooltip 將所有篩選條件恢復為預設值。
+
+Sort_Name 名稱
+Sort_Name_Tooltip 依名稱排序。
+
+Sort_Map 地圖
+Sort_Map_Tooltip 依地圖排序。
+Map_Column_Toggle_Label 地圖
+Map_Column_Toggle_Tooltip 切換地圖欄位的顯示狀態。
+
+Sort_Players 玩家
+Sort_Players_Tooltip 依玩家人數排序。
+Players_Column_Toggle_Label 玩家
+Players_Column_Toggle_Tooltip 切換玩家欄位的顯示狀態。
+
+Sort_Ping Ping
+Sort_Ping_Tooltip 依 Ping 排序。
+Ping_Column_Toggle_Label Ping
+Ping_Column_Toggle_Tooltip 切換 Ping 欄位的顯示狀態。
+
+Anticheat_Column_Label 防作弊
+Anticheat_Column_Tooltip 依防作弊系統排序。
+Anticheat_Column_Toggle_Label 防作弊
+Anticheat_Column_Toggle_Tooltip 切換防作弊欄位的顯示狀態。
+Anticheat_Column_BattlEye_Tooltip 此伺服器受到 BattlEye 防作弊系統保護。
+Anticheat_Column_VAC_Tooltip 此伺服器受到 Valve 防作弊系統（VAC）保護。
+Anticheat_Column_Both_Tooltip 此伺服器同時受到 VAC 與 BattlEye 防作弊系統保護。
+Anticheat_Column_None_Tooltip 此伺服器未受到防作弊系統保護。
+
+Perspective_Column_Tooltip 依視角模式排序。
+Perspective_Column_Toggle_Label 視角
+Perspective_Column_Toggle_Tooltip 切換視角欄位的顯示狀態。
+Perspective_Column_First_Tooltip 此伺服器僅限第一人稱視角。
+Perspective_Column_Third_Tooltip 此伺服器僅限第三人稱視角。
+Perspective_Column_Both_Tooltip 此伺服器同時允許第一與第三人稱視角。
+Perspective_Column_Vehicle_Tooltip 此伺服器允許在載具內使用第三人稱視角。
+
+Combat_Column_Tooltip 依戰鬥模式（PvP／PvE）排序。
+Combat_Column_Toggle_Label 戰鬥
+Combat_Column_Toggle_Tooltip 切換戰鬥（PvP／PvE）欄位的顯示狀態。
+Combat_Column_PvP_Tooltip 此伺服器允許玩家對戰（PvP）。
+Combat_Column_PvE_Tooltip 此伺服器僅限玩家對環境（PvE）。
+
+Password_Column_Tooltip 依密碼保護排序。
+Password_Column_Toggle_Label 密碼保護
+Password_Column_Toggle_Tooltip 切換密碼保護欄位的顯示狀態。
+Password_Column_Yes_Tooltip 此伺服器需要密碼才能加入。
+Password_Column_No_Tooltip 此伺服器不需要密碼。
+
+Workshop_Column_Tooltip 依是否需要模組排序。
+Workshop_Column_Toggle_Label 模組
+Workshop_Column_Toggle_Tooltip 切換模組欄位的顯示狀態。
+Workshop_Column_Yes_Tooltip 此伺服器使用工作坊模組。
+Workshop_Column_No_Tooltip 此伺服器不需要任何模組。
+
+MaxPlayers_Column_Label 人數上限
+MaxPlayers_Column_Tooltip 依人數上限排序。
+MaxPlayers_Column_Toggle_Label 人數上限
+MaxPlayers_Column_Toggle_Tooltip 切換人數上限欄位的顯示狀態。
+
+Fullness_Column_Label 滿載率
+Fullness_Column_Tooltip 依目前玩家人數除以人數上限的比例排序。
+Fullness_Column_Toggle_Label 滿載百分比
+Fullness_Column_Toggle_Tooltip 切換滿載百分比欄位的顯示狀態。
+
+Gold_Column_Tooltip 依是否需要永久黃金升級 DLC 排序。
+Gold_Column_Toggle_Label 黃金資格
+Gold_Column_Toggle_Tooltip 切換黃金資格欄位的顯示狀態。
+Gold_Column_Yes_Tooltip 加入此伺服器需要擁有永久黃金升級 DLC。
+Gold_Column_No_Tooltip 此伺服器不需要永久黃金升級 DLC。
+
+Cheats_Column_Tooltip 依管理員能否使用作弊指令排序。
+Cheats_Column_Toggle_Label 作弊
+Cheats_Column_Toggle_Tooltip 切換作弊欄位的顯示狀態。
+Cheats_Column_Yes_Tooltip 此伺服器允許管理員使用作弊指令（如生成物品與載具）。
+Cheats_Column_No_Tooltip 此伺服器禁止管理員使用作弊指令。
+
+Monetization_Column_Tooltip 依營利模式排序。
+Monetization_Column_Toggle_Label 營利模式
+Monetization_Column_Toggle_Tooltip 切換營利模式欄位的顯示狀態。
+Monetization_Column_Unspecified_Tooltip 此伺服器未標明其營利類型。
+Monetization_Column_NonGameplay_Tooltip 此伺服器販售不影響遊戲平衡的內容。
+Monetization_Column_Monetized_Tooltip 此伺服器販售可能影響遊戲平衡的福利。
+Monetization_Column_None_Tooltip 此伺服器未販售任何商品。完全免費遊玩！
+
+Plugins_Column_Tooltip 依程式插件框架排序。
+Plugins_Column_Toggle_Label 插件
+Plugins_Column_Toggle_Tooltip 切換插件欄位的顯示狀態。
+Plugins_Column_None_Tooltip 此伺服器未使用任何程式插件。
+Plugins_Column_Rocket_Tooltip 此伺服器使用 RocketMod 程式插件。
+Plugins_Column_OpenMod_Tooltip 此伺服器使用 OpenMod 程式插件。
+Plugins_Column_Unknown_Tooltip 此伺服器使用未知的插件框架。
+
+Favorite_On_Button_Tooltip 加入我的最愛
+Favorite_Off_Button_Tooltip 移除我的最愛
+
+BlockedByCurator_Tooltip {0}：{1}

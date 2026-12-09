@@ -1,0 +1,85 @@
+Requirements_Label 需要 {0}
+Requirements_Separator "、"
+Requirements_Skill {0} 等級 {1}
+
+BlueprintAmountLabel {0} / {1}
+BlueprintAmountLabel_Missing {0} / {1} {2}
+MissingAmount (還缺 {0})
+
+BlueprintCategoryLabel 分類：{0}
+
+BlueprintTitle_ItemSeparator " + "
+BlueprintTitle_ToolItem (工具)
+BlueprintTitle_OutputSeparator " = "
+BlueprintTitle_OperationRepair 修復 {0} {1}（使用 {2}）
+BlueprintTitle_OperationFill 補充 {0} +{1}（使用 {2}）
+
+Details_RepairTitle 修復 {0}
+Details_RepairDescription 耐久度 +{0}（{1} → {2}）
+Details_FillTitle 補充 {0}
+Details_FillDescription 數量 +{0}（x{1} → x{2}）
+Details_SalvageTitle 拆解 {0}
+Details_CraftTitle 合成 {0}
+Details_TargetItem 目標物品
+Details_InputItems 所需材料
+Details_ToolItems 所需工具
+Details_OutputItems 成品
+Details_RequiredSkills 需求技能
+Details_RequiredTags 需求功能
+Details_Conditions 條件
+Details_Rewards 提供
+Details_TagMissing (缺少)
+
+Search_Field_Hint 搜尋藍圖名稱
+Search 搜尋
+Search_Tooltip 尋找包含此文字的藍圖。
+Hide_Uncraftable_Toggle_Label 隱藏無法合成
+Hide_Uncraftable_Toggle_Tooltip 排除目前無法合成的藍圖。
+Show_Ignored_Toggle_Label 顯示已忽略
+Show_Ignored_Toggle_Tooltip 包含你已封鎖的藍圖。
+No_Blueprints 沒有符合目前篩選條件的藍圖。
+NoBlueprints_ZeroAvailableItems 你目前沒有可用於合成的物品。
+NoBlueprints_HasAvailableItems 沒有任何藍圖使用你目前擁有的物品。
+Favorites_Label 已收藏
+Favorites_Tooltip 尋找你已收藏的藍圖。
+
+Header_Categories 分類
+Header_TagProviders 工作站
+Header_AvailableTags 製作功能
+
+FilteringDescription_Format 篩選{0}的藍圖：
+FilteringDescription_Separator " 且 "
+FilteringDescription_Favorites_Format 你{0}
+FilteringDescription_Favorites_Label 已收藏
+FilteringDescription_Name 包含「{0}」
+FilteringDescription_TagProvider 使用{0}
+FilteringDescription_Tag 需要{0}
+FilteringDescription_Category 屬於{0}分類
+FilteringDescription_Category_Multiple 屬於{0}分類
+FilteringDescription_Category_Separator "、"
+
+TagProvider_Tooltip {0} 提供的功能：
+
+ResetFilters_Label 重設篩選
+ResetFilters_Tooltip 顯示可使用現有物品合成的藍圖。（預設）
+
+// Nelson 2025-05-16: renaming Visibility to Preferences.
+VisibilityButton_Visible_Label 預設
+VisibilityButton_Visible_Tooltip 顯示並允許合成。點擊以忽略或收藏此藍圖。
+VisibilityButton_Hidden_Label 已忽略
+VisibilityButton_Hidden_Tooltip 已隱藏並禁止合成。點擊以取消封鎖此藍圖。
+PreferencesButton_Favorited_Label 已收藏
+PreferencesButton_Favorited_Tooltip 已加入收藏清單。點擊以取消收藏此藍圖。
+
+CombineFiltersTooltip 組合篩選條件 [{0}]
+InvertSkipCraftingTooltip 切換詳細資訊面板 [{0}]
+
+Craft 合成
+
+NotCraftable_Header 目前無法合成，原因如下：
+NotCraftable_LineItemPrefix "• "
+NotCraftable_MissingInputItem 缺少 {0}
+NotCraftable_MissingSkill 技能等級不足
+NotCraftable_MissingCraftingTag 需要 {0}
+NotCraftable_UnmetConditions 未符合條件
+NotCraftable_Ignored 你已將此藍圖標記為忽略

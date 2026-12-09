@@ -1,0 +1,9 @@
+NoModulesErrorText 找不到任何已載入的模組。
+
+ModulesCommandText Modules
+ModulesInfoText Modules
+ModulesHelpText 顯示目前載入的模組清單。
+
+ModulesText 已載入模組：
+Version 版本：{0}
+SeparatorText ------------------------------

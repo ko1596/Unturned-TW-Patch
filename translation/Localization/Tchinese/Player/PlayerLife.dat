@@ -1,0 +1,169 @@
+Space 空間不足
+Item 拾取 {0} [{1}]
+Vehicle_Enter_Locked 搭乘 {0} [{1}] [已鎖定]
+Vehicle_Enter_Unlocked 搭乘 {0} [{1}] [未鎖定]
+Vehicle_Exit 離開 [{0}]
+Vehicle_Swap 切換座位 [F1-F{0}]
+Reload 裝填彈藥 [{0}]
+Safety 保險 [{0}]
+Light 開關照明 [{0}]
+Laser 開關雷射 [{0}]
+Rangefinder 開關測距儀 [{0}]
+Enemy {0}
+Door_Open 開啟 [{0}]
+Door_Close 關閉 [{0}]
+Locked 已鎖定
+Blocked 位置受阻
+Pillar 缺少支柱
+Post 缺少短柱
+Roof 缺少地板
+Wall 缺少牆壁
+Corner 缺少轉角
+Ground 缺少地面
+Doorway 缺少門框
+Garage 缺少車庫門框
+Window 缺少窗框
+Bed_On 綁定 [{0}]
+Bed_Off 解除綁定 [{0}]
+Bed_Claimed 已被綁定
+Bounds 此處禁止建造
+Experience +{0} 經驗值
+Storage 儲物 [{0}]
+Farm 採收 [{0}]
+Grow 生長中
+Soil 缺少土壤
+Fire_On 點燃 [{0}]
+Fire_Off 熄滅 [{0}]
+Forage 採集 [{0}]
+Generator_On 啟動 [{0}]
+Generator_Off 關閉 [{0}]
+Spot_On 開啟 [{0}]
+Spot_Off 關閉 [{0}]
+Empty 空的
+Full 已滿
+Moon_On 血月降臨！
+Moon_Off 血月已結束！
+Safezone_On 進入安全區！
+Safezone_Off 離開安全區！
+Deadzone_On 進入輻射禁區！
+Deadzone_Off 離開輻射禁區！
+Purchase {0} - {1} [{2}]
+Wave_On 屍潮捲土重來，而且更強大了！
+Wave_Off 屍潮暫時退去了...
+Power 缺少電源
+Use 使用 [{0}]
+Salvage 拆解 [按住 {0}]
+Tutorial_Move 嗨！你還活著吧？按 [{0}, {1}, {2}, {3}] 四處走動一下，活絡一下筋骨！
+Tutorial_Look 呼，太好了！你能 [移動滑鼠] 看一下角落裡我的攝影機嗎？
+Tutorial_Jump 看起來狀態不錯！按 [{0}] 跳過這個台階。被追殺的時候這招可是能救你一命的！
+Tutorial_Perspective 狀態這麼好，你應該想看看自己長什麼樣子吧！按 [{0}] 切換視角看看。
+Tutorial_Run 等等，別管跳躍了，有時候按 [{0}] 拔腿狂奔逃離危險才是上策！
+Tutorial_Inventory 這裡幫你準備了幾件好衣服！按 [{0}] 互動穿上，增加存放裝備的空間。
+Tutorial_Survival 這些都是求生必備物資！撿起來後，可以開啟背包 [{0}] 並使用 [{1}] 來裝備或丟棄它們。
+Tutorial_Gun 終於有實戰機會了！按 [{0}] 瞄準並按 [{1}] 朝那些殭屍開槍。
+Tutorial_Ladder 槍法不錯！不過下次記得背對梯子慢慢爬下來，別直接往下跳...
+Tutorial_Craft 按 [{0}] 檢視槍枝配件並選擇卸下彈匣，接著開啟合成 [{1}] 介面，在彈藥分類中使用這些子彈補充彈匣。
+Tutorial_Skills 用剛剛從殭屍身上獲得的經驗值，開啟技能 [{0}] 介面升級各項技能吧！
+Tutorial_Swim 游過那個洞穴，到了另一側後按 [{0}] 上浮。
+Tutorial_Medical 如果你受傷了，按 [{0}] 使用這些醫療用品！註：本單位對任何受傷情形概不負責。
+Tutorial_Vehicle 按 [{0}] 從儲油槽抽取汽油到油桶中，再按 [{1}] 為這輛載具加油，接著按 [{2}] 開車前往另一端。
+Tutorial_Crouch 按 [{0}] 蹲下潛行能有效避免被殭屍發現，也能讓你通過狹小的空間。
+Tutorial_Prone 按 [{0}] 趴下雖然會犧牲移動速度，但隱蔽效果比蹲下更好！
+Tutorial_Educated 你已經完成基礎訓練了！按 [{0}] 開啟暫停選單離開，或留下來體驗進階內容。
+Tutorial_Harvest 按 [{0}] 採集漿果、砍伐樹木並狩獵動物，在野外求生吧！
+Tutorial_Fish 釣魚需要耐心與深水區。按 [{0}] 拋竿，看到浮標沉入水中時立刻按 [{0}] 收線。
+Tutorial_Build 建造基地是生存的關鍵，從小陷阱到巨型高牆都任你發揮，你甚至可以自己組裝載具！
+Tutorial_Horn 按 [{0}] 鳴按喇叭引起注意！
+Tutorial_Lights 按 [{0}] 開啟車頭燈，在黑暗中看得更遠。
+Tutorial_Sirens 按 [{0}] 開啟警笛，讓強盜知道你不是好惹的！
+Tutorial_Farm 耕種能提供穩定永續的食物來源。
+Tutorial_Power 發電機可為電器設備供電，例如驅屍輻射器與紅綠燈。
+Tutorial_Fire 營火能在寒冷環境中幫你保暖，也方便你透過合成 [{0}] 烹煮食物。
+Tutorial_Workstation 合成 [{0}] 部分物品（例如鐵蒺藜）時，需要靠近工作站，像是簡易工作台。
+Claim 區域已被佔領
+Underwater 過於潮濕
+Nav 距離殭屍區域過遠
+Spawn 距離重生點過近
+Mobile 不可放置於載具
+Oil 缺少燃料來源
+Volume_Water 儲水量：{0}
+Volume_Fuel 儲油量：
+Busy 忙碌中
+Trapdoor 缺少活板門框
+Fuel 燃料：{0}%
+Clean 乾淨
+Salty 含鹽
+Dirty 髒污
+Talk 與 {1} 對話 [{0}]
+Reputation {0} 聲望
+Safezone 距離安全區過近
+Bayonet 刺刀 [{0}]
+Vehicle_Locked 已鎖定 [{0}]
+Vehicle_Unlocked 已解鎖 [{0}]
+Build_On_Occupied_Vehicle 載具已被佔用
+Not_Allowed_Here 此處不允許
+Cannot_Build_On_Vehicle 無法在載具上建造
+Too_Far_From_Hull 距離載具本體過遠
+Cannot_Build_While_Seated 乘坐時無法建造
+Climb 攀爬 [{0}]
+HousingPlannerTutorial 選擇項目 [{0}]
+PlacementObstructedBy 受阻於：{0}
+PlacementObstructedByGround 無法在地下建造
+FreeformBuildableNotAllowed 禁止使用自由放置型建築
+NotPaintable 無法上色
+Inside_No_Structures_Volume 此處無法建造建築結構
+Volume_Destroyed 無法運作
+
+VehicleGear_Reverse R
+VehicleGear_Neutral N
+VehicleEngineStatus 檔位：{0} 轉速：{1}
+
+Chat_Global [世界] {0}: {1}
+Chat_Local [區域] {0}: {1}
+Chat_Group [群組] {0}: {1}
+Chat_Welcome [歡迎] {0}: {1}
+Chat_Say [警告] {0}: {1}
+SendChat_Tooltip 發送訊息 [{0}]
+
+Vote_Kick {0} [{1}] 發起了踢出 {2} [{3}] 的投票
+Votes_Needed 通過所需贊成票數：{0}
+Vote_Yes 贊成 [{0}] 票數：{1}
+Vote_No 反對 [{0}] 票數：{1}
+Vote_Off 此伺服器已停用投票功能。
+Vote_Delay 請稍候再發起下一次投票。
+Vote_Players 玩家人數不足，無法發起投票。
+Vote_Pass 投票通過！
+Vote_Fail 投票未通過！
+
+List_Joint_0 ,
+List_Joint_1 與
+
+Arena_Lobby 等待玩家加入...
+Arena_Warm_Up 準備開始...
+Arena_Play 戰鬥開始！
+Arena_Died {0} 已死亡！
+Arena_Abandoned {0} 已棄賽！
+Arena_Win {0} 獲得勝利！
+Arena_Lose 遊戲結束！
+Arena_Intermission 中場休息...
+
+Mode_Global [世界]
+Mode_Global_Tooltip 發送給所有玩家 [{0}]
+Mode_Local [區域]
+Mode_Local_Tooltip 發送給附近玩家 [{0}]
+Mode_Group [群組]
+Mode_Group_Tooltip 發送給群組成員 [{0}]
+
+Surrender 投降
+Point 指向
+Wave 揮手
+Salute 敬禮
+Rest 休息
+Facepalm 扶額
+Gesture_TPose T 字姿勢
+
+Round 波次：{0}
+Score 分數：{0}
+
+Stat_Tracker_Total_Kills 總擊殺數 [{0}]
+Stat_Tracker_Player_Kills 玩家擊殺數 [{0}]

@@ -1,0 +1,143 @@
+Name_Field_Label 名稱
+Description_Field_Label 說明
+Path_Field_Label 作品資料夾路徑
+Preview_Field_Label 預覽圖片
+Change_Field_Label 更新說明
+Allowed_IPs_Label 允許的 IP
+Allowed_IPs_Hint 以逗號分隔，例如 127.0.0.1,192.168.0.0（白名單-黑名單）
+Allowed_IPs_Tooltip 若設定此項目，僅允許這些伺服器 IP 自動下載此作品。此功能是應自訂內容伺服器網路的需求所新增。
+
+Create_Button 上傳作品
+Create_Button_Tooltip 建立並上傳工作坊作品
+
+Legal_Button 提交此內容即表示您同意工作坊服務條款！
+Legal_Button_Tooltip 檢視服務條款
+
+Map 地圖
+Localization 語言在地化
+Object 物件
+Item 物品
+Vehicle 載具
+Skin 造型
+ServerCuration 伺服器精選
+
+Map_Type_Survival 生存模式
+Map_Type_Horde 屍潮模式
+Map_Type_Arena 競技場模式
+Map_Type_Custom 自訂遊戲
+
+Item_Type_Backpack 背包
+Item_Type_Barrel 槍管配件
+Item_Type_Barricade 防禦設施
+Item_Type_Fisher 釣魚用具
+Item_Type_Food 食物
+Item_Type_Fuel 燃料
+Item_Type_Glasses 眼鏡
+Item_Type_Grip 握把
+Item_Type_Grower 肥料
+Item_Type_Gun 槍械
+Item_Type_Hat 帽子
+Item_Type_Magazine 彈匣
+Item_Type_Mask 面具
+Item_Type_Medical 醫療用品
+Item_Type_Melee 近戰武器
+Item_Type_Optic 光學儀器
+Item_Type_Shirt 上衣
+Item_Type_Sight 瞄準鏡
+Item_Type_Structure 建築結構
+Item_Type_Supply 物資
+Item_Type_Tactical 戰術配件
+Item_Type_Throwable 投擲物
+Item_Type_Tool 工具
+Item_Type_Vest 背心
+Item_Type_Water 飲品
+
+Vehicle_Type_Wheels_2 二輪載具
+Vehicle_Type_Wheels_4 四輪載具
+Vehicle_Type_Plane 飛機
+Vehicle_Type_Helicopter 直升機
+Vehicle_Type_Boat 船隻
+Vehicle_Type_Train 火車
+
+Skin_Type_Generic_Pattern 通用花紋
+Skin_Type_Ace Ace 王牌
+Skin_Type_Augewehr Augewehr 奧格步槍
+Skin_Type_Avenger Avenger 復仇者
+Skin_Type_Bluntforce Bluntforce 鈍力
+Skin_Type_Bulldog Bulldog 鬥牛犬
+Skin_Type_Butterfly_Knife 蝴蝶刀
+Skin_Type_Calling_Card Calling Card 殺手名片
+Skin_Type_Cobra Cobra 眼鏡蛇
+Skin_Type_Colt Colt 柯爾特
+Skin_Type_Compound_Bow 複合弓
+Skin_Type_Crossbow 十字弓
+Skin_Type_Desert_Falcon Desert Falcon 沙漠獵鷹
+Skin_Type_Dragonfang Dragonfang 龍牙
+Skin_Type_Eaglefire Eaglefire 鷹火
+Skin_Type_Ekho Ekho 迴聲
+Skin_Type_Fusilaut Fusilaut 法式步槍
+Skin_Type_Grizzly Grizzly 灰熊
+Skin_Type_Hawkhound Hawkhound 鷹犬
+Skin_Type_Heartbreaker Heartbreaker 碎心者
+Skin_Type_Hell_Fury Hell's Fury 地獄之怒
+Skin_Type_Honeybadger Honeybadger 蜜獾
+Skin_Type_Katana 武士刀
+Skin_Type_Kryzkarek Kryzkarek 克里茲卡雷克
+Skin_Type_Machete 開山刀
+Skin_Type_Maplestrike Maplestrike 楓擊
+Skin_Type_Maschinengewehr Maschinengewehr 德製衝鋒槍
+Skin_Type_Masterkey Masterkey 萬能鑰匙
+Skin_Type_Matamorez Matamorez 馬塔莫雷茲
+Skin_Type_Military_Knife 軍用匕首
+Skin_Type_Nightraider Nightraider 夜襲者
+Skin_Type_Nykorev Nykorev 尼科列夫
+Skin_Type_Peacemaker Peacemaker 和平締造者
+Skin_Type_Rocket_Launcher 火箭筒
+Skin_Type_Sabertooth Sabertooth 劍齒虎
+Skin_Type_Scalar Scalar 標量
+Skin_Type_Schofield Schofield 斯科菲爾德
+Skin_Type_Shadowstalker Shadowstalker 暗影獵手
+Skin_Type_Snayperskya Snayperskya 狙擊步槍
+Skin_Type_Sportshot Sportshot 運動步槍
+Skin_Type_Timberwolf Timberwolf 森林狼
+Skin_Type_Teklowvka Teklowvka 泰克洛夫卡
+Skin_Type_Viper Viper 毒蛇
+Skin_Type_Vonya Vonya 沃尼亞
+Skin_Type_Yuri Yuri 尤里
+Skin_Type_Zubeknakov Zubeknakov 祖貝克納科夫
+
+Object_Type_Model 模型
+Object_Type_Resource 資源
+Object_Type_Effect 特效
+Object_Type_Animal 動物
+
+Public 公開
+Friends_Only 僅限好友
+Private 私人
+Unlisted 不公開
+
+Community 隨裝即用
+Review 精選審核
+
+Overlay 需要啟用 Steam 內嵌介面。
+
+Alert_Name 請指定要顯示在工作坊作品上的名稱。
+Alert_Preview 請指定一張小於 1MB 的預覽圖片（.png 或 .jpg），用於顯示在工作坊作品上。
+Alert_Path 請指定包含您工作坊作品資料夾的檔案路徑。
+Alert_Map 請指定一張有效的地圖。
+Alert_Localization 請指定有效的在地化檔案。
+Alert_Object 請指定有效的物件／物品／載具／造型。
+Alert_Curated 請僅將外觀飾品與造型提交至精選審核工作坊。
+
+PathFieldNotification_Empty 不可為空。
+PathFieldNotification_MissingFolder 指定的目錄不存在。
+PathFieldNotification_Map 目錄中應僅包含您的地圖資料夾。
+PathFieldNotification_Localization 目錄中應包含 Editor、Menu、Player 等資料夾。
+PathFieldNotification_Bundle 目錄中應至少包含一個子資料夾。
+PathFieldNotification_NoWritePermission 沒有存取權限。
+
+PreviewFieldNotification_Empty 不可為空。
+PreviewFieldNotification_MissingFile 指定的檔案不存在。
+PreviewFieldNotification_Extension 圖片格式必須為 .png 或 .jpg。
+PreviewFieldNotification_FileSize 圖片檔案大小過大。
+PreviewFieldNotification_FileSize_V2 圖片檔案大小（{0}）超過上限（{1}）。

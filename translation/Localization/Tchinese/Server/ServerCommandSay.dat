@@ -1,0 +1,7 @@
+InvalidParameterErrorText 找不到符合 [文字]/[R]/[G]/[B] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+NotRunningErrorText 伺服器未執行時無法廣播訊息。
+
+SayCommandText Say
+SayInfoText Say [文字]/[R]/[G]/[B]
+SayHelpText 向所有已連線的用戶端廣播一則訊息。

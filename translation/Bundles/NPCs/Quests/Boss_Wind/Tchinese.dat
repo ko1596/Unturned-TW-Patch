@@ -1,0 +1,4 @@
+Name <color=mythical>餘震</color>
+Description Peter 在逃離 Yekaterinburg 時，險些被一隻從空中猛撲而下的巨大殭屍擊中，牠重重砸向地面甚至引發了「小型地震」。這件事讓他一直揮之不去，若得知那怪物已被解決，他肯定會非常感激。
+
+Condition_0 擊敗 {0}/{1} <color=mythical>震地頭目</color>

@@ -1,0 +1,9 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+MinNumberErrorText 無法將逾時門檻設定為小於 {0}。
+MaxNumberErrorText 無法將逾時門檻設定為大於 {0}。
+
+TimeoutCommandText Timeout
+TimeoutInfoText Timeout [數字]
+TimeoutHelpText 設定伺服器在踢出用戶端前可容許的最大延遲（Ping）門檻。
+
+TimeoutText 已成功將逾時門檻設定為 {0}！

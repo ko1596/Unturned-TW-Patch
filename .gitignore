@@ -1,0 +1,7 @@
+/installer/target/
+/dist/
+*.exe
+*.pdb
+*.log
+.DS_Store
+Thumbs.db

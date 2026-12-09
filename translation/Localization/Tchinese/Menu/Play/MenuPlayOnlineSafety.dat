@@ -1,0 +1,25 @@
+Header 線上安全
+Warning 在網路上請務必小心！切勿向他人透露個人資訊，例如密碼、地址、電話號碼、年齡或真實姓名。多人伺服器由其他玩家架設，遊戲體驗可能會有極大差異，請只加入您信任之人的伺服器或邀請。
+
+ProfanityFilter_Header 不雅字詞篩選目前為：{0}
+ProfanityFilter_Description 依據您的 Steam 聊天篩選偏好設定過濾文字內容。
+
+InboundVoiceChat_Header 接收語音聊天目前為：{0}
+InboundVoiceChat_Description 啟用後，您可以聽到其他玩家在語音聊天中的發言。
+
+OutboundVoiceChat_Header 發送語音聊天目前為：{0}
+OutboundVoiceChat_Description 啟用後，您可以按下 [{0}] 透過麥克風與其他玩家語音交談。
+
+StreamerMode_Header 實況主模式目前為：{0}
+StreamerMode_Description 啟用後，會隱藏其他玩家的名稱並防止他人透過您的個人檔案加入遊戲。
+
+OptionsNote 注意：您隨時可以在「選項」選單中變更這些設定。
+
+ContinueButton_Label 繼續
+ContinueButton_Tooltip 繼續前往多人遊戲選單。
+
+DontShowAgain_Label 不再顯示此訊息
+DontShowAgain_Tooltip 勾選後，下次開啟多人遊戲時將不再顯示此畫面。
+
+Feature_On 開啟
+Feature_Off 關閉

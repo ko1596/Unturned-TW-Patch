@@ -1,0 +1,8 @@
+InvalidParameterErrorText 找不到符合 [文字]/[R]/[G]/[B] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+WelcomeCommandText Welcome
+WelcomeInfoText Welcome [文字]/[R]/[G]/[B]
+WelcomeHelpText 設定用戶端連線進入伺服器時顯示的歡迎訊息。
+
+WelcomeText 已成功將歡迎訊息設定為 {0}！

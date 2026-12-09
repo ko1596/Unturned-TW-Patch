@@ -1,0 +1,4 @@
+Name 追尋航空燃油
+Description <color=rare>Oswald 中尉</color>願意給你一次試試身手的機會，去偵察位於莫斯科東北方的機場。這類任務通常得清理掉大批殭屍，接著分析周遭環境並整理報告，以評估哪些區域值得派兵駐守。
+
+Condition_0 清除機場的<color=legendary>屍潮信標</color> {0}/{1}

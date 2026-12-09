@@ -1,0 +1,48 @@
+Return_Button_Text 返回
+Return_Button_Tooltip 返回遊戲
+Options_Button_Text 選項
+Options_Button_Tooltip 遊戲選項
+Graphics_Button_Text 畫質設定
+Graphics_Button_Tooltip 畫質設定
+Display_Button_Text 顯示設定
+Display_Button_Tooltip 顯示設定
+Controls_Button_Text 控制設定
+Controls_Button_Tooltip 控制設定
+Audio_Button_Text 音效設定
+Audio_Button_Tooltip 音效
+Exit_Button_Text 返回選單
+Exit_Button_Timer 返回選單 [{0}]
+Exit_Button_Tooltip 返回主選單。
+Quit_Button 結束遊戲
+Quit_Button_Timer 結束遊戲 [{0}]
+Quit_Button_Tooltip 離開遊戲並返回桌面。
+Suicide_Button_Text 重置角色
+Suicide_Button_Tooltip 在其他地點重新出生。
+Suicide_Button_Confirm 確認
+Suicide_Button_Confirm_Tooltip 結束生命
+Suicide_Button_Deny 取消
+Suicide_Button_Deny_Tooltip 繼續存活
+Suicide_Disabled 已停用
+
+InviteFriends_Label 邀請好友
+InviteFriends_Tooltip 開啟 Steam 內嵌介面並選擇好友邀請加入此伺服器。
+
+Spy_Refresh_Button_Text 監視
+Spy_Refresh_Button_Tooltip 重新整理
+Spy_Slay_Button_Text 處決
+Spy_Slay_Button_Tooltip 擊殺並永久封鎖
+
+Server_WithVersion {0} v{1} - {2} [{3}]
+VAC_Secure VAC 保護中
+VAC_Insecure 未受 VAC 保護
+BattlEye_Secure 需要 BattlEye
+BattlEye_Insecure 已停用 BattlEye
+Streamer 實況主模式
+Offline 離線
+
+Favorite_On_Button_Text 加入最愛
+Favorite_Off_Button_Text 移除最愛
+Favorite_Button_Tooltip 加入／移除最愛
+
+Quicksave_Button 快速存檔
+Quicksave_Button_Tooltip 手動存檔（請注意，離開遊戲時會自動存檔。）

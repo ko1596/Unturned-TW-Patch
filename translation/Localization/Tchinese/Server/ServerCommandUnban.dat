@@ -1,0 +1,9 @@
+InvalidSteamIDErrorText 無法將 {0} 轉換為 Steam ID。
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法解除封禁玩家。
+
+UnbanCommandText Unban
+UnbanInfoText Unban [SteamID]
+UnbanHelpText 將指定玩家從禁止加入伺服器的封禁清單中移除。
+
+UnbanText 已成功解除封禁 {0}！

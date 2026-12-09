@@ -1,0 +1,4 @@
+Name 初次接觸
+Description 這並不是<color=legendary>聯盟</color>首次踏足俄羅斯。早在組織草創初期，一支主要由俄籍人員組成的特遣隊便佔領了西南方的海上石油鑽井平台作為前哨據點，等待援軍反攻內陸，但後來卻出了狀況。<color=rare>Oswald 中尉</color>需要你查明當時到底發生了什麼事。
+
+Condition_0 清除石油鑽井平台的<color=legendary>屍潮信標</color> {0}/{1}

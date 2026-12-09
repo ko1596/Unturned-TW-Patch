@@ -1,0 +1,9 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+MinNumberErrorText 玩家人數上限不得小於 {0}。
+MaxNumberErrorText 玩家人數上限不得大於 {0}。
+
+MaxPlayersCommandText MaxPlayers
+MaxPlayersInfoText MaxPlayers [數值]
+MaxPlayersHelpText 設定伺服器允許同時連線的最大玩家人數。
+
+MaxPlayersText 已成功將玩家人數上限設為 {0}！

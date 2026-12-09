@@ -1,0 +1,8 @@
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法移除玩家的管理員權限。
+
+UnadminCommandText Unadmin
+UnadminInfoText Unadmin [SteamID | 玩家]
+UnadminHelpText 將指定玩家從允許在聊天中使用管理員指令的清單中移除。
+
+UnadminText 已成功移除 {0} 的管理員權限！

@@ -1,0 +1,4 @@
+Name <color=mythical>電光火花</color>
+Description <color=uncommon>Cliff 少尉</color>所屬小隊的直升機在向南飛越 Jhavesk 上空時，遭到一隻全身冒出電火花的巨大殭屍多次電擊。如果你夠有膽量，在牠釀成更大麻煩前解決掉牠，他一定會萬分感激。
+
+Condition_0 擊敗 {0}/{1} <color=mythical>雷擊頭目</color>

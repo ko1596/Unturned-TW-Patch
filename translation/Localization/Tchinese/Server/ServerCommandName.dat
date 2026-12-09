@@ -1,0 +1,8 @@
+MinLengthErrorText 名稱長度不得少於 {0} 個字元。
+MaxLengthErrorText 名稱長度不得超過 {0} 個字元。
+
+NameCommandText Name
+NameInfoText Name [文字]
+NameHelpText 設定伺服器在伺服器列表中顯示的名稱。
+
+NameText 已成功將伺服器名稱設為 {0}！

@@ -1,0 +1,8 @@
+InvalidParameterErrorText 找不到符合 [延遲秒數]/[說明] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+ShutdownCommandText Shutdown
+ShutdownInfoText Shutdown [延遲秒數]/[說明]
+ShutdownHelpText 正確儲存伺服器狀態、中斷所有用戶端連線並關閉程式。
+
+ShutdownText 已成功設定關機延遲時間！

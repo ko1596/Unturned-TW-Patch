@@ -1,0 +1,12 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[任務] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法給予玩家任務。
+CheatsErrorText 停用作弊模式時無法給予任務。
+
+QuestCommandText Quest
+QuestInfoText Quest [SteamID | 玩家]/[任務]
+QuestHelpText 給予指定玩家一項任務旗標。
+
+QuestText 已成功給予 {0} 任務 {1}！

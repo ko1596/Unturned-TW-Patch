@@ -1,0 +1,8 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+RunningErrorText 伺服器執行中無法變更連接埠。
+
+PortCommandText Port
+PortInfoText Port [數字]
+PortHelpText 指定伺服器的連接埠。伺服器會使用兩個連續的連接埠：第一個用於伺服器清單查詢，第二個用於遊戲內連線流量。請在此設定第一個連接埠，並記得在路由器上同時開啟這兩個連接埠。
+
+PortText 已成功將連接埠設定為 {0}！

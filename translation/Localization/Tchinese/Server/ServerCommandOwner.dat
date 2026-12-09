@@ -1,0 +1,8 @@
+InvalidSteamIDErrorText 無法將 {0} 轉換為 Steam ID。
+RunningErrorText 伺服器運行中無法設定伺服器擁有者。
+
+OwnerCommandText Owner
+OwnerInfoText Owner [SteamID]
+OwnerHelpText 設定伺服器的擁有者。
+
+OwnerText 已成功將伺服器擁有者設為 {0}！

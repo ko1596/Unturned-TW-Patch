@@ -1,0 +1,11 @@
+Width_Label 寬度
+Height_Label 高度
+Nav_Label 導航網格
+Difficulty_GUID_Field_Label 難度 GUID
+Max_Zombies_Field_Label 殭屍數量上限
+Max_Boss_Zombies_Field_Label 頭目殭屍數量上限
+Spawn_Zombies_Toggle_Label 生成殭屍
+Hyper_Agro_Label 無限仇恨範圍
+
+Bake_Navigation 烘焙導航
+Bake_Navigation_Tooltip 產生尋路導航網格

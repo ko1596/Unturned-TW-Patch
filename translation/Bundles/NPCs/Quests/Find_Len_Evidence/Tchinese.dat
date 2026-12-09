@@ -1,0 +1,8 @@
+Name 鐵證懸案
+Description <color=epic>Brian 警長</color>建議你先去艦橋找 Harry 的室友 Darren 問問看。順便搜查一下 Harry 的個人物品或許也有收穫，Natalie 可能目擊了什麼，而 Roman 說不定也無意間聽到了些風聲……總之，他的建議多到數不完。
+
+Condition_0 搜查 <color=rare>Harry 中尉</color> 的寢室 {0}/1
+Condition_1 詢問 <color=uncommon>Darren 少尉</color> {0}/1
+Condition_2 與 Natalie 交談 {0}/1
+Condition_3 與 Roman 副主廚交談 {0}/1
+Condition_4 與 <color=epic>Len 少校</color> 交談 {0}/1

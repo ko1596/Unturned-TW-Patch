@@ -1,0 +1,78 @@
+Title 伺服器瀏覽器篩選清單
+TitleInfo 系統會由上往下依序處理，因此排序越靠上的篩選清單優先度越高。
+
+Tutorial 在 Steam 工作坊訂閱伺服器篩選清單即可在此啟用，或透過網址欄位從網路新增！\n篩選清單可協助您在伺服器瀏覽器中尋找優質且經過驗證的伺服器。
+
+URL_Placeholder https://example.com/curated-list.txt
+URL_Tooltip 指向託管於網際網路上的篩選清單連結。
+AddURLButton_Label 新增篩選清單
+AddURLButton_Tooltip 將指定網址的伺服器篩選清單加入排序清單中。
+
+DefaultBehavior_Label 預設動作
+DefaultBehavior_Show_Label 顯示
+DefaultBehavior_Show_Tooltip 未符合任何規則的伺服器會顯示在伺服器瀏覽器中。（預設）
+DefaultBehavior_Hide_Label 隱藏
+DefaultBehavior_Hide_Tooltip 未符合任何規則的伺服器將從伺服器瀏覽器中隱藏。
+DefaultBehavior_MoveToBottom_Label 移至底部
+DefaultBehavior_MoveToBottom_Tooltip 未符合任何規則的伺服器將移至伺服器瀏覽器列表底部。
+
+DenyMode_Label 封鎖模式
+DenyMode_Hide_Label 隱藏
+DenyMode_Hide_Tooltip 符合拒絕規則的伺服器將從伺服器瀏覽器中隱藏。
+DenyMode_MoveToBottom_Label 移至底部
+DenyMode_MoveToBottom_Tooltip 符合拒絕規則的伺服器將移至伺服器瀏覽器列表底部。
+
+Activate_Label 啟用
+Activate_Tooltip 開啟此伺服器篩選清單。
+Deactivate_Label 停用
+Deactivate_Tooltip 關閉此伺服器篩選清單。
+
+Reload_Label 重新載入
+Reload_Tooltip 重新整理此伺服器篩選清單的內容。
+
+Remove_Tooltip 刪除此伺服器篩選清單。
+MoveUp_Tooltip 向上移動以提高優先度。
+MoveDown_Tooltip 向下移動以降低優先度。
+
+WebItemPending 請求中……
+NoWebRequests 因已啟用 -NoWebRequests 啟動參數，無法發送網路請求。
+
+Rule_Action_Label 標記
+Rule_Action_Allow 允許
+Rule_Action_Deny 拒絕
+
+Rule_Type_Name 名稱
+Rule_Type_IPv4 IPv4
+Rule_Type_ServerID 伺服器 ID
+
+Rule_NotInverted_Format {0} {1} {2}
+Rule_Inverted_Format {0} {1} 非 {2}
+
+Rule_ApplyLabel 套用標籤：{0}
+BlockCount 上次重新整理已封鎖的伺服器數量：{0}
+
+Test_Visible_Label 顯示測試工具
+Test_Visible_Tooltip 用於測試虛擬伺服器篩選結果的工具。
+
+Test_Input_Name_Label 測試名稱
+Test_Input_Name_Tooltip 伺服器在瀏覽器中的顯示名稱。所有伺服器都必須有名稱。
+
+Test_Input_Address_Label 測試位址
+Test_Input_Address_Tooltip 伺服器的 IPv4 位址與連接埠。
+
+Test_Input_ServerID_Label 測試伺服器 ID
+Test_Input_ServerID_Tooltip 伺服器的 Steam ID，又稱為「伺服器代碼」。
+
+Test_NameInvalid 測試名稱為空。
+Test_AddressInvalid 測試位址或連接埠無效。
+Test_ServerIdInvalid 測試伺服器 ID 無效。
+
+Test_NoMatch 無符合項目。
+Test_Match_Count 符合 {0} 條規則
+Test_Match_Allowed 已允許
+Test_Match_Denied 已拒絕
+Test_Match_HasLabels 標籤：{0}
+Test_Match_NoLabels 無標籤
+Test_Match_Rule 「{1}」中的規則「{0}」
+Test_Match_Format {0} - {1} - {2}
+Test_Match_Final 最終比對結果：{0}

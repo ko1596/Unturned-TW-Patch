@@ -1,0 +1,35 @@
+TableNameFieldLabelText 生成表
+AddTableButtonText 新增
+AddTableButtonTooltip 建立生成表
+RemoveTableButtonText 移除
+RemoveTableButtonTooltip 移除生成表
+
+SelectionBoxLabelText 已選項目
+
+MegaToggleLabelText 巨型殭屍
+HealthFieldLabelText 生命值
+DamageFieldLabelText 傷害
+LootIndexFieldLabelText 掉落物索引
+LootIDFieldLabelText 掉落物 ID
+XPFieldLabelText 經驗值
+RegenFieldLabelText 生命再生
+DifficultyGUIDFieldLabelText 難度 GUID
+
+ItemIDFieldLabelText ID
+AddItemButtonText 新增
+AddItemButtonTooltip 新增物品
+RemoveItemButtonText 移除
+RemoveItemButtonTooltip 移除物品
+
+RadiusSliderLabelText 半徑
+
+AddButtonText 新增 [{0}]
+AddButtonTooltip 建立生成點
+
+RemoveButtonText 移除 [{0}]
+RemoveButtonTooltip 移除生成點
+
+Slot_0 上衣
+Slot_1 褲子
+Slot_2 帽子
+Slot_3 裝備

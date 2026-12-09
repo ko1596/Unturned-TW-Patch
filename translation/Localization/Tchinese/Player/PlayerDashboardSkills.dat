@@ -1,0 +1,192 @@
+Speciality_0_Tooltip 進攻
+Speciality_1_Tooltip 防禦
+Speciality_2_Tooltip 支援
+
+Speciality_0_Skill_0 格鬥
+Speciality_0_Skill_0_Tooltip 提升拳擊與近戰攻擊力。
+Speciality_0_Skill_0_Level_1 +7% 拳擊／近戰傷害
+Speciality_0_Skill_0_Level_2 +14% 拳擊／近戰傷害
+Speciality_0_Skill_0_Level_3 +21% 拳擊／近戰傷害
+Speciality_0_Skill_0_Level_4 +29% 拳擊／近戰傷害
+Speciality_0_Skill_0_Level_5 +36% 拳擊／近戰傷害
+Speciality_0_Skill_0_Level_6 +43% 拳擊／近戰傷害
+Speciality_0_Skill_0_Level_7 +50% 拳擊／近戰傷害
+Speciality_0_Skill_1 神射手
+Speciality_0_Skill_1_Tooltip 穩定後座力並提升準確度。
+Speciality_0_Skill_1_Levels_V2 +{0} 後座力控制、+{0} 準確度
+Speciality_0_Skill_2 靈巧
+Speciality_0_Skill_2_Tooltip 加快裝彈與上膛速度。
+Speciality_0_Skill_2_Level_1 +10% 裝彈／上膛速度
+Speciality_0_Skill_2_Level_2 +20% 裝彈／上膛速度
+Speciality_0_Skill_2_Level_3 +30% 裝彈／上膛速度
+Speciality_0_Skill_2_Level_4 +40% 裝彈／上膛速度
+Speciality_0_Skill_2_Level_5 +50% 裝彈／上膛速度
+Speciality_0_Skill_3 耐力
+Speciality_0_Skill_3_Tooltip 加快體力與氧氣恢復速度。
+Speciality_0_Skill_3_Level_1 +10% 恢復速度
+Speciality_0_Skill_3_Level_2 +20% 恢復速度
+Speciality_0_Skill_3_Level_3 +30% 恢復速度
+Speciality_0_Skill_3_Level_4 +40% 恢復速度
+Speciality_0_Skill_3_Level_5 +50% 恢復速度
+Speciality_0_Skill_4 運動
+Speciality_0_Skill_4_Tooltip 減少體力消耗並提升移動速度。
+Speciality_0_Skill_4_Level_1 +5% 移動速度、+50% 體力持久度
+Speciality_0_Skill_4_Level_2 +10% 移動速度、+100% 體力持久度
+Speciality_0_Skill_4_Level_3 +15% 移動速度、+150% 體力持久度
+Speciality_0_Skill_4_Level_4 +20% 移動速度、+200% 體力持久度
+Speciality_0_Skill_4_Level_5 +25% 移動速度、+250% 體力持久度
+Speciality_0_Skill_5 潛水
+Speciality_0_Skill_5_Tooltip 減少氧氣消耗、游得更快並降低瞄準鏡晃動。
+Speciality_0_Skill_5_Level_1 +5% 游泳速度、+50% 氧氣持久度、+10% 瞄準鏡穩定度
+Speciality_0_Skill_5_Level_2 +10% 游泳速度、+100% 氧氣持久度、+20% 瞄準鏡穩定度
+Speciality_0_Skill_5_Level_3 +15% 游泳速度、+150% 氧氣持久度、+30% 瞄準鏡穩定度
+Speciality_0_Skill_5_Level_4 +20% 游泳速度、+200% 氧氣持久度、+40% 瞄準鏡穩定度
+Speciality_0_Skill_5_Level_5 +25% 游泳速度、+250% 氧氣持久度、+50% 瞄準鏡穩定度
+Speciality_0_Skill_6 跑酷
+Speciality_0_Skill_6_Tooltip 跳得更高並減少跳躍體力消耗。
+Speciality_0_Skill_6_Level_1 +5% 跳躍高度、+10% 跳躍體力持久度
+Speciality_0_Skill_6_Level_2 +10% 跳躍高度、+20% 跳躍體力持久度
+Speciality_0_Skill_6_Level_3 +15% 跳躍高度、+30% 跳躍體力持久度
+Speciality_0_Skill_6_Level_4 +20% 跳躍高度、+40% 跳躍體力持久度
+Speciality_0_Skill_6_Level_5 +25% 跳躍高度、+50% 跳躍體力持久度
+
+Speciality_1_Skill_0 潛行
+Speciality_1_Skill_0_Tooltip 蹲下或匍匐時移動更安靜，較不易驚動殭屍。
+Speciality_1_Skill_0_Level_1 +11% 隱蔽度
+Speciality_1_Skill_0_Level_2 +21% 隱蔽度
+Speciality_1_Skill_0_Level_3 +32% 隱蔽度
+Speciality_1_Skill_0_Level_4 +43% 隱蔽度
+Speciality_1_Skill_0_Level_5 +54% 隱蔽度
+Speciality_1_Skill_0_Level_6 +64% 隱蔽度
+Speciality_1_Skill_0_Level_7 +75% 隱蔽度
+Speciality_1_Skill_1 活力
+Speciality_1_Skill_1_Tooltip 飽食度與水分充足時加快生命值恢復速度。
+Speciality_1_Skill_1_Level_1 +10% 恢復速度
+Speciality_1_Skill_1_Level_2 +20% 恢復速度
+Speciality_1_Skill_1_Level_3 +30% 恢復速度
+Speciality_1_Skill_1_Level_4 +40% 恢復速度
+Speciality_1_Skill_1_Level_5 +50% 恢復速度
+Speciality_1_Skill_2 免疫力
+Speciality_1_Skill_2_Tooltip 增強對細菌、殭屍感染與致幻物的抵抗力。
+Speciality_1_Skill_2_Level_1 +10% 病毒抗性
+Speciality_1_Skill_2_Level_2 +20% 病毒抗性
+Speciality_1_Skill_2_Level_3 +30% 病毒抗性
+Speciality_1_Skill_2_Level_4 +40% 病毒抗性
+Speciality_1_Skill_2_Level_5 +50% 病毒抗性
+Speciality_1_Skill_3 堅韌
+Speciality_1_Skill_3_Tooltip 減輕受擊晃動與疼痛效果。
+Speciality_1_Skill_3_Level_1 +15% 抗晃動／抗失血灰屏效果
+Speciality_1_Skill_3_Level_2 +30% 抗晃動／抗失血灰屏效果
+Speciality_1_Skill_3_Level_3 +45% 抗晃動／抗失血灰屏效果
+Speciality_1_Skill_3_Level_4 +60% 抗晃動／抗失血灰屏效果
+Speciality_1_Skill_3_Level_5 +75% 抗晃動／抗失血灰屏效果
+Speciality_1_Skill_4 強壯
+Speciality_1_Skill_4_Tooltip 加快止血與骨折癒合速度，並減少墜落傷害。
+Speciality_1_Skill_4_Level_1 +10% 止血／骨折癒合速度、+15% 墜落傷害減免
+Speciality_1_Skill_4_Level_2 +20% 止血／骨折癒合速度、+30% 墜落傷害減免
+Speciality_1_Skill_4_Level_3 +30% 止血／骨折癒合速度、+45% 墜落傷害減免
+Speciality_1_Skill_4_Level_4 +40% 止血／骨折癒合速度、+60% 墜落傷害減免
+Speciality_1_Skill_4_Level_5 +50% 止血／骨折癒合速度、+75% 墜落傷害減免
+Speciality_1_Skill_5 熱血
+Speciality_1_Skill_5_Tooltip 抵禦嚴寒，減少保暖消耗的熱量。
+Speciality_1_Skill_5_Level_1 +20% 抗寒持久度
+Speciality_1_Skill_5_Level_2 +40% 抗寒持久度
+Speciality_1_Skill_5_Level_3 +60% 抗寒持久度
+Speciality_1_Skill_5_Level_4 +80% 抗寒持久度
+Speciality_1_Skill_5_Level_5 +100% 抗寒持久度
+Speciality_1_Skill_6 生存
+Speciality_1_Skill_6_Tooltip 減少飽食度與水分消耗。
+Speciality_1_Skill_6_Level_1 +5% 飽食／水分持久度
+Speciality_1_Skill_6_Level_2 +10% 飽食／水分持久度
+Speciality_1_Skill_6_Level_3 +15% 飽食／水分持久度
+Speciality_1_Skill_6_Level_4 +20% 飽食／水分持久度
+Speciality_1_Skill_6_Level_5 +25% 飽食／水分持久度
+
+Speciality_2_Skill_0 治療
+Speciality_2_Skill_0_Tooltip 更有效地使用醫療物品。
+Speciality_2_Skill_0_Level_1 +7% 治療效果
+Speciality_2_Skill_0_Level_2 +14% 治療效果
+Speciality_2_Skill_0_Level_3 +21% 治療效果
+Speciality_2_Skill_0_Level_4 +29% 治療效果
+Speciality_2_Skill_0_Level_5 +36% 治療效果
+Speciality_2_Skill_0_Level_6 +43% 治療效果
+Speciality_2_Skill_0_Level_7 +50% 治療效果
+Speciality_2_Skill_1 合成
+Speciality_2_Skill_1_Tooltip 解鎖更進階的合成藍圖。
+Speciality_2_Skill_1_Level_1 土製物品
+Speciality_2_Skill_1_Level_2 土製物品、基礎建築
+Speciality_2_Skill_1_Level_3 土製物品、基礎建築、進階路障
+Speciality_2_Skill_2 野外採集
+Speciality_2_Skill_2_Tooltip 更快砍伐樹木並獲得更多採集資源。
+Speciality_2_Skill_2_Level_1 +10% 資源採集傷害、+10% 資源掉落量
+Speciality_2_Skill_2_Level_2 +20% 資源採集傷害、+20% 資源掉落量
+Speciality_2_Skill_2_Level_3 +30% 資源採集傷害、+30% 資源掉落量
+Speciality_2_Skill_2_Level_4 +40% 資源採集傷害、+40% 資源掉落量
+Speciality_2_Skill_2_Level_5 +50% 資源採集傷害、+50% 資源掉落量
+Speciality_2_Skill_3 烹飪
+Speciality_2_Skill_3_Tooltip 製作高品質的食物。
+Speciality_2_Skill_3_Level_1 食材
+Speciality_2_Skill_3_Level_2 食材、點心
+Speciality_2_Skill_3_Level_3 食材、點心、正餐
+Speciality_2_Skill_4 釣魚
+Speciality_2_Skill_4_Tooltip 更有效率地釣魚。
+Speciality_2_Skill_4_Level_1 +20% 反應時間
+Speciality_2_Skill_4_Level_2 +40% 反應時間
+Speciality_2_Skill_4_Level_3 +60% 反應時間
+Speciality_2_Skill_4_Level_4 +80% 反應時間
+Speciality_2_Skill_4_Level_5 +100% 反應時間
+Speciality_2_Skill_5 農耕
+Speciality_2_Skill_5_Tooltip 更有效率地採收農作物與植物。
+Speciality_2_Skill_5_Level_1 14% 收成機率、+3% 採收速度
+Speciality_2_Skill_5_Level_2 29% 收成機率、+7% 採收速度
+Speciality_2_Skill_5_Level_3 43% 收成機率、+10% 採收速度
+Speciality_2_Skill_5_Level_4 57% 收成機率、+14% 採收速度
+Speciality_2_Skill_5_Level_5 71% 收成機率、+18% 採收速度
+Speciality_2_Skill_5_Level_6 86% 收成機率、+21% 採收速度
+Speciality_2_Skill_5_Level_7 100% 收成機率、+25% 採收速度
+Speciality_2_Skill_6 機械師
+Speciality_2_Skill_6_Tooltip 更有效率地修理基地與載具。
+Speciality_2_Skill_6_Level_1 +20% 修理速度
+Speciality_2_Skill_6_Level_2 +40% 修理速度
+Speciality_2_Skill_6_Level_3 +60% 修理速度
+Speciality_2_Skill_6_Level_4 +80% 修理速度
+Speciality_2_Skill_6_Level_5 +100% 修理速度
+Speciality_2_Skill_7 工程師
+Speciality_2_Skill_7_Tooltip 學會維護與修理更進階的物品。
+Speciality_2_Skill_7_Level_1 土製物品
+Speciality_2_Skill_7_Level_2 土製物品、基礎物品
+Speciality_2_Skill_7_Level_3 土製物品、基礎物品、進階物品
+
+Boost_0 隨機加成
+Boost_0_Tooltip 隨機抽取一項加成。
+Boost_1 鋼鐵之軀
+Boost_1_Tooltip 減少來自殭屍的傷害。
+Boost_1_Bonus +25% 殭屍傷害減免
+Boost_2 血花四濺
+Boost_2_Tooltip 大幅增加血液飛濺特效。
+Boost_2_Bonus +700% 血液飛濺
+Boost_3 一飛沖天
+Boost_3_Tooltip 屍體與千斤頂獲得額外飛出速度。
+Boost_3_Bonus +700% 屍體／千斤頂彈飛速度
+Boost_4 奧運選手
+Boost_4_Tooltip 能將投擲物丟得更遠。
+Boost_4_Bonus +100% 投擲速度
+
+Skill {0} [{1}]
+Bonus_Current 目前等級：{0}
+Bonus_Next 下一等級：{0}
+Cost 升級花費：{0}
+Full 已達最高等級
+Experience 經驗值：{0}
+
+Level_0 -
+Level_1 I
+Level_2 II
+Level_3 III
+Level_4 IV
+Level_5 V
+Level_6 VI
+Level_7 VII
+Level_8 VIII
+Level_9 IX
+Level_10 X

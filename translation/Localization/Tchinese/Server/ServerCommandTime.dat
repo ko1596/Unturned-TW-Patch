@@ -1,0 +1,10 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+NotRunningErrorText 伺服器未執行時無法設定時間。
+HordeErrorText 無法在屍潮地圖中設定時間。
+ArenaErrorText 無法在競技場地圖中設定時間。
+
+TimeCommandText Time
+TimeInfoText Time [數字]
+TimeHelpText 指定目前日夜循環的時間（單位：秒）。
+
+TimeText 已成功將時間設定為 {0}！

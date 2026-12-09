@@ -1,0 +1,14 @@
+SelectedType_Label 已選類型
+ActiveVisibility_Label 顯示模式
+
+Visibility_Hidden 隱藏
+Visibility_Wireframe 線框
+Visibility_Solid 實體
+
+# todo move into per-volume-manager classes
+WantsUnderwaterEffects 啟用水下特效
+WantsWaterSurface 顯示水面
+RefreshCullingVolumes 重新整理物件
+RefreshCullingVolumes_Tooltip 更新位於剔除區域內的物件清單。
+PreviewCulling 預覽剔除效果
+WantsNoLightingPreview 預覽無光照區域

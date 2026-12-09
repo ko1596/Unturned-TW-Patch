@@ -1,0 +1,95 @@
+Password_Field_Label 密碼
+Password_Field_Replace #
+
+Join_Button 加入
+Join_Button_Tooltip 連線
+Refresh_Button 重新整理
+Refresh_Button_Tooltip 重新整理伺服器資訊
+Cancel_Button 取消
+Cancel_Button_Tooltip 返回
+
+Favorite_On_Button 加入我的最愛
+Favorite_Off_Button 移除我的最愛
+Favorite_Button_Tooltip 加入／移除我的最愛
+Bookmark_On_Button 新增書籤
+Bookmark_Off_Button 移除書籤
+Bookmark_Button_Tooltip 切換書籤狀態，以便從書籤選單快速加入。
+
+CopyServerCode_Label 複製伺服器代碼
+CopyServerCode_Tooltip 你的好友可以使用這組專屬代碼直接連線到此伺服器。
+
+Players 玩家人數：{0}/{1}
+Details 詳細資料
+Map 地圖：{0}
+
+Workshop 工作坊：{0}
+Combat 戰鬥：{0}
+Perspective 視角：{0}
+Security 安全防護：{0}
+Mode 遊戲難度：{0}
+Cheats 作弊：{0}
+GameMode 遊戲模式：{0}
+QueryPing Ping：{0}ms
+
+Monetization_None 營利模式：無
+Monetization_NonGameplay 營利模式：不影響遊戲性
+Monetization_Monetized 營利模式：影響遊戲性
+HostBan_MonetizationWarning 警告：此伺服器違反遊戲的營利規範。點擊此處了解更多資訊。
+HostBan_WorkshopWarning 警告：此伺服器所使用的工作坊項目已遭停權。
+HostBan_QueryPingWarning 警告：此伺服器使用「Anycast」代理進行 DDoS 防護，因此遊戲內的實際延遲可能會高於顯示數值。
+HostBan_IncorrectMonetizationTagWarning 警告：此伺服器的營利標籤設定有誤。「None」適用於無營利或僅接受贊助的伺服器，「NonGameplay」則適用於販售不提供遊戲優勢之商品的伺服器。
+HostBan_HostingProvider 此警告可能是針對主機託管商，而非你個人的伺服器。例如，若該託管商長期縱容其他伺服器透過多次更換連接埠來規避封鎖。
+HostBan_Apology 來自遊戲開發者的訊息：很抱歉誤將你的伺服器標記！對於造成的不便我們深感歉意，並將盡力避免未來再次發生類似情況。
+NotLoggedInMessage 由於此伺服器未使用遊戲伺服器登入權杖（GSLT）登入，因此無法透過網際網路加入。點擊此處了解更多資訊。
+
+Yes 開啟
+No 關閉
+
+PvP 玩家對戰（PvP）
+PvE 玩家對環境（PvE）
+
+First 第一人稱
+Third 第三人稱
+Both 第一與第三人稱
+Vehicle 載具第三人稱
+
+VAC_Secure VAC 開啟
+VAC_Insecure VAC 關閉
+
+BattlEye_Secure 需要 BattlEye
+BattlEye_Insecure BattlEye 關閉
+
+Subscribe +
+Subscribe_Tooltip 訂閱 {0}
+Unsubscribe -
+Unsubscribe_Tooltip 取消訂閱 {0}
+
+Easy 簡單
+Normal 普通
+Hard 困難
+
+Server 伺服器：
+UGC 工作坊：
+Config 遊戲設定：
+Rule {0}: {1}
+Plugins_Rocket Rocket 插件：
+Plugins_OpenMod OpenMod 插件：
+Plugins_Unknown 插件：
+
+ServerNewerVersion_Label 伺服器執行較新版本：{0}
+ServerNewerVersion_Tooltip 無法加入，因為此伺服器執行較新版本的遊戲。請重新啟動遊戲用戶端以更新。
+ServerOlderVersion_Label 伺服器執行較舊版本：{0}
+ServerOlderVersion_Tooltip 無法加入，因為此伺服器執行較舊版本的遊戲。伺服器管理員需要進行更新。
+ServerBlacklisted_Label 此伺服器已遭封鎖。
+ServerBlacklisted_Tooltip 無法加入，因為此伺服器已遭封鎖。
+NotLoggedInBlock_Label 此伺服器尚未登入。
+NotLoggedInBlock_Tooltip 由於未設定 GSLT，無法透過網際網路加入。
+
+ServerNotModded_Label 伺服器執行原版 Unturned。
+ServerNotModded_Tooltip 無法加入，因為你目前執行的是自訂版本的遊戲。
+ServerIsModded_Label 伺服器正在執行「{0}」。
+ServerIsModded_Tooltip 無法加入，因為此伺服器執行的是自訂版本的遊戲。
+SeverDifferentMod_Label 模組不同：「{0}」
+ServerDifferentMod_Tooltip 無法加入，因為你與伺服器執行的自訂遊戲版本不同。
+ServerDifferentModVersion_Label 伺服器執行不同版本的模組：{0}
+ServerDifferentModVersion_Tooltip 無法加入，因為此伺服器執行的模組版本與你所安裝的不同。

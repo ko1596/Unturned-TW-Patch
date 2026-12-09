@@ -1,0 +1,16 @@
+Intent_Delete 你確定要刪除「{0}」嗎？
+Intent_Salvage 你確定要拆解「{0}」嗎？
+Intent_Tag_Tool 你確定要將「{0}」套用到「{1}」上嗎？
+Warning 此操作無法復原！
+Warning_UndoableWithTool 如果你改變心意，可以使用移除工具將其卸除。
+Confirm 請輸入「{0}」以確認：
+Delete DELETE
+Salvage SALVAGE
+Quantity 指定數量（共 {0} 個，選填）：
+
+Yes 是
+Yes_Delete_Tooltip 永久刪除
+Yes_Salvage_Tooltip 永久摧毀
+Yes_Tag_Tool_Tooltip 永久套用
+No 否
+No_Tooltip 保留物品

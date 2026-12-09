@@ -1,0 +1,12 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[經驗值] 格式的參數。
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未運行時無法給予玩家經驗值。
+CheatsErrorText 未啟用作弊模式，無法給予經驗值。
+
+ExperienceCommandText Experience
+ExperienceInfoText Experience [SteamID | 玩家]/[經驗值]
+ExperienceHelpText 給予指定玩家一定數量的經驗值。
+
+ExperienceText 已成功給予 {0} +{1} 經驗值！

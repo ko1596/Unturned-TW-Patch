@@ -1,0 +1,8 @@
+NoPlayersErrorText 找不到任何玩家。
+
+PlayersCommandText Players
+PlayersInfoText Players
+PlayersHelpText 顯示目前在伺服器上的玩家清單。
+
+PlayersText 玩家清單：
+PlayerIDText 玩家 ID：{0} 名稱：{1} 角色：{2} 延遲：{3}

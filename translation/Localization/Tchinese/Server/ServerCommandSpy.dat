@@ -1,0 +1,10 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家] 格式的參數。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未執行時無法擷取玩家畫面。
+
+SpyCommandText Spy
+SpyInfoText Spy [SteamID | 玩家]
+SpyHelpText 向目標玩家請求一張遊戲畫面截圖，並以 Spy.jpg 儲存於指令執行者的電腦中。
+
+SpyText 已成功開始擷取 {0} 的畫面。

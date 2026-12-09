@@ -1,0 +1,9 @@
+NoAdminsErrorText 找不到任何管理員。
+
+AdminsCommandText Admins
+AdminsInfoText Admins
+AdminsHelpText 顯示目前的管理員名單。
+
+AdminsText 管理員名單：
+AdminNameText 玩家 ID：{0}
+AdminJudgeText 指派者 ID：{0}

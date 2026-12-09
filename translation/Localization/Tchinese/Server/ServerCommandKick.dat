@@ -1,0 +1,11 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家]/[原因] 格式的參數。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未運行時無法踢出玩家。
+
+KickCommandText Kick
+KickInfoText Kick [SteamID | 玩家]/[原因]
+KickHelpText 將指定玩家自伺服器踢出。
+
+KickText 已成功踢出 {0}！
+KickTextReason 未指定

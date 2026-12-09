@@ -1,0 +1,9 @@
+InvalidParameterErrorText 找不到符合 [技能組ID]/[物品ID]/[物品ID]/... 格式的參數。
+InvalidSkillsetIDErrorText 無法將 {0} 轉換為技能組 ID。
+InvalidItemIDErrorText 無法將 {0} 轉換為物品 ID。
+
+LoadoutCommandText Loadout
+LoadoutInfoText Loadout [技能組ID]/[物品ID]/[物品ID]/...
+LoadoutHelpText 讓玩家在重生時自動獲得指定物品。若技能組 ID 設為 255，則所有玩家皆會獲得。
+
+LoadoutText 已成功設定初始裝備配置 {0}！

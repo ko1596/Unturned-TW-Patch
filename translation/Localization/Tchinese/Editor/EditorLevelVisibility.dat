@@ -1,0 +1,14 @@
+Roads_Label 道路 [F1]
+Navigation_Label 導航 [F2]
+Nodes_Label 節點 [F3]
+Items_Label 物品 [F4]
+Players_Label 玩家 [F5]
+Zombies_Label 殭屍 [F6]
+Vehicles_Label 載具 [F7]
+Border_Label 邊界 [F8]
+Animals_Label 動物 [F9]
+Decals_Label 貼花
+
+Point ({0}, {1})
+Objects {0} - {1}%
+Triangles {0}

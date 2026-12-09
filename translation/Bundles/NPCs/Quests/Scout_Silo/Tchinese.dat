@@ -1,0 +1,4 @@
+Name 大規模毀滅性武器
+Description 極北方有一座秘密的地下核子飛彈發射井，據說裡頭的飛彈已經引爆，但除了強烈輻射之外，現場卻完全看不到爆炸破壞的跡象。<color=rare>Oswald 中尉</color>需要你前去確認彈頭是否已完全失效，確定它無法再次被動用。
+
+Condition_0 清除飛彈發射井的<color=legendary>屍潮信標</color> {0}/{1}

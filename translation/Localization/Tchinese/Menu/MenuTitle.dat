@@ -1,0 +1,20 @@
+Author_Label 作者：{1}    //    版本 {0}
+
+Stat_Kills_Zombies_Normal 您已擊殺 {0} 隻普通殭屍！全球玩家共擊殺了 {1} 隻！
+Stat_Kills_Players 您已擊殺 {0} 位玩家！全球玩家共擊殺了 {1} 位！
+Stat_Deaths_Players 您已死亡 {0} 次！全球玩家共死亡了 {1} 次！
+Stat_Found_Items 您已找到 {0} 件物品！全球玩家共找到了 {1} 件！
+Stat_Found_Resources 您已採集 {0} 份資源！全球玩家共採集了 {1} 份！
+Stat_Found_Experience 您已獲得 {0} 點經驗值！全球玩家共獲得了 {1} 點！
+Stat_Kills_Zombies_Mega 您已擊殺 {0} 隻巨型殭屍！全球玩家共擊殺了 {1} 隻！
+Stat_Kills_Animals 您已獵殺 {0} 隻動物！全球玩家共獵殺了 {1} 隻！
+Stat_Found_Crafts 您已合成 {0} 件物品！全球玩家共合成了 {1} 件！
+Stat_Found_Fishes 您已釣到 {0} 條魚！全球玩家共釣到了 {1} 條！
+Stat_Found_Plants 您已種植 {0} 株植物！全球玩家共種植了 {1} 株！
+Stat_Accuracy 您已射擊 {0} 發，命中率為 {1}%！全球玩家共射擊了 {2} 發，平均命中率為 {3}%！
+Stat_Headshots 您已爆頭 {0} 次！全球玩家共爆頭了 {1} 次！
+Stat_Travel_Foot 您已徒步行走 {0}！全球玩家共行走了 {1}！
+Stat_Travel_Vehicle 您已駕駛載具行駛 {0}！全球玩家共行駛了 {1}！
+Stat_Arena_Wins 您已贏得 {0} 場競技場比賽！全球玩家共贏得了 {1} 場！
+Stat_Found_Buildables 您已建造 {0} 個物件！全球玩家共建造了 {1} 個！
+Stat_Found_Throwables 您已投擲 {0} 個投擲物！全球玩家共投擲了 {1} 個！

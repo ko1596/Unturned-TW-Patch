@@ -1,0 +1,8 @@
+InvalidParameterErrorText 找不到符合 [聊天]/[加入與離開]/[死亡]/[反作弊] 格式的參數。
+InvalidBooleanErrorText 無法將 {0} 轉換為布林值。
+
+LogCommandText Log
+LogInfoText Log [聊天 Y/N]/[加入與離開 Y/N]/[死亡 Y/N]/[反作弊 Y/N]
+LogHelpText 設定主控台日誌的記錄選項。
+
+LogText 已成功設定日誌選項！

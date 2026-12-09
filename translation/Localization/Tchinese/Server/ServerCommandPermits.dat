@@ -1,0 +1,9 @@
+NoPermitsErrorText 找不到任何白名單玩家。
+
+PermitsCommandText Permits
+PermitsInfoText Permits
+PermitsHelpText 顯示目前允許加入伺服器的白名單玩家清單。
+
+PermitsText 白名單清單：
+PermitNameText 玩家 ID：{0} 標籤：{1}
+PermitJudgeText 授權者 ID：{0}

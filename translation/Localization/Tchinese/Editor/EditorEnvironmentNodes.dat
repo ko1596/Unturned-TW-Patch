@@ -1,0 +1,30 @@
+Name_Label 地點名稱
+Radius_Label 半徑
+Width_Label 寬度
+Height_Label 高度
+Length_Label 長度
+Item_ID_Label ID
+Cost_Label 花費
+Spawn_ID_Label 生成 ID
+Effect_ID_Label 特效 ID
+No_Water_Label 無水體
+No_Lighting_Label 無光照
+No_Weapons_Label 禁止武器
+No_Buildables_Label 禁止建造
+
+Shape_Tooltip 形狀
+Sphere 球體
+Box 立方體
+
+DeadzoneType_DefaultRadiation 預設
+DeadzoneType_FullSuitRadiation 全套防護服
+DeadzoneType_Tooltip 輻射禁區類型
+
+Type_Tooltip 類型
+Location 地點
+Safezone 安全區
+Purchase 購買點
+Arena 競技場
+Deadzone 輻射禁區
+Airdrop 空投點
+Effect 特效

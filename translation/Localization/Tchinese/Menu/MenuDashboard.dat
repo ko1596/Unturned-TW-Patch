@@ -1,0 +1,223 @@
+PlayButtonText 開始遊戲
+PlayButtonTooltip 開始遊戲
+SurvivorsButtonText 角色設定
+SurvivorsButtonTooltip 角色設定
+ConfigurationButtonText 遊戲設定
+ConfigurationButtonTooltip 遊戲設定
+WorkshopButtonText 工作坊
+WorkshopButtonTooltip 工作坊
+ExitButtonText 離開遊戲
+ExitButtonTooltip 離開遊戲
+BackButtonText 返回
+BackButtonTooltip 返回
+NewsTooltip 點擊此處查看完整公告或留言評論。
+
+Curated_Workshop_Title 官方精選：{0}
+Highlighted_Workshop_Title 焦點推薦：{0}
+Featured_Workshop_Title 熱門：{0}
+Featured_Workshop_Dismiss 忽略
+ReadMore_Link_On [展開]
+ReadMore_Link_Off [收合]
+Featured_Workshop_Link 前往工作坊查看
+Featured_Workshop_Sub 訂閱
+Featured_Workshop_Unsub 取消訂閱
+Subscribe_Tooltip 訂閱 {0}
+Unsubscribe_Tooltip 取消訂閱 {0}
+Featured_Workshop_Stockpile_Link 在商店中查看 {0}
+News_Author {0} - {1}
+News_Comments_Link 查看留言
+
+Banned 您已被此伺服器停權，剩餘時間：{0}，原因：{1}
+Kicked 您已被踢出此伺服器，原因：{0}
+Whitelisted 您不在此伺服器的白名單內。
+Password 密碼錯誤。
+Full 此伺服器的玩家人數與排隊佇列皆已滿。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12230991951124
+Hash_Level 此伺服器使用的是經過修改的地圖版本。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12233096287124
+Hash_Assembly 此伺服器使用的是經過修改的程式碼。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/20343153432468
+Hash_Resources 內建資源檔案不符，驗證遊戲檔案完整性應可修復此問題。
+
+SkinColorWithinThresholdOfTerrainColor 您的角色膚色與地圖的地形顏色過於相近，請更改膚色或切換其他角色。
+
+Steam_ID_Mismatch 您的 Steam 帳號與連線至此伺服器時使用的帳號不符。
+Connect_Rate_Limiting 很抱歉，您的連線發送了過多加入請求，請幾分鐘後再試。
+Bad_Packet_Rate_Limiting 很抱歉，您的連線發生異常，請幾分鐘後再試。
+Too_Many_Clients_With_Same_IP_Address 很抱歉，來自您 IP 位址的玩家數量已達上限，請幾分鐘後再試。
+
+Version 此伺服器運行的遊戲版本為 {0}，而您目前的版本為 {1}。
+Pro_Server 您需要擁有黃金版才能加入此伺服器。
+Pro_Character 請選擇一個有效的角色。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12112937823764
+Pro_Desync 您的用戶端與伺服器對您是否擁有黃金版的判定不一致。
+
+Pro_Appearance 請選擇有效的臉部、髮型、鬍鬚、膚色與髮色。
+Auth_Verification 您的身分驗證票證驗證失敗。
+Auth_No_Steam 您尚未連線至 Steam。
+Auth_License_Expired 您的身分驗證票證已過期。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12237672383892
+Auth_VAC_Ban 您已被 VAC 停權，無法加入受 VAC 保護的伺服器。
+
+Auth_Elsewhere 您已在其他伺服器中遊玩。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12233657269140
+Auth_Timed_Out Steam 反作弊伺服器無回應。
+
+Auth_Used 您的身分驗證票證已被使用。
+Auth_No_User 您尚未登入帳號。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12233962470548
+Auth_Pub_Ban 您已被禁止遊玩多人遊戲。
+
+Auth_Network_Identity_Failure 身分驗證失敗，因為伺服器的 Steam ID 已變更。伺服器可能已重新啟動，或遊戲伺服器登入權杖已更改。重新整理伺服器列表應可解決此問題。
+
+Auth_Econ_Serialize 您的經濟票證序列化失敗。
+Auth_Econ_Deserialize 您的經濟票證反序列化失敗。
+Auth_Econ_Verify 您的經濟票證驗證失敗。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12238777357716
+Auth_Empty Steam 身分驗證伺服器無回應。
+
+Already_Connected 您已連線至此伺服器。
+Already_Pending 您已在此伺服器的排隊佇列中。
+Late_Pending 您已失去排隊順位。
+Not_Pending 您並未在此伺服器中遊玩。
+Name_Player_Short 您的 Steam 使用者名稱過短。
+Name_Player_Long 您的 Steam 使用者名稱過長。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/13452208765716
+Name_Player_Invalid 您的 Steam 使用者名稱包含無效字元。
+
+Name_Player_Number 您的 Steam 使用者名稱不能僅由數字組成。
+Name_Character_Short 您的角色名稱過短。
+Name_Character_Long 您的角色名稱過長。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/13452208765716
+Name_Character_Invalid 您的角色名稱包含無效字元。
+
+Name_Character_Number 您的角色名稱不能僅由數字組成。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12236562526228
+Timed_Out 與伺服器的連線已中斷。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12236323445396
+Timed_Out_Login 伺服器在您離開排隊佇列後沒有回應，可能是伺服器或外掛程式錯誤，或是網路問題所致。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12230327880980
+Map 您尚未安裝此伺服器正在使用的地圖。
+
+Shutdown 此伺服器已關閉。
+Shutdown_Reason 此伺服器已關閉，原因：{0}
+PingV2 連線遭拒：您的延遲（{0}ms）超過此伺服器的上限（{1}ms）。
+Plugin 此伺服器執行的外掛程式已過濾並拒絕您的帳號加入。
+Plugin_Reason 外掛程式：{0}
+Barricade 您的檔案缺少此伺服器使用的自訂路障資源（{0}）。
+Structure 您的檔案缺少此伺服器使用的自訂建築結構資源（{0}）。
+Vehicle 您的檔案缺少此伺服器使用的自訂載具資源（{0}）。
+Client_Module_Desync 此伺服器缺少您所使用的自訂模組。
+Server_Module_Desync 您的檔案缺少此伺服器所使用的自訂模組。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12113364891796
+BattlEye_Broken BattlEye：服務未安裝或無法正常執行，請從啟動器重新啟動遊戲。若您曾解除安裝 BattlEye 或跳過安裝步驟，可執行 Unturned/BattlEye 資料夾中的 Install_BattlEye.bat 腳本重新安裝。
+# https://support.smartlydressedgames.com/hc/en-us/articles/12113364891796
+BattlEye_Update BattlEye：服務需要更新，請從啟動器重新啟動遊戲。
+# https://support.smartlydressedgames.com/hc/en-us/articles/12113364891796
+BattlEye_Unknown BattlEye：未知請求，請從啟動器重新啟動遊戲。
+
+Level_Version 此伺服器安裝的 {1} 版本為 {0}，而您的版本為 {2}。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12235019853844
+Econ_Hash 此伺服器使用的物品庫版本與您不同。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12235744541588
+Master_Bundle_Hash 資源套件錯誤：{0}
+
+Failure_Unknown 未知錯誤：{0}，原因：{1}
+Reject_Unknown 因未知原因遭拒：{0}
+Workshop_Download_Restriction 此伺服器未獲得 {0} 個工作坊項目作者的授權，無法使用其內容。
+Workshop_Advertisement_Mismatch 伺服器列表資訊未標示任何工作坊項目，卻要求下載工作坊內容。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12234373472660
+Late_Pending_Steam_Auth 遊戲伺服器未收到 Steam 身分驗證伺服器的回應。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12234695640596
+Late_Pending_Steam_Econ 遊戲伺服器未收到 Steam 經濟伺服器的回應。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12233488033172
+Late_Pending_Steam_Groups 遊戲伺服器未收到 Steam 群組伺服器的回應。
+
+Name_Private_Long 您的僅限好友私人暱稱過長。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/13452208765716
+Name_Private_Invalid 您的僅限好友私人暱稱包含無效字元。
+
+Name_Private_Number 您的僅限好友私人暱稱不能僅由數字組成。
+
+Server_Map_Advertisement_Mismatch 伺服器於列表顯示的地圖與實際要求載入的地圖不符。
+Server_VAC_Advertisement_Mismatch 伺服器於列表顯示的 VAC 保護狀態與目前實際狀態不符。
+Server_BattlEye_Advertisement_Mismatch 伺服器於列表顯示的 BattlEye 保護狀態與目前實際狀態不符。
+Server_MaxPlayers_Advertisement_Mismatch 伺服器於列表顯示的玩家人數上限與目前實際設定不符。
+Server_CameraMode_Advertisement_Mismatch 伺服器於列表顯示的視角模式與目前實際設定不符。
+Server_PvP_Advertisement_Mismatch 伺服器於列表顯示的 PvP 或 PvE 戰鬥模式與目前實際設定不符。
+
+HWID_Modified 偵測到硬體識別碼（HWID）偽造程式。
+
+SteamNetworkingSockets_Unavailable_CannotTry 無法初始化 Steam 網路身分驗證。
+SteamNetworkingSockets_Unavailable_Failed Steam 網路身分驗證初始化失敗。
+SteamNetworkingSockets_Unavailable_Previously 暫時無法初始化 Steam 網路身分驗證。
+SteamNetworkingSockets_EndReason_App_1001 所有玩家名額、排隊名額與待處理連線名額皆已滿。
+SteamNetworkingSockets_EndReason_App_1002 伺服器正在關閉中。
+SteamNetworkingSockets_EndReason_App_Unknown 遊戲因未知原因中斷連線：{0}
+SteamNetworkingSockets_EndReason_AppException_Generic 遊戲以異常方式中斷了連線。
+SteamNetworkingSockets_EndReason_AppException_Unknown 遊戲因異常的未知原因中斷連線：{0}
+SteamNetworkingSockets_EndReason_Local_OfflineMode 離線模式下無法進行連線。
+SteamNetworkingSockets_EndReason_Local_RelayConnectivity 無法連線至 Steam 中繼網路。
+SteamNetworkingSockets_EndReason_Local_NetworkConfig 無法取得 Steam 網路設定。
+SteamNetworkingSockets_EndReason_Local_Rights 因權限不足遭 Steam 拒絕連線。
+SteamNetworkingSockets_EndReason_Local_Unknown 未知的本機連線錯誤：{0}
+SteamNetworkingSockets_EndReason_Remote_Timeout 與主機失去連線。
+SteamNetworkingSockets_EndReason_Remote_BadCrypt 無法與主機建立加密連線。
+SteamNetworkingSockets_EndReason_Remote_BadCert 無法信任主機的加密憑證。
+SteamNetworkingSockets_EndReason_Remote_BadProtocolVersion 主機使用的 Steam 網路通訊協定版本不同。
+SteamNetworkingSockets_EndReason_Remote_Unknown 未知的遠端連線錯誤：{0}
+SteamNetworkingSockets_EndReason_Misc_InternalError Steam 網路內部錯誤。
+
+# https://support.smartlydressedgames.com/hc/en-us/articles/12174787513236
+SteamNetworkingSockets_EndReason_Misc_Timeout 與主機或 Steam 網路失去連線。
+
+SteamNetworkingSockets_EndReason_Misc_SteamConnectivity Steam 目前發生連線問題。
+SteamNetworkingSockets_EndReason_Misc_Unknown 未知的其他連線錯誤：{0}
+SteamNetworkingSockets_EndReason_Unknown 連線因未知原因中斷：{0}
+
+Mod_Name_Mismatch 此伺服器正在遊玩「{0}」，而您正在遊玩「{1}」。
+Mod_Name_Server 此伺服器正在運行自訂版本遊戲「{0}」，而您正在遊玩原版 Unturned。
+Mod_Version_Mismatch 此伺服器運行的 {1} 版本為 {0}，而您目前的版本為 {2}。
+
+UGC_NeedsToAcceptWorkshopLegalAgreement 建立或更新項目失敗，您必須先同意最新的 Steam 工作坊法律協議。
+UGC_UnknownResult 建立或更新項目失敗。Steam 錯誤代碼：{0}
+UGC_IOError 因未知的 I/O 讀寫問題，建立或更新項目失敗。
+UGC_Success 已成功提交至 Steam！
+
+Pro_Title 永久黃金版升級
+Pro_Button 升級至黃金版帳號，即可解鎖更多角色自訂選項、專屬伺服器、額外角色欄位與更多福利！詳情請前往商店頁面查看。
+Pro_Button_Tooltip 點擊此處查看商店頁面。
+
+BattlEye_Header 警告：BattlEye 已停用
+BattlEye_Body BattlEye 反作弊系統未執行，因此您無法加入受 BattlEye 保護的伺服器。若您曾解除安裝 BattlEye 或跳過安裝步驟，可執行 Unturned/BattlEye 資料夾中的 Install_BattlEye.bat 腳本重新安裝。
+
+UpdateAvailable 已有新版本 {0} 可供更新！若您已啟用自動更新，遊戲關閉後將會自動下載並安裝。
+RollbackAvailable 很抱歉造成不便，系統偵測到遊戲版本已回退至 {0}。這通常表示發現了影響遊玩的重大錯誤，需要時間妥善修復。<br>若您已啟用自動更新，遊戲關閉後將會自動下載並安裝。再次致歉，我們將採取預防措施避免日後再次發生相同問題！
+
+Overlay 需要啟用 Steam 內嵌介面。
+Dismiss_Notification_Label 確認
+Dismiss_Notification_Tooltip 關閉通知。
+Copy_Notification_Label 複製到剪貼簿
+Copy_Notification_Tooltip 將訊息複製到系統剪貼簿。
+MarkContentCorrupt_Label 強制檢查更新並修復檔案
+MarkContentCorrupt_Tooltip 重新啟動遊戲，並要求 Steam 驗證遊戲檔案完整性。

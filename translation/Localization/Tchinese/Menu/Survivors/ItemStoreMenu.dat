@@ -1,0 +1,35 @@
+ViewCart_Label 查看購物車
+ViewCart_Tooltip 查看購物車中的物品。
+AddToCart_Label 加入購物車
+AddToCart_Tooltip 將物品加入購物車。
+RemoveFromCart_Label 從購物車移除
+RemoveFromCart_Tooltip 將物品從購物車中移除。
+TotalPrice_Label 預估總計：
+StartPurchase_Label 前往結帳
+StartPurchase_Tooltip 在 Steam 內嵌介面中開始結帳。
+
+InspectListedItems_Text 檢視列出物品
+InspectListedItems_Tooltip 預覽說明中列出的每項物品外觀。
+
+ListedItemsHeader_Box 每個 {0} 包含以下 {1} 項物品之一：
+ListedItemsHeader_Bundle {0} 包含以下全部 {1} 項物品：
+
+PurchaseResult_UnableToInitialize 無法開始購買。
+PurchaseResult_Denied 購買遭拒。
+PurchaseResult_Authorized 購買已授權！
+
+FilterAllButton_Label 全部
+FilterAllButton_Tooltip 查看所有物品。
+FilterBundlesButton_Label 同捆包
+FilterBundlesButton_Tooltip 查看物品組合包。
+FilterSpecialsButton_Label 特價商品
+FilterSpecialsButton_Tooltip 查看折扣商品。
+FilterNewButton_Label 新品上市
+FilterNewButton_Tooltip 查看最新上架的商品。
+FilterFeaturedButton_Label 精選
+FilterFeaturedButton_Tooltip 查看熱門商品。
+
+FilterShowOwned_Label 包含已擁有
+
+DefaultSaleTitle 物資商店特賣
+SaleWindowFormat {0} 至 {1}

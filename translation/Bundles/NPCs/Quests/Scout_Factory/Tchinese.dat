@@ -1,0 +1,4 @@
+Name 大量生產
+Description 俄羅斯境內有許多堆滿二戰與冷戰時期老舊機具的倉庫，但西北方這座格外引人注目。六年前的衛星影像與較新的資料有所出入，顯示這裡曾被重新啟用作為工廠，<color=rare>Oswald 中尉</color>懷疑他們當時可能正在生產新型裝甲載具。
+
+Condition_0 清除戰車工廠的<color=legendary>屍潮信標</color> {0}/{1}

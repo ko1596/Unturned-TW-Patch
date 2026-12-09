@@ -1,0 +1,7 @@
+RunningErrorText 伺服器運行中無法隱藏管理員標記。
+
+HideAdminsCommandText Hide_Admins
+HideAdminsInfoText Hide_Admins
+HideAdminsHelpText 對一般玩家隱藏管理員標記。
+
+HideAdminsText 已成功隱藏管理員標記。

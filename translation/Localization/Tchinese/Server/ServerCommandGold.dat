@@ -1,0 +1,7 @@
+RunningErrorText 伺服器運行中無法變更黃金會員限定狀態。
+
+GoldCommandText Gold
+GoldInfoText Gold
+GoldHelpText 將伺服器標記為僅限黃金會員加入。
+
+GoldText 已成功設定為黃金會員限定！

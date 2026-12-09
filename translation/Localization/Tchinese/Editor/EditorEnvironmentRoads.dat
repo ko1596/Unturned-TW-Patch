@@ -1,0 +1,30 @@
+SelectionBoxLabelText 已選項目
+SelectedAsset_Label 已選資源
+OnlyUsedAssets_Label 僅顯示使用中的資源
+SearchHint 名稱篩選
+
+WidthFieldLabelText 寬度
+HeightFieldLabelText 高度
+DepthFieldLabelText 深度
+ConcreteToggleLabelText 混凝土
+
+BakeRoadsButtonText 烘焙道路
+BakeRoadsButtonTooltip 產生道路網格
+
+ModeButtonTooltipText 模式
+OffsetFieldLabelText 偏移量
+IgnoreTerrainToggleLabelText 忽略地形
+LoopToggleLabelText 循環閉合
+RoadIndexLabelText 道路索引
+RoadAsset_Label 道路資源
+RoadAsset_Tooltip 選用資源，用於載入道路材質與屬性。
+
+Mirror 鏡像
+Aligned 對齊
+Free 自由
+
+ListMode_Legacy_Label 舊版
+ListMode_Legacy_Tooltip 瀏覽單張地圖專屬的 Roads.unity3d 資源包。
+ListMode_RoadAssets_Label 道路資源
+ListMode_RoadAssets_Tooltip 瀏覽全域／共用道路資源。
+ListMode_Label 清單模式

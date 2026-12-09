@@ -1,0 +1,37 @@
+Mode_Paint 繪製 [{0}]
+Mode_Auto 自動 [{0}]
+Mode_Smooth 平滑 [{0}]
+Mode_Cut 裁切 [{0}]
+Mode_Label 模式
+
+BrushRadius 筆刷半徑 [{0}]
+BrushFalloff 筆刷衰減 [{0}]
+BrushStrength 筆刷強度 [{0}]
+
+SmoothMethod_BrushAverage 筆刷平均
+SmoothMethod_PixelAverage 像素平均
+SmoothMethod_Label 平滑方式
+
+AutoRayLength 射線長度
+AutoRayRadius 射線半徑
+UseAutoFoundation 啟用自動地基
+
+MaxAngleRange 最大坡度範圍
+MinAngleRange 最小坡度範圍
+UseAutoSlope 啟用自動坡度
+
+WeightTarget 目標權重 [{0}]
+
+PreviewMethod_BrushAlpha 筆刷透明度
+PreviewMethod_Weight 權重
+PreviewMethod_Label 預覽方式
+
+MaxPreviewSamples 預覽取樣上限
+HighlightHoles_Label 標示地形孔洞
+
+SelectedAsset 已選資源 [{0}]
+OnlyUsedMaterials 僅顯示使用中的材質
+SearchHint 名稱篩選
+
+Hint_Paint 移除已選：[{0}] 使用目標權重：[{1}] 取樣游標處材質：[{2}]
+Hint_Cut 修補：[{0}]

@@ -1,0 +1,13 @@
+NoCameraErrorText 找不到名為 {0} 的視角模式。
+RunningErrorText 伺服器運行中無法變更視角模式。
+
+CameraCommandText Perspective
+CameraInfoText Perspective [First | Third | Both | Vehicle]
+CameraHelpText 設定伺服器允許的視角模式（第一人稱／第三人稱／皆可／僅載具）。
+
+CameraText 已成功將視角模式設為 {0}！
+
+CameraFirst 第一人稱
+CameraThird 第三人稱
+CameraBoth 皆可
+CameraVehicle 僅載具

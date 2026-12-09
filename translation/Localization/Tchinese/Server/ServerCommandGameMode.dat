@@ -1,0 +1,8 @@
+NoModeErrorText 找不到名為 {0} 的遊戲模式。
+RunningErrorText 伺服器運行中無法變更遊戲模式。
+
+GameModeCommandText GameMode
+GameModeInfoText GameMode [類別名稱]
+GameModeHelpText 設定伺服器使用的遊戲模式。
+
+GameModeText 已成功將遊戲模式設為 {0}！

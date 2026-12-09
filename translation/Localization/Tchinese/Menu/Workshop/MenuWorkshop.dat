@@ -1,0 +1,18 @@
+BrowseButtonText 瀏覽工作坊
+BrowseButtonTooltip 檢視社群創作
+SubmitButtonText 上傳作品
+SubmitButtonTooltip 上傳檔案
+EditorButtonText 編輯器
+EditorButtonTooltip 地圖編輯器
+ErrorButtonText 錯誤紀錄
+ErrorButtonTooltip 自動偵測到的問題
+LocalizationButtonText 在地化
+LocalizationButtonTooltip 比對差異
+SpawnsButtonText 生成表
+SpawnsButtonTooltip 偵錯掉落機率
+SubscriptionsButtonText 管理
+SubscriptionsButtonTooltip 管理已訂閱的檔案
+DocsButtonText 開發文件
+DocsButtonTooltip 閱讀開發者文件
+
+Overlay 需要啟用 Steam 內嵌介面。

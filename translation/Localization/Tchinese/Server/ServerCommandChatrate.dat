@@ -1,0 +1,9 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+MinNumberErrorText 發言冷卻時間不得小於 {0}。
+MaxNumberErrorText 發言冷卻時間不得大於 {0}。
+
+ChatrateCommandText Chatrate
+ChatrateInfoText Chatrate [數值]
+ChatrateHelpText 設定聊天訊息之間的最短間隔時間。
+
+ChatrateText 已成功將聊天間隔設為 {0}！

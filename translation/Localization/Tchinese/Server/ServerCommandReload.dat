@@ -1,0 +1,3 @@
+ReloadCommandText Reload
+ReloadInfoText Reload [GUID | 路徑]
+ReloadHelpText 依據 GUID 或絕對目錄路徑重新載入資源。

@@ -1,0 +1,8 @@
+Name 傳送器控制台 B
+
+Interact 使用傳送器 [{0}]
+
+Interactability_Condition_0 缺少傳送器線圈
+Interactability_Condition_1 缺少傳送器線圈
+Interactability_Condition_2 缺少傳送器線圈
+Interactability_Condition_3 訊號受到干擾

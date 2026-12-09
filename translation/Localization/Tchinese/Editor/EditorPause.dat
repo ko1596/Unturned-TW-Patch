@@ -1,0 +1,16 @@
+Save_Button 儲存
+Save_Button_Tooltip 儲存地圖
+
+Map_Button 烘焙衛星圖
+Map_Button_Tooltip 產生衛星俯瞰截圖
+
+Chart_Button 烘焙地圖圖表
+Chart_Button_Tooltip 產生等高線繪製地圖
+
+Legacy_Spawns 舊版生成表
+Legacy_Spawns_Tooltip 匯出舊版生成表
+Proxy_Spawns 代理生成表
+Proxy_Spawns_Tooltip 匯出代理生成表
+
+Exit_Button 離開
+Exit_Button_Tooltip 離開編輯器

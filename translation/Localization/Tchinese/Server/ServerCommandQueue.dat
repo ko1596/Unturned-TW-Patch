@@ -1,0 +1,8 @@
+InvalidNumberErrorText 無法將 {0} 轉換為數字。
+MaxNumberErrorText 無法將最大佇列人數設定為超過 {0}。
+
+QueueCommandText Queue_Size
+QueueInfoText Queue_Size [數字]
+QueueHelpText 設定伺服器可容納的最大排隊連線人數上限。
+
+QueueText 已成功將佇列上限設定為 {0}！

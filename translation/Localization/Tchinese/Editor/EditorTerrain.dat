@@ -1,0 +1,11 @@
+HeightButtonText 高度
+HeightButtonTooltip 地形高度圖
+
+MaterialsButtonText 材質
+MaterialsButtonTooltip 地表材質混合圖
+
+DetailsButtonText 植被
+DetailsButtonTooltip 草叢、岩石、樹木等。
+
+TilesButton_Label 區塊
+TilesButton_Tooltip 管理地形區塊。

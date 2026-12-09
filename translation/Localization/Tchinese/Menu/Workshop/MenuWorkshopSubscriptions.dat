@@ -1,0 +1,24 @@
+Header 已訂閱的檔案：
+Enable_Warning 注意：啟用或停用檔案需重新啟動遊戲後才會生效。
+No_Subscriptions 尚未訂閱任何檔案。
+
+Manage_Label 在 Steam 內嵌介面中檢視
+Manage_Tooltip 前往 Steam 工作坊管理頁面。
+
+BrowseFiles_Label 瀏覽檔案
+BrowseFiles_Tooltip 開啟 {0} 的安裝資料夾。
+NotInstalledLabel 尚未安裝
+
+ItemState_NeedsUpdate 需要更新
+
+LocalTimestampLabel 本機時間戳記
+RemoteTimestampLabel 遠端時間戳記
+
+View_Label 檢視詳細資訊
+View_Tooltip 在 Steam 工作坊檢視 {0}
+
+Subscribe_Label 重新訂閱
+Subscribe_Tooltip 重新訂閱 {0}
+
+Unsubscribe_Label 取消訂閱
+Unsubscribe_Tooltip 取消訂閱 {0}

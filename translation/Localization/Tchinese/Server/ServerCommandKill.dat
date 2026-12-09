@@ -1,0 +1,10 @@
+InvalidParameterErrorText 找不到符合 [SteamID | 玩家] 格式的參數。
+
+NoPlayerErrorText 找不到名為 {0} 的玩家。
+NotRunningErrorText 伺服器未運行時無法擊殺玩家。
+
+KillCommandText Kill
+KillInfoText Kill [SteamID | 玩家]
+KillHelpText 在遊戲中立即擊殺指定玩家。
+
+KillText 已成功擊殺 {0}！

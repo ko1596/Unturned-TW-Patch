@@ -1,0 +1,8 @@
+DayCommandText Day
+DayInfoText Day
+DayHelpText 將目前時間設為白天。
+NotRunningErrorText 伺服器未運行時無法將時間設為白天。
+HordeErrorText 無法在屍潮地圖設定時間。
+ArenaErrorText 無法在競技場地圖設定時間。
+
+DayText 已成功將時間設為白天！

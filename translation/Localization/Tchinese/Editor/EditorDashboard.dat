@@ -1,0 +1,18 @@
+TerrainButtonText 地形
+TerrainButtonTooltip 地貌
+
+EnvironmentButtonText 環境
+EnvironmentButtonTooltip 環境氛圍
+
+SpawnsButtonText 生成
+SpawnsButtonTooltip 遊戲生成
+
+LevelButtonText 關卡
+LevelButtonTooltip 世界
+
+Heights 取樣 [{0}]
+Roads 移動 [{0}]
+Navigation 移動 [{0}]
+Objects 對齊 [{0}] 移動 [{1}] 放置 [{2}]
+Nodes 移動 [{0}]
+Visibility 切換顯示 [F1-F8]

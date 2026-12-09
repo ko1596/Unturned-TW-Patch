@@ -1,0 +1,5 @@
+Name 廣播 #3（關閉）
+
+Interactability_Condition_0 {0}/1 廣播維修工具組
+
+Interact 修復 [{0}]

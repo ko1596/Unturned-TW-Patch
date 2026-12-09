@@ -1,0 +1,94 @@
+FOV_Slider_LabelV2_Name 視野範圍（FOV）
+FOV_Slider_LabelV2_Value 水平 [{0}°] 垂直 [{1}°]
+Debug_Toggle_Label 顯示 FPS／延遲
+Splashscreen_Toggle_Label 啟動畫面
+Timer_Toggle_Label 競技場計時警告
+Physics_Toggle_Label 物品物理效果
+Gore_Toggle_Label 顯示血跡飛濺
+
+Filter_Toggle_Label 過濾文字髒話
+Filter_Toggle_Tooltip 注意：無論是否啟用髒話過濾，仇恨言論一律會受到過濾。
+
+Chat_Text_Toggle_Label 顯示收到的文字聊天
+Chat_Voice_In_Toggle_Label 啟用接收語音聊天
+Chat_Voice_Out_Toggle_Label 啟用發送語音聊天
+VoiceAlwaysRecording_Label 保持麥克風待命
+VoiceAlwaysRecording_Tooltip 改以靜音而非停止錄音的方式，避免開啟與停止錄音時造成的卡頓。
+ShowOutboundVoiceChatOffHint_Label 顯示語音發送已關閉提示
+ShowOutboundVoiceChatOffHint_Tooltip 當發送語音聊天關閉時，在介面上顯示靜音圖示。
+Hints_Toggle_Label 顯示提示
+ClickBlueprintToCraft_Label 點擊藍圖直接合成
+ClickBlueprintToCraft_Tooltip 略過合成選單中的藍圖詳細資訊面板。
+Streamer_Toggle_Label 實況主模式
+AnonymizeMultiplayerDetails_Label 隱藏多人遊戲詳細資訊
+AnonymizeMultiplayerDetails_Tooltip 適合實況主使用，有助於防範看台狙擊。
+HideRichPresence_Label 隱藏 Steam 遊戲狀態
+HideRichPresence_Tooltip 防止其他玩家直接加入您的遊戲，並隱藏您的狀態訊息。
+Featured_Workshop_Toggle_Label 精選工作坊
+Show_Hotbar_Toggle_Label 顯示快捷欄
+Pause_When_Unfocused_Label 切換視窗時暫停
+Nametag_Fade_Out_Label 淡化名稱標籤
+Nametag_Fade_Out_Tooltip 讓準星中心附近的隊友名稱標籤變得更透明。
+ScreenshotSizeMultiplier_Label 截圖解析度倍率
+ScreenshotSizeMultiplier_Tooltip 數值越高，渲染截圖所需的時間將大幅增加。
+ScreenshotSupersampling_Label 啟用截圖超取樣
+ScreenshotSupersampling_Tooltip 使用 2 倍超取樣渲染截圖，以減少鋸齒現象。
+ScreenshotsWhileLoading_Label 在載入畫面顯示截圖
+ScreenshotsWhileLoading_Tooltip 在啟動載入畫面中顯示您拍攝的截圖。
+
+UseStaticCrosshair_Label 啟用自訂準星大小
+UseStaticCrosshair_Tooltip 使用自訂的準星大小，而非依子彈擴散動態計算。
+StaticCrosshairSize_Label 自訂準星大小
+CrosshairShape_Line 線條
+CrosshairShape_Classic 經典
+CrosshairShape_Label 準星形狀
+
+Metric_On 公制
+Metric_Off 英制
+Metric_Tooltip 影響距離與速度的顯示單位。
+Metric_Label 計量單位
+
+Talk_On 立即顯示
+Talk_Off 逐字動畫
+Talk_Tooltip 「立即顯示」會停用對話停頓與逐字顯示動畫。
+Talk_Label NPC 對話文字動畫
+
+UI_Free 淺色
+UI_Pro 深色
+UI_Tooltip 搭配黃金版升級的介面色彩選項時，「淺色」主題的效果更佳。
+UI_Label 介面主題
+
+Hitmarker_Static 靜態命中標記
+Hitmarker_Dynamic 動態命中標記
+Hitmarker_Tooltip 「靜態」會將命中標記固定於螢幕中央，「動態」則會追蹤實際 3D 命中位置。
+Hitmarker_Label 命中標記位置
+HitmarkerStyle_Animated 動態
+HitmarkerStyle_Classic 經典
+HitmarkerStyle_Label 命中標記樣式
+
+VehicleThirdPersonCameraMode_RotationDetached 視角獨立
+VehicleThirdPersonCameraMode_RotationAttached 跟隨載具旋轉
+VehicleThirdPersonCameraMode_Label 載具第三人稱視角模式
+AircraftThirdPersonCameraMode_Label 飛行器第三人稱視角模式
+FlashbangBrightness_Label 閃光彈致盲強度 [{0}]
+CameraShakeIntensity_Label 爆炸畫面震動強度 [{0}]
+SprintFovBoostIntensity_Label 衝刺視野拉廣強度 [{0}]
+ViewmodelBobScale_Label 第一人稱手臂晃動幅度 [{0}]
+
+DamageFlinchMode_RollOnly 僅傾斜
+DamageFlinchMode_Directional 依受擊方向
+DamageFlinchMode_Label 受擊晃動模式
+DamageFlinchIntensity_Label 受擊晃動強度 [{0}]
+
+Crosshair_Box 準星顏色
+Hitmarker_Box 命中標記顏色
+Critical_Hitmarker_Box 暴擊命中標記顏色
+Cursor_Box 游標顏色
+Background_Box 介面背景顏色
+Foreground_Box 介面前景顏色
+Font_Box 字體顏色
+Shadow_Box 陰影顏色
+Bad_Color_Box 負面狀態顏色
+
+DontShowOnlineSafetyMenuAgain_Label 不再顯示線上安全選單
+DontShowOnlineSafetyMenuAgain_Tooltip 勾選後，下次開啟多人遊戲時將不再顯示線上安全選單。（若您尚未開啟過多人遊戲則除外。）
