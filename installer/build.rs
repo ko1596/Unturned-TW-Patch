@@ -17,6 +17,10 @@ fn main() {
     let out_dir = PathBuf::from(env::var("OUT_DIR").unwrap());
 
     println!("cargo:rerun-if-changed={}", translation_dir.display());
+    println!(
+        "cargo:rerun-if-changed={}",
+        repo_root.join("assets").join("bg_unturned.jpg").display()
+    );
     println!("cargo:rustc-env=PACK_GAME_VERSION={GAME_VERSION}");
 
     let mut files: Vec<(String, PathBuf)> = Vec::new();

@@ -2,9 +2,9 @@ use crate::game;
 use crate::pack::{self, Module};
 use crate::patcher::{self, InstallStatus};
 use gpui::{
-    App, AsyncApp, ClipboardItem, Context, FontWeight, IntoElement, PathPromptOptions,
-    ParentElement, Render, ScrollHandle, SharedString, Styled, WeakEntity, Window, div, prelude::*,
-    px, relative, rgb, rgba,
+    App, AsyncApp, ClipboardItem, Context, FontWeight, Image, ImageFormat, IntoElement, ObjectFit,
+    PathPromptOptions, ParentElement, Render, ScrollHandle, SharedString, Styled, WeakEntity,
+    Window, div, img, prelude::*, px, relative, rgb, rgba,
 };
 use std::path::PathBuf;
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
@@ -16,21 +16,29 @@ const STEAM_LAUNCH_URL: &str = "steam://rungameid/304930";
 const LAUNCH_OPT: &str = "-Language=Tchinese";
 const FONT_FAMILY: &str = "Microsoft JhengHei UI";
 
-// Unturned Tactical Survival Dark Palette
-const BG_APP: u32 = 0x0d1210;
-const BG_PANEL: u32 = 0x151d19;
-const BG_INPUT: u32 = 0x0e1411;
-const BG_ROW_HOVER: u32 = 0x1c2822;
-const BORDER_SUBTLE: u32 = 0x25352d;
-const BORDER_STRONG: u32 = 0x355042;
-const TEXT_PRIMARY: u32 = 0xeef5f0;
-const TEXT_SECONDARY: u32 = 0x94a89d;
-const TEXT_MUTED: u32 = 0x6b7f74;
-const ACCENT_GREEN: u32 = 0x22c55e;
-const ACCENT_GREEN_HOVER: u32 = 0x16a34a;
-const ACCENT_MINT: u32 = 0x4ade80;
-const ACCENT_AMBER: u32 = 0xfbbf24;
-const ACCENT_RED: u32 = 0xf87171;
+static BG_UNTURNED_JPG: &[u8] = include_bytes!("../../assets/bg_unturned.jpg");
+
+// Unturned Glazier / Sleek Dark Theme Palette (aligned with SDG.Glazier SleekCustomization)
+const SLEEK_PANEL: u32 = 0x121414dc; // Classic Unturned translucent dark box
+const SLEEK_PANEL_STRONG: u32 = 0x0e1010eb;
+const SLEEK_ITEM: u32 = 0x1c2020cc;
+const SLEEK_ITEM_HOVER: u32 = 0x323838e6;
+const SLEEK_INPUT: u32 = 0x0a0c0ce0;
+const SLEEK_BORDER: u32 = 0xffffff28;
+const SLEEK_BORDER_HOVER: u32 = 0xffffff66;
+const SLEEK_BORDER_ACTIVE: u32 = 0x68c448aa;
+
+// Unturned Signature 5-Bar HUD & Status Colors
+const HUD_HEALTH_RED: u32 = 0xc82323; // Health / Bad (#bf1f1f)
+const HUD_FOOD_ORANGE: u32 = 0xf08c28; // Food / Warn
+const HUD_WATER_BLUE: u32 = 0x2896dc; // Water / Info accent
+const HUD_VIRUS_GREEN: u32 = 0x50aa32; // Signature Unturned Zombie Green
+const HUD_VIRUS_GREEN_HOVER: u32 = 0x62c440;
+const HUD_STAMINA_GOLD: u32 = 0xe6c828; // Stamina / Gold
+
+const TEXT_WHITE: u32 = 0xf5f7f5;
+const TEXT_SILVER: u32 = 0xc8d0cc;
+const TEXT_MUTED: u32 = 0x8f9994;
 
 #[derive(Clone)]
 struct LogLine {
@@ -48,6 +56,7 @@ enum LogKind {
 }
 
 pub struct InstallerView {
+    bg_image: Arc<Image>,
     game_path: Option<PathBuf>,
     game_valid: bool,
     steam_lang: Option<String>,
@@ -71,8 +80,13 @@ impl InstallerView {
     pub fn new(_cx: &mut Context<Self>) -> Self {
         let detected = game::find_game();
         let steam_lang = game::detect_steam_language();
+        let bg_image = Arc::new(Image::from_bytes(
+            ImageFormat::Jpeg,
+            BG_UNTURNED_JPG.to_vec(),
+        ));
 
         let mut view = Self {
+            bg_image,
             game_path: detected,
             game_valid: false,
             steam_lang,
@@ -185,7 +199,7 @@ impl InstallerView {
             );
         } else {
             self.push_log(
-                "未自動找到 Unturned 安裝位置，請點「瀏覽資料夾」手動選擇。",
+                "未自動找到 Unturned 安裝位置，請點「瀏覽」手動選擇資料夾。",
                 LogKind::Warn,
             );
         }
@@ -235,7 +249,7 @@ impl InstallerView {
         cx.write_to_clipboard(ClipboardItem::new_string(LAUNCH_OPT.to_string()));
         self.copied_hint = true;
         self.push_log(
-            "已複製「-Language=Tchinese」到剪貼簿，可貼到 Steam → Unturned → 內容 → 啟動選項。",
+            "已複製「-Language=Tchinese」，請貼到 Steam → Unturned → 內容 → 啟動選項。",
             LogKind::Info,
         );
         cx.notify();
@@ -310,7 +324,7 @@ impl InstallerView {
             if restore_all {
                 "開始全部還原，正在清理已安裝的繁體中文語系檔……"
             } else {
-                "開始套用變更，請稍候……"
+                "正在寫入繁體中文語系檔，請稍候……"
             },
             LogKind::Info,
         );
@@ -385,7 +399,7 @@ impl InstallerView {
                         if restore_all {
                             view.push_log(
                                 format!(
-                                    "全部還原完成（還原原檔 {} 個、移除 {} 個），已恢復為原版狀態。",
+                                    "全部還原完成（還原 {} 檔、移除 {} 檔），已恢復原版。",
                                     summary.restored, summary.removed
                                 ),
                                 LogKind::Success,
@@ -393,16 +407,16 @@ impl InstallerView {
                         } else {
                             let mut parts = Vec::new();
                             if summary.written > 0 {
-                                parts.push(format!("寫入 {} 個繁體中文檔", summary.written));
+                                parts.push(format!("寫入 {} 檔", summary.written));
                             }
                             if summary.backed_up > 0 {
-                                parts.push(format!("備份原有檔案 {} 個", summary.backed_up));
+                                parts.push(format!("備份 {} 檔", summary.backed_up));
                             }
                             if summary.restored > 0 {
-                                parts.push(format!("還原原檔 {} 個", summary.restored));
+                                parts.push(format!("還原 {} 檔", summary.restored));
                             }
                             if summary.removed > 0 {
-                                parts.push(format!("移除 {} 個", summary.removed));
+                                parts.push(format!("移除 {} 檔", summary.removed));
                             }
                             let detail = if parts.is_empty() {
                                 "沒有需要變更的項目".to_string()
@@ -410,7 +424,7 @@ impl InstallerView {
                                 parts.join("、")
                             };
                             view.push_log(
-                                format!("套用完成！{detail}。現在可以直接啟動 Unturned 遊玩了！"),
+                                format!("套用完成！{detail}。現在可直接啟動 Unturned！"),
                                 LogKind::Success,
                             );
                         }
@@ -426,83 +440,126 @@ impl InstallerView {
         .detach();
     }
 
-    fn render_header(&self) -> impl IntoElement {
+    /// Unturned MenuTitleUI 風格頂部方塊標題欄 + 經典 5 色生存 HUD 飾條
+    fn render_title_box(&self) -> impl IntoElement {
         div()
             .flex()
-            .items_center()
-            .justify_between()
-            .px_5()
-            .py_3()
-            .bg(rgb(BG_PANEL))
-            .border_b_1()
-            .border_color(rgb(BORDER_SUBTLE))
+            .flex_col()
+            .rounded(px(2.0))
+            .bg(rgba(SLEEK_PANEL_STRONG))
+            .border_1()
+            .border_color(rgba(SLEEK_BORDER))
+            .overflow_hidden()
             .child(
                 div()
                     .flex()
                     .items_center()
-                    .gap_3()
+                    .justify_between()
+                    .px_4()
+                    .py_3()
                     .child(
                         div()
-                            .w(px(42.0))
-                            .h(px(42.0))
-                            .rounded(px(10.0))
-                            .bg(rgb(0x163022))
-                            .border_2()
-                            .border_color(rgb(ACCENT_MINT))
                             .flex()
                             .items_center()
-                            .justify_center()
-                            .text_lg()
-                            .font_weight(FontWeight::EXTRA_BOLD)
-                            .text_color(rgb(ACCENT_MINT))
-                            .child("繁"),
-                    )
-                    .child(
-                        div()
-                            .flex()
-                            .flex_col()
-                            .gap(px(2.0))
+                            .gap_3()
+                            .child(
+                                // Unturned 方塊頭像風格徽章（殭屍綠方塊）
+                                div()
+                                    .flex_shrink_0()
+                                    .w(px(40.0))
+                                    .h(px(40.0))
+                                    .rounded(px(2.0))
+                                    .bg(rgb(HUD_VIRUS_GREEN))
+                                    .border_2()
+                                    .border_color(rgb(0x82db60))
+                                    .flex()
+                                    .items_center()
+                                    .justify_center()
+                                    .text_lg()
+                                    .font_weight(FontWeight::EXTRA_BOLD)
+                                    .text_color(rgb(0x0c1a08))
+                                    .child("繁"),
+                            )
                             .child(
                                 div()
                                     .flex()
-                                    .items_center()
-                                    .gap_2()
+                                    .flex_col()
+                                    .gap(px(1.0))
                                     .child(
                                         div()
-                                            .text_base()
-                                            .font_weight(FontWeight::BOLD)
-                                            .text_color(rgb(TEXT_PRIMARY))
-                                            .child("Unturned 台灣繁體中文漢化安裝程式"),
+                                            .flex()
+                                            .items_baseline()
+                                            .gap_2()
+                                            .child(
+                                                div()
+                                                    .text_xl()
+                                                    .font_weight(FontWeight::EXTRA_BOLD)
+                                                    .text_color(rgb(TEXT_WHITE))
+                                                    .child("UNTURNED"),
+                                            )
+                                            .child(
+                                                div()
+                                                    .text_sm()
+                                                    .font_weight(FontWeight::BOLD)
+                                                    .text_color(rgb(0x7ee05a))
+                                                    .child("台灣繁體中文漢化補丁"),
+                                            ),
                                     )
                                     .child(
                                         div()
-                                            .px_2()
-                                            .py(px(1.0))
-                                            .rounded(px(6.0))
-                                            .bg(rgb(0x1a3326))
-                                            .border_1()
-                                            .border_color(rgb(BORDER_STRONG))
                                             .text_xs()
-                                            .font_weight(FontWeight::SEMIBOLD)
-                                            .text_color(rgb(ACCENT_MINT))
-                                            .child(format!("v{}", env!("CARGO_PKG_VERSION"))),
+                                            .text_color(rgb(TEXT_SILVER))
+                                            .child(format!(
+                                                "完整 {} 個語系檔  ·  中文優先雙語武器  ·  相容 VAC / BattlEye",
+                                                pack::PACK_TOTAL_COUNT
+                                            )),
                                     ),
+                            ),
+                    )
+                    .child(
+                        // Unturned 原版主選單右上角版本區塊
+                        div()
+                            .flex_shrink_0()
+                            .flex()
+                            .flex_col()
+                            .items_end()
+                            .gap(px(2.0))
+                            .child(
+                                div()
+                                    .px_2()
+                                    .py(px(1.0))
+                                    .rounded(px(2.0))
+                                    .bg(rgba(SLEEK_INPUT))
+                                    .border_1()
+                                    .border_color(rgba(SLEEK_BORDER))
+                                    .text_xs()
+                                    .font_weight(FontWeight::BOLD)
+                                    .text_color(rgb(TEXT_WHITE))
+                                    .child(format!("GAME {}", pack::GAME_VERSION)),
                             )
                             .child(
                                 div()
                                     .text_xs()
-                                    .text_color(rgb(TEXT_SECONDARY))
-                                    .child(format!(
-                                        "對應遊戲 v{}  ·  共 {} 個語系檔  ·  中文優先雙語武器  ·  安全相容 BattlEye",
-                                        pack::GAME_VERSION,
-                                        pack::PACK_TOTAL_COUNT
-                                    )),
+                                    .text_color(rgb(TEXT_MUTED))
+                                    .child(format!("Patch v{}", env!("CARGO_PKG_VERSION"))),
                             ),
                     ),
             )
+            // Unturned 招牌五色生存狀態飾條（血量紅 / 飢餓橘 / 水分藍 / 感染綠 / 體力黃）
+            .child(
+                div()
+                    .w_full()
+                    .h(px(3.0))
+                    .flex()
+                    .child(div().flex_1().h_full().bg(rgb(HUD_HEALTH_RED)))
+                    .child(div().flex_1().h_full().bg(rgb(HUD_FOOD_ORANGE)))
+                    .child(div().flex_1().h_full().bg(rgb(HUD_WATER_BLUE)))
+                    .child(div().flex_1().h_full().bg(rgb(HUD_VIRUS_GREEN)))
+                    .child(div().flex_1().h_full().bg(rgb(HUD_STAMINA_GOLD))),
+            )
     }
 
-    fn render_path_card(&self, cx: &mut Context<Self>) -> impl IntoElement {
+    fn render_path_box(&self, cx: &mut Context<Self>) -> impl IntoElement {
         let path_display = self
             .game_path
             .as_ref()
@@ -511,21 +568,21 @@ impl InstallerView {
 
         let (status_text, status_color) = if !self.game_valid {
             (
-                "找不到 Unturned.exe，請點右側「瀏覽資料夾」選擇遊戲根目錄。".to_string(),
-                rgb(ACCENT_RED),
+                "找不到 Unturned.exe，請點右側「瀏覽」選擇遊戲根目錄。".to_string(),
+                rgb(0xff6b6b),
             )
         } else if self.status.legacy_detected {
             (
-                "已偵測到 Unturned  ·  發現舊版或手動安裝的繁體中文檔（點「套用變更」即可升級管理）"
+                "已偵測到 Unturned  ·  發現舊版手動安裝檔（按「套用變更」升級由本程式管理）"
                     .to_string(),
-                rgb(ACCENT_AMBER),
+                rgb(HUD_FOOD_ORANGE),
             )
         } else {
             let labels = self.status.summary_labels();
             if labels.is_empty() {
                 (
-                    "已偵測到 Unturned（尚未安裝繁體中文漢化包）".to_string(),
-                    rgb(ACCENT_MINT),
+                    "已偵測到 Unturned（尚未安裝繁體中文補丁）".to_string(),
+                    rgb(0x88e066),
                 )
             } else {
                 let ver = self
@@ -536,48 +593,56 @@ impl InstallerView {
                     .unwrap_or_default();
                 (
                     format!(
-                        "已偵測到 Unturned  ·  目前已套用{}：{}",
+                        "已偵測到 Unturned  ·  已套用{}：{}",
                         ver,
                         labels.join("、")
                     ),
-                    rgb(ACCENT_MINT),
+                    rgb(0x88e066),
                 )
             }
         };
 
         let is_steam_tchinese = self.steam_lang.as_deref() == Some("tchinese");
-        let steam_banner = if is_steam_tchinese {
+        let steam_bar = if is_steam_tchinese {
             div()
                 .flex()
                 .items_center()
-                .px_3()
-                .py(px(5.0))
-                .rounded(px(6.0))
-                .bg(rgba(0x16a34a22))
+                .gap_2()
+                .px_2()
+                .py(px(4.0))
+                .rounded(px(2.0))
+                .bg(rgba(0x1f3a18cc))
                 .border_1()
-                .border_color(rgba(0x4ade8044))
+                .border_color(rgba(0x50aa3288))
                 .text_xs()
-                .text_color(rgb(ACCENT_MINT))
-                .child("Steam 介面語言：繁體中文（安裝後直接啟動遊戲即可生效）")
+                .text_color(rgb(0xa2ed82))
+                .child("Steam 介面語言：繁體中文（安裝後直接啟動即可生效）")
         } else {
             let lang_note = match self.steam_lang.as_deref() {
                 Some(l) => {
-                    format!("偵測到 Steam 語言為「{l}」，請在 Steam 啟動選項加入：{LAUNCH_OPT}")
+                    format!("Steam 語言目前為「{l}」，請於啟動選項加入：{LAUNCH_OPT}")
                 }
-                None => format!("若 Steam 介面非繁體中文，請在遊戲啟動選項加入：{LAUNCH_OPT}"),
+                None => format!("若 Steam 非繁體中文，請於啟動選項加入：{LAUNCH_OPT}"),
             };
             div()
                 .flex()
                 .items_center()
                 .justify_between()
                 .gap_2()
-                .px_3()
-                .py(px(5.0))
-                .rounded(px(6.0))
-                .bg(rgba(0xfbbf2418))
+                .px_2()
+                .py(px(4.0))
+                .rounded(px(2.0))
+                .bg(rgba(0x3a260ecc))
                 .border_1()
-                .border_color(rgba(0xfbbf2444))
-                .child(div().flex_1().min_w_0().text_xs().text_color(rgb(ACCENT_AMBER)).child(lang_note))
+                .border_color(rgba(0xf08c2888))
+                .child(
+                    div()
+                        .flex_1()
+                        .min_w_0()
+                        .text_xs()
+                        .text_color(rgb(0xffb866))
+                        .child(lang_note),
+                )
                 .child(
                     div()
                         .id("copy-launch-opt")
@@ -585,20 +650,20 @@ impl InstallerView {
                         .whitespace_nowrap()
                         .px_2()
                         .py(px(2.0))
-                        .rounded(px(5.0))
-                        .bg(rgb(0x2d2817))
+                        .rounded(px(2.0))
+                        .bg(rgba(SLEEK_INPUT))
                         .border_1()
-                        .border_color(rgb(ACCENT_AMBER))
+                        .border_color(rgb(HUD_FOOD_ORANGE))
                         .text_xs()
-                        .font_weight(FontWeight::SEMIBOLD)
-                        .text_color(rgb(ACCENT_AMBER))
+                        .font_weight(FontWeight::BOLD)
+                        .text_color(rgb(0xffc985))
                         .cursor_pointer()
-                        .hover(|s| s.bg(rgb(0x3f371e)))
+                        .hover(|s| s.bg(rgb(0x593914)))
                         .on_click(cx.listener(|this, _, _, cx| this.on_copy_launch_opt(cx)))
                         .child(if self.copied_hint {
                             "已複製 ✓"
                         } else {
-                            "複製啟動參數"
+                            "複製參數"
                         }),
                 )
         };
@@ -606,12 +671,12 @@ impl InstallerView {
         div()
             .flex()
             .flex_col()
-            .gap(px(7.0))
-            .p(px(14.0))
-            .rounded(px(10.0))
-            .bg(rgb(BG_PANEL))
+            .gap(px(6.0))
+            .p_3()
+            .rounded(px(2.0))
+            .bg(rgba(SLEEK_PANEL))
             .border_1()
-            .border_color(rgb(BORDER_SUBTLE))
+            .border_color(rgba(SLEEK_BORDER))
             .child(
                 div()
                     .flex()
@@ -619,26 +684,28 @@ impl InstallerView {
                     .justify_between()
                     .child(
                         div()
-                            .text_sm()
+                            .text_xs()
                             .font_weight(FontWeight::BOLD)
-                            .text_color(rgb(ACCENT_MINT))
-                            .child("遊戲位置"),
+                            .text_color(rgb(TEXT_WHITE))
+                            .child("遊戲資料夾"),
                     )
                     .child(
                         div()
                             .id("redetect-btn")
                             .px_2()
-                            .py(px(2.0))
-                            .rounded(px(5.0))
+                            .py(px(1.0))
+                            .rounded(px(2.0))
                             .text_xs()
                             .text_color(if self.busy {
                                 rgb(TEXT_MUTED)
                             } else {
-                                rgb(TEXT_SECONDARY)
+                                rgb(TEXT_SILVER)
                             })
                             .when(!self.busy, |el| {
                                 el.cursor_pointer()
-                                    .hover(|s| s.bg(rgb(BG_ROW_HOVER)).text_color(rgb(TEXT_PRIMARY)))
+                                    .hover(|s| {
+                                        s.bg(rgba(SLEEK_ITEM_HOVER)).text_color(rgb(TEXT_WHITE))
+                                    })
                                     .on_click(cx.listener(|this, _, _, cx| this.on_redetect(cx)))
                             })
                             .child("↻ 重新偵測 Steam"),
@@ -653,19 +720,19 @@ impl InstallerView {
                         div()
                             .flex_1()
                             .min_w_0()
-                            .px_3()
-                            .py(px(7.0))
-                            .rounded(px(7.0))
-                            .bg(rgb(BG_INPUT))
+                            .px_2()
+                            .py(px(6.0))
+                            .rounded(px(2.0))
+                            .bg(rgba(SLEEK_INPUT))
                             .border_1()
                             .border_color(if self.game_valid {
-                                rgb(BORDER_STRONG)
+                                rgba(SLEEK_BORDER)
                             } else {
-                                rgba(0xf8717188)
+                                rgb(HUD_HEALTH_RED)
                             })
                             .text_xs()
                             .text_color(if self.game_path.is_some() {
-                                rgb(TEXT_PRIMARY)
+                                rgb(TEXT_WHITE)
                             } else {
                                 rgb(TEXT_MUTED)
                             })
@@ -679,30 +746,34 @@ impl InstallerView {
                             .flex_shrink_0()
                             .whitespace_nowrap()
                             .px_3()
-                            .py(px(7.0))
-                            .rounded(px(7.0))
-                            .bg(rgb(0x1f2b25))
+                            .py(px(6.0))
+                            .rounded(px(2.0))
+                            .bg(rgba(SLEEK_ITEM))
                             .border_1()
-                            .border_color(rgb(BORDER_STRONG))
+                            .border_color(rgba(SLEEK_BORDER))
                             .text_xs()
-                            .font_weight(FontWeight::SEMIBOLD)
+                            .font_weight(FontWeight::BOLD)
                             .text_color(if self.busy {
                                 rgb(TEXT_MUTED)
                             } else {
-                                rgb(TEXT_PRIMARY)
+                                rgb(TEXT_WHITE)
                             })
                             .when(!self.busy, |el| {
                                 el.cursor_pointer()
-                                    .hover(|s| s.bg(rgb(0x283830)))
+                                    .hover(|s| {
+                                        s.bg(rgba(SLEEK_ITEM_HOVER))
+                                            .border_color(rgba(SLEEK_BORDER_HOVER))
+                                    })
                                     .on_click(cx.listener(|this, _, _, cx| this.on_browse(cx)))
                             })
-                            .child("瀏覽資料夾…"),
+                            .child("瀏覽…"),
                     ),
             )
             .child(div().text_xs().text_color(status_color).child(status_text))
-            .child(steam_banner)
+            .child(steam_bar)
     }
 
+    /// Unturned ISleekToggle 風格方角模組勾選列
     fn render_module_row(
         &self,
         module: Module,
@@ -718,48 +789,60 @@ impl InstallerView {
             .items_center()
             .gap_3()
             .px_3()
-            .py(px(8.0))
-            .rounded(px(8.0))
+            .py(px(7.0))
+            .rounded(px(2.0))
             .bg(if checked {
-                rgba(0x22c55e14)
+                rgba(0x1b2c17d4)
             } else {
-                rgb(BG_INPUT)
+                rgba(SLEEK_ITEM)
             })
             .border_1()
             .border_color(if checked {
-                rgba(0x4ade8066)
+                rgba(SLEEK_BORDER_ACTIVE)
             } else {
-                rgb(BORDER_SUBTLE)
+                rgba(SLEEK_BORDER)
             })
             .when(!self.busy, |el| {
                 el.cursor_pointer()
-                    .hover(|s| s.bg(rgb(BG_ROW_HOVER)))
+                    .hover(|s| {
+                        s.bg(rgba(SLEEK_ITEM_HOVER))
+                            .border_color(rgba(SLEEK_BORDER_HOVER))
+                    })
                     .on_click(cx.listener(move |this, _, _, cx| this.toggle_module(module, cx)))
             })
             .child(
+                // Classic Unturned SleekToggle square box
                 div()
                     .flex_shrink_0()
-                    .w(px(20.0))
-                    .h(px(20.0))
-                    .rounded(px(5.0))
+                    .w(px(22.0))
+                    .h(px(22.0))
+                    .rounded(px(2.0))
+                    .bg(rgba(SLEEK_INPUT))
+                    .border_1()
+                    .border_color(if checked {
+                        rgb(0x82db60)
+                    } else {
+                        rgba(0xffffff55)
+                    })
                     .flex()
                     .items_center()
                     .justify_center()
-                    .bg(if checked {
-                        rgb(ACCENT_GREEN)
+                    .child(if checked {
+                        div()
+                            .w(px(14.0))
+                            .h(px(14.0))
+                            .rounded(px(1.0))
+                            .bg(rgb(HUD_VIRUS_GREEN))
+                            .flex()
+                            .items_center()
+                            .justify_center()
+                            .text_xs()
+                            .font_weight(FontWeight::EXTRA_BOLD)
+                            .text_color(rgb(TEXT_WHITE))
+                            .child("✓")
                     } else {
-                        rgb(0x111915)
-                    })
-                    .border_1()
-                    .border_color(if checked {
-                        rgb(ACCENT_MINT)
-                    } else {
-                        rgb(BORDER_STRONG)
-                    })
-                    .text_xs()
-                    .font_weight(FontWeight::EXTRA_BOLD)
-                    .text_color(rgb(0x052e16))
-                    .child(if checked { "✓" } else { "" }),
+                        div()
+                    }),
             )
             .child(
                 div()
@@ -777,29 +860,33 @@ impl InstallerView {
                                 div()
                                     .text_sm()
                                     .font_weight(FontWeight::BOLD)
-                                    .text_color(rgb(TEXT_PRIMARY))
+                                    .text_color(rgb(TEXT_WHITE))
                                     .child(module.title()),
                             )
                             .child(
                                 div()
-                                    .px(px(6.0))
+                                    .px(px(5.0))
                                     .py(px(1.0))
-                                    .rounded(px(4.0))
-                                    .bg(rgb(0x1e2a24))
+                                    .rounded(px(2.0))
+                                    .bg(rgba(SLEEK_INPUT))
+                                    .border_1()
+                                    .border_color(rgba(SLEEK_BORDER))
                                     .text_xs()
-                                    .text_color(rgb(TEXT_SECONDARY))
+                                    .text_color(rgb(TEXT_SILVER))
                                     .child(module.badge_label()),
                             )
                             .when(applied, |el| {
                                 el.child(
                                     div()
-                                        .px(px(6.0))
+                                        .px(px(5.0))
                                         .py(px(1.0))
-                                        .rounded(px(4.0))
-                                        .bg(rgba(0x22c55e28))
+                                        .rounded(px(2.0))
+                                        .bg(rgb(0x285419))
+                                        .border_1()
+                                        .border_color(rgb(HUD_VIRUS_GREEN))
                                         .text_xs()
-                                        .font_weight(FontWeight::SEMIBOLD)
-                                        .text_color(rgb(ACCENT_MINT))
+                                        .font_weight(FontWeight::BOLD)
+                                        .text_color(rgb(0xa8f08c))
                                         .child("已安裝"),
                                 )
                             }),
@@ -807,22 +894,22 @@ impl InstallerView {
                     .child(
                         div()
                             .text_xs()
-                            .text_color(rgb(TEXT_SECONDARY))
+                            .text_color(rgb(TEXT_SILVER))
                             .child(module.description()),
                     ),
             )
     }
 
-    fn render_modules_card(&self, cx: &mut Context<Self>) -> impl IntoElement {
+    fn render_modules_box(&self, cx: &mut Context<Self>) -> impl IntoElement {
         div()
             .flex()
             .flex_col()
-            .gap(px(7.0))
-            .p(px(14.0))
-            .rounded(px(10.0))
-            .bg(rgb(BG_PANEL))
+            .gap(px(6.0))
+            .p_3()
+            .rounded(px(2.0))
+            .bg(rgba(SLEEK_PANEL))
             .border_1()
-            .border_color(rgb(BORDER_SUBTLE))
+            .border_color(rgba(SLEEK_BORDER))
             .child(
                 div()
                     .flex()
@@ -830,9 +917,9 @@ impl InstallerView {
                     .justify_between()
                     .child(
                         div()
-                            .text_sm()
+                            .text_xs()
                             .font_weight(FontWeight::BOLD)
-                            .text_color(rgb(ACCENT_MINT))
+                            .text_color(rgb(TEXT_WHITE))
                             .child("安裝項目"),
                     )
                     .child(
@@ -848,6 +935,7 @@ impl InstallerView {
             .child(self.render_module_row(Module::Economy, 3, cx))
     }
 
+    /// Unturned ISleekButton 風格動作按鈕列
     fn render_actions(&self, cx: &mut Context<Self>) -> impl IntoElement {
         let can_apply = self.game_valid && !self.busy;
         let can_restore = self.game_valid && !self.busy && self.status.any_installed();
@@ -861,34 +949,36 @@ impl InstallerView {
             .flex()
             .items_center()
             .justify_between()
-            .gap_3()
+            .gap_2()
             .child(
                 div()
                     .id("restore-all-btn")
+                    .flex_shrink_0()
+                    .whitespace_nowrap()
                     .px_4()
                     .py(px(10.0))
-                    .rounded(px(8.0))
+                    .rounded(px(2.0))
                     .bg(if can_restore {
-                        rgb(0x24191b)
+                        rgba(0x4a1212e6)
                     } else {
-                        rgb(0x161b18)
+                        rgba(SLEEK_PANEL)
                     })
                     .border_1()
                     .border_color(if can_restore {
-                        rgba(0xf8717166)
+                        rgb(HUD_HEALTH_RED)
                     } else {
-                        rgb(BORDER_SUBTLE)
+                        rgba(SLEEK_BORDER)
                     })
                     .text_sm()
-                    .font_weight(FontWeight::SEMIBOLD)
+                    .font_weight(FontWeight::BOLD)
                     .text_color(if can_restore {
-                        rgb(ACCENT_RED)
+                        rgb(0xff9494)
                     } else {
                         rgb(TEXT_MUTED)
                     })
                     .when(can_restore, |el| {
                         el.cursor_pointer()
-                            .hover(|s| s.bg(rgb(0x362023)))
+                            .hover(|s| s.bg(rgb(HUD_HEALTH_RED)).text_color(rgb(TEXT_WHITE)))
                             .on_click(cx.listener(|this, _, _, cx| {
                                 this.on_execute(true, cx);
                             }))
@@ -898,20 +988,27 @@ impl InstallerView {
             .child(
                 div()
                     .id("github-btn")
+                    .flex_shrink_0()
+                    .whitespace_nowrap()
                     .px_4()
                     .py(px(10.0))
-                    .rounded(px(8.0))
-                    .bg(rgb(BG_PANEL))
+                    .rounded(px(2.0))
+                    .bg(rgba(SLEEK_PANEL_STRONG))
                     .border_1()
-                    .border_color(rgb(BORDER_SUBTLE))
+                    .border_color(rgba(SLEEK_BORDER))
                     .text_sm()
-                    .text_color(rgb(TEXT_SECONDARY))
+                    .font_weight(FontWeight::SEMIBOLD)
+                    .text_color(rgb(TEXT_SILVER))
                     .cursor_pointer()
-                    .hover(|s| s.bg(rgb(BG_ROW_HOVER)).text_color(rgb(TEXT_PRIMARY)))
+                    .hover(|s| {
+                        s.bg(rgba(SLEEK_ITEM_HOVER))
+                            .border_color(rgba(SLEEK_BORDER_HOVER))
+                            .text_color(rgb(TEXT_WHITE))
+                    })
                     .on_click(cx.listener(|_, _, _, cx| {
                         cx.open_url(REPO_URL);
                     }))
-                    .child("GitHub 專案 / 回報問題 ↗"),
+                    .child("GitHub 專案 ↗"),
             )
             .child(
                 div()
@@ -919,40 +1016,45 @@ impl InstallerView {
                     .flex_1()
                     .px_5()
                     .py(px(10.0))
-                    .rounded(px(8.0))
+                    .rounded(px(2.0))
                     .flex()
                     .items_center()
                     .justify_center()
                     .bg(if can_apply {
-                        rgb(ACCENT_GREEN)
+                        rgb(HUD_VIRUS_GREEN)
                     } else {
-                        rgb(0x1b2b22)
+                        rgba(SLEEK_PANEL)
+                    })
+                    .border_1()
+                    .border_color(if can_apply {
+                        rgb(0x82db60)
+                    } else {
+                        rgba(SLEEK_BORDER)
                     })
                     .text_sm()
-                    .font_weight(FontWeight::BOLD)
+                    .font_weight(FontWeight::EXTRA_BOLD)
                     .text_color(if can_apply {
-                        rgb(0x052e16)
+                        rgb(TEXT_WHITE)
                     } else {
                         rgb(TEXT_MUTED)
                     })
                     .when(can_apply, |el| {
                         el.cursor_pointer()
-                            .hover(|s| s.bg(rgb(ACCENT_GREEN_HOVER)).text_color(rgb(TEXT_PRIMARY)))
+                            .hover(|s| s.bg(rgb(HUD_VIRUS_GREEN_HOVER)))
                             .on_click(cx.listener(|this, _, _, cx| {
                                 this.on_execute(false, cx);
                             }))
                     })
                     .child(if self.busy {
-                        format!("處理中… {}%", (pct * 100.0).round() as u32)
+                        format!("安裝中… {}%", (pct * 100.0).round() as u32)
                     } else {
                         "套用變更".to_string()
                     }),
             )
     }
 
-    /// 現代桌面安裝程式風格的狀態橫幅：永遠完整顯示最新結果、免拉視窗，
-    /// 內嵌進度條＋一鍵啟動遊戲＋可展開的浮動詳細紀錄抽屜。
-    fn render_status_banner(&self, cx: &mut Context<Self>) -> impl IntoElement {
+    /// Unturned Sleek 底部狀態列（附原版 HUD 載入進度條、一鍵啟動遊戲、浮動紀錄抽屜開關）
+    fn render_status_bar(&self, cx: &mut Context<Self>) -> impl IntoElement {
         let (latest_text, latest_kind) = self.latest_log();
         let latest_owned = latest_text.to_string();
         let pct = if self.progress_total > 0 {
@@ -961,14 +1063,14 @@ impl InstallerView {
             0.0
         };
 
-        let (badge_icon, accent, bg_tint, border_tint) = if self.busy {
-            ("⟳", ACCENT_MINT, rgba(0x22c55e14), rgba(0x4ade8055))
+        let (badge_icon, accent, border_col) = if self.busy {
+            ("⟳", HUD_VIRUS_GREEN, rgb(HUD_VIRUS_GREEN))
         } else {
             match latest_kind {
-                LogKind::Success => ("✓", ACCENT_MINT, rgba(0x16a34a20), rgba(0x4ade8066)),
-                LogKind::Warn => ("⚠", ACCENT_AMBER, rgba(0xfbbf2418), rgba(0xfbbf2455)),
-                LogKind::Error => ("✕", ACCENT_RED, rgba(0xf8717118), rgba(0xf8717166)),
-                LogKind::Info => ("●", TEXT_SECONDARY, rgba(0x151d19ff), rgba(0x25352dff)),
+                LogKind::Success => ("✓", HUD_VIRUS_GREEN, rgb(HUD_VIRUS_GREEN)),
+                LogKind::Warn => ("!", HUD_FOOD_ORANGE, rgb(HUD_FOOD_ORANGE)),
+                LogKind::Error => ("✕", HUD_HEALTH_RED, rgb(HUD_HEALTH_RED)),
+                LogKind::Info => ("●", HUD_WATER_BLUE, rgba(SLEEK_BORDER)),
             }
         };
 
@@ -979,12 +1081,12 @@ impl InstallerView {
             .flex()
             .flex_col()
             .gap_2()
-            .px_4()
-            .py_3()
-            .rounded(px(10.0))
-            .bg(bg_tint)
+            .px_3()
+            .py(px(10.0))
+            .rounded(px(2.0))
+            .bg(rgba(SLEEK_PANEL_STRONG))
             .border_1()
-            .border_color(border_tint)
+            .border_color(border_col)
             .overflow_hidden()
             .child(
                 div()
@@ -1002,18 +1104,16 @@ impl InstallerView {
                             .child(
                                 div()
                                     .flex_shrink_0()
-                                    .w(px(22.0))
-                                    .h(px(22.0))
-                                    .rounded(px(11.0))
-                                    .bg(rgb(BG_INPUT))
-                                    .border_1()
-                                    .border_color(rgb(accent))
+                                    .w(px(20.0))
+                                    .h(px(20.0))
+                                    .rounded(px(2.0))
+                                    .bg(rgb(accent))
                                     .flex()
                                     .items_center()
                                     .justify_center()
                                     .text_xs()
-                                    .font_weight(FontWeight::BOLD)
-                                    .text_color(rgb(accent))
+                                    .font_weight(FontWeight::EXTRA_BOLD)
+                                    .text_color(rgb(TEXT_WHITE))
                                     .child(badge_icon),
                             )
                             .child(
@@ -1024,12 +1124,12 @@ impl InstallerView {
                                     .font_weight(if latest_kind == LogKind::Info && !self.busy {
                                         FontWeight::NORMAL
                                     } else {
-                                        FontWeight::SEMIBOLD
+                                        FontWeight::BOLD
                                     })
                                     .text_color(if latest_kind == LogKind::Info && !self.busy {
-                                        rgb(TEXT_SECONDARY)
+                                        rgb(TEXT_SILVER)
                                     } else {
-                                        rgb(TEXT_PRIMARY)
+                                        rgb(TEXT_WHITE)
                                     })
                                     .child(latest_owned),
                             ),
@@ -1047,18 +1147,15 @@ impl InstallerView {
                                         .whitespace_nowrap()
                                         .px_3()
                                         .py(px(5.0))
-                                        .rounded(px(6.0))
-                                        .bg(rgb(0x163324))
+                                        .rounded(px(2.0))
+                                        .bg(rgb(0x285419))
                                         .border_1()
-                                        .border_color(rgb(ACCENT_MINT))
+                                        .border_color(rgb(0x82db60))
                                         .text_xs()
                                         .font_weight(FontWeight::BOLD)
-                                        .text_color(rgb(ACCENT_MINT))
+                                        .text_color(rgb(TEXT_WHITE))
                                         .cursor_pointer()
-                                        .hover(|s| {
-                                            s.bg(rgb(ACCENT_GREEN))
-                                                .text_color(rgb(0x052e16))
-                                        })
+                                        .hover(|s| s.bg(rgb(HUD_VIRUS_GREEN)))
                                         .on_click(cx.listener(|_, _, _, cx| {
                                             cx.open_url(STEAM_LAUNCH_URL);
                                         }))
@@ -1071,15 +1168,17 @@ impl InstallerView {
                                     .whitespace_nowrap()
                                     .px_2()
                                     .py(px(5.0))
-                                    .rounded(px(6.0))
-                                    .bg(rgb(BG_INPUT))
+                                    .rounded(px(2.0))
+                                    .bg(rgba(SLEEK_ITEM))
                                     .border_1()
-                                    .border_color(rgb(BORDER_SUBTLE))
+                                    .border_color(rgba(SLEEK_BORDER))
                                     .text_xs()
-                                    .text_color(rgb(TEXT_SECONDARY))
+                                    .text_color(rgb(TEXT_SILVER))
                                     .cursor_pointer()
                                     .hover(|s| {
-                                        s.bg(rgb(BG_ROW_HOVER)).text_color(rgb(TEXT_PRIMARY))
+                                        s.bg(rgba(SLEEK_ITEM_HOVER))
+                                            .border_color(rgba(SLEEK_BORDER_HOVER))
+                                            .text_color(rgb(TEXT_WHITE))
                                     })
                                     .on_click(cx.listener(|this, _, _, cx| {
                                         this.show_log_drawer = !this.show_log_drawer;
@@ -1089,32 +1188,34 @@ impl InstallerView {
                             ),
                     ),
             )
+            // Unturned 原版 HUD 載入進度條
             .when(self.busy, |el| {
                 el.child(
                     div()
                         .w_full()
-                        .h(px(5.0))
-                        .rounded(px(3.0))
-                        .bg(rgb(0x1a2620))
+                        .h(px(7.0))
+                        .rounded(px(2.0))
+                        .bg(rgba(SLEEK_INPUT))
+                        .border_1()
+                        .border_color(rgba(SLEEK_BORDER))
                         .overflow_hidden()
                         .child(
                             div()
                                 .h_full()
                                 .w(relative(pct))
-                                .rounded(px(3.0))
-                                .bg(rgb(ACCENT_MINT)),
+                                .bg(rgb(HUD_VIRUS_GREEN)),
                         ),
                 )
             })
     }
 
-    /// 浮動底部抽屜（點擊背景或關閉即收合，最新紀錄在最上方，免拉動視窗大小）
+    /// 浮動 Sleek 操作紀錄抽屜（不擠壓主介面、免拉視窗）
     fn render_log_drawer(&self, cx: &mut Context<Self>) -> impl IntoElement {
         div()
             .id("log-drawer-backdrop")
             .absolute()
             .inset_0()
-            .bg(rgba(0x050807bb))
+            .bg(rgba(0x000000aa))
             .flex()
             .flex_col()
             .justify_end()
@@ -1130,10 +1231,10 @@ impl InstallerView {
                     .h(px(340.0))
                     .flex()
                     .flex_col()
-                    .rounded(px(12.0))
-                    .bg(rgb(BG_PANEL))
+                    .rounded(px(2.0))
+                    .bg(rgba(SLEEK_PANEL_STRONG))
                     .border_1()
-                    .border_color(rgb(BORDER_STRONG))
+                    .border_color(rgba(SLEEK_BORDER_HOVER))
                     .on_click(|_, _, cx| {
                         cx.stop_propagation();
                     })
@@ -1145,7 +1246,7 @@ impl InstallerView {
                             .px_4()
                             .py_3()
                             .border_b_1()
-                            .border_color(rgb(BORDER_SUBTLE))
+                            .border_color(rgba(SLEEK_BORDER))
                             .child(
                                 div()
                                     .flex()
@@ -1155,7 +1256,7 @@ impl InstallerView {
                                         div()
                                             .text_sm()
                                             .font_weight(FontWeight::BOLD)
-                                            .text_color(rgb(TEXT_PRIMARY))
+                                            .text_color(rgb(TEXT_WHITE))
                                             .child("操作紀錄"),
                                     )
                                     .child(
@@ -1176,22 +1277,24 @@ impl InstallerView {
                                     .child(
                                         div()
                                             .id("copy-logs-btn")
+                                            .whitespace_nowrap()
                                             .px_2()
                                             .py(px(4.0))
-                                            .rounded(px(6.0))
-                                            .bg(rgb(BG_INPUT))
+                                            .rounded(px(2.0))
+                                            .bg(rgba(SLEEK_ITEM))
                                             .border_1()
-                                            .border_color(rgb(BORDER_SUBTLE))
+                                            .border_color(rgba(SLEEK_BORDER))
                                             .text_xs()
                                             .text_color(if self.copied_logs_hint {
-                                                rgb(ACCENT_MINT)
+                                                rgb(0x88e066)
                                             } else {
-                                                rgb(TEXT_SECONDARY)
+                                                rgb(TEXT_SILVER)
                                             })
                                             .cursor_pointer()
                                             .hover(|s| {
-                                                s.bg(rgb(BG_ROW_HOVER))
-                                                    .text_color(rgb(TEXT_PRIMARY))
+                                                s.bg(rgba(SLEEK_ITEM_HOVER))
+                                                    .border_color(rgba(SLEEK_BORDER_HOVER))
+                                                    .text_color(rgb(TEXT_WHITE))
                                             })
                                             .on_click(cx.listener(|this, _, _, cx| {
                                                 this.on_copy_logs(cx);
@@ -1205,17 +1308,18 @@ impl InstallerView {
                                     .child(
                                         div()
                                             .id("close-logs-btn")
+                                            .whitespace_nowrap()
                                             .px_2()
                                             .py(px(4.0))
-                                            .rounded(px(6.0))
-                                            .bg(rgb(0x1f2b25))
+                                            .rounded(px(2.0))
+                                            .bg(rgba(SLEEK_ITEM))
                                             .border_1()
-                                            .border_color(rgb(BORDER_STRONG))
+                                            .border_color(rgba(SLEEK_BORDER_HOVER))
                                             .text_xs()
-                                            .font_weight(FontWeight::SEMIBOLD)
-                                            .text_color(rgb(TEXT_PRIMARY))
+                                            .font_weight(FontWeight::BOLD)
+                                            .text_color(rgb(TEXT_WHITE))
                                             .cursor_pointer()
-                                            .hover(|s| s.bg(rgb(0x2b3c33)))
+                                            .hover(|s| s.bg(rgba(SLEEK_ITEM_HOVER)))
                                             .on_click(cx.listener(|this, _, _, cx| {
                                                 this.show_log_drawer = false;
                                                 cx.notify();
@@ -1231,17 +1335,16 @@ impl InstallerView {
                             .overflow_y_scroll()
                             .track_scroll(&self.log_scroll)
                             .p_3()
-                            .bg(rgb(BG_INPUT))
-                            .rounded_b(px(12.0))
+                            .bg(rgba(SLEEK_INPUT))
                             .flex()
                             .flex_col()
-                            .gap(px(6.0))
+                            .gap(px(5.0))
                             .children(self.logs.iter().rev().map(|line| {
                                 let (dot, color) = match line.kind {
-                                    LogKind::Info => ("•", rgb(TEXT_SECONDARY)),
-                                    LogKind::Success => ("✓", rgb(ACCENT_MINT)),
-                                    LogKind::Warn => ("⚠", rgb(ACCENT_AMBER)),
-                                    LogKind::Error => ("✕", rgb(ACCENT_RED)),
+                                    LogKind::Info => ("•", rgb(TEXT_SILVER)),
+                                    LogKind::Success => ("✓", rgb(0x88e066)),
+                                    LogKind::Warn => ("!", rgb(HUD_FOOD_ORANGE)),
+                                    LogKind::Error => ("✕", rgb(0xff6b6b)),
                                 };
                                 div()
                                     .flex()
@@ -1249,8 +1352,8 @@ impl InstallerView {
                                     .gap_2()
                                     .px_2()
                                     .py(px(4.0))
-                                    .rounded(px(6.0))
-                                    .bg(rgba(0x151d1988))
+                                    .rounded(px(2.0))
+                                    .bg(rgba(0x181c1caa))
                                     .child(
                                         div()
                                             .flex_shrink_0()
@@ -1258,7 +1361,9 @@ impl InstallerView {
                                             .text_color(rgb(TEXT_MUTED))
                                             .child(format!("#{:02}", line.seq)),
                                     )
-                                    .child(div().flex_shrink_0().text_xs().text_color(color).child(dot))
+                                    .child(
+                                        div().flex_shrink_0().text_xs().text_color(color).child(dot),
+                                    )
                                     .child(
                                         div()
                                             .flex_1()
@@ -1278,23 +1383,35 @@ impl Render for InstallerView {
         div()
             .relative()
             .size_full()
-            .flex()
-            .flex_col()
-            .bg(rgb(BG_APP))
+            .bg(rgb(0x121818))
             .font_family(FONT_FAMILY)
-            .text_color(rgb(TEXT_PRIMARY))
-            .child(self.render_header())
+            .text_color(rgb(TEXT_WHITE))
+            .overflow_hidden()
+            // 全版 Unturned 低多邊形方塊島嶼主選單背景
+            .child(
+                img(self.bg_image.clone())
+                    .absolute()
+                    .inset_0()
+                    .size_full()
+                    .object_fit(ObjectFit::Cover),
+            )
+            // 柔和暗化遮罩，讓實景透出來同時確保文字清晰
+            .child(div().absolute().inset_0().bg(rgba(0x080c0c42)))
+            // 主內容區（漂浮在實景之上的 Unturned Sleek UI 方塊面板）
             .child(
                 div()
-                    .flex_1()
+                    .relative()
+                    .size_full()
                     .flex()
                     .flex_col()
+                    .justify_between()
                     .gap(px(10.0))
-                    .p(px(14.0))
-                    .child(self.render_path_card(cx))
-                    .child(self.render_modules_card(cx))
+                    .p_4()
+                    .child(self.render_title_box())
+                    .child(self.render_path_box(cx))
+                    .child(self.render_modules_box(cx))
                     .child(self.render_actions(cx))
-                    .child(self.render_status_banner(cx)),
+                    .child(self.render_status_bar(cx)),
             )
             .when(self.show_log_drawer, |el| {
                 el.child(self.render_log_drawer(cx))
@@ -1304,13 +1421,13 @@ impl Render for InstallerView {
 
 pub fn run() {
     gpui::Application::new().run(|cx: &mut App| {
-        let bounds = gpui::Bounds::centered(None, gpui::size(px(800.0), px(720.0)), cx);
+        let bounds = gpui::Bounds::centered(None, gpui::size(px(820.0), px(720.0)), cx);
         let options = gpui::WindowOptions {
             window_bounds: Some(gpui::WindowBounds::Windowed(bounds)),
             titlebar: Some(gpui::TitlebarOptions {
                 title: Some(
                     format!(
-                        "Unturned 台灣繁體中文漢化安裝程式 v{}",
+                        "UNTURNED 台灣繁體中文漢化安裝程式 v{}",
                         env!("CARGO_PKG_VERSION")
                     )
                     .into(),
@@ -1319,7 +1436,7 @@ pub fn run() {
             }),
             is_resizable: true,
             is_minimizable: true,
-            window_min_size: Some(gpui::size(px(700.0), px(670.0))),
+            window_min_size: Some(gpui::size(px(720.0), px(680.0))),
             ..Default::default()
         };
 
